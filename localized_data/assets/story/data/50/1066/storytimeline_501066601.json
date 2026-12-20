@@ -1,0 +1,28 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Twin Turbo",
+      "text": "...Grr."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Twin Turbo está inusualmente callada hoy. Quizá\nlos nervios le están pasando factura después de\nperder su última carrera...",
+      "choice_data_list": [
+        "Lo mejor es relajarse antes de—"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Raaahhh! ¡Hora de la carrera! ¡Voy a <i>GANAR!</i>"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Estoy lista! ¡VVVRRROOOM!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Supongo que solo estaba ardiendo en silencio."
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "El sol se pone, y persigo a una Twin Turbo\nalborotada mientras corre por las calles..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Oye, Entrenador! ¡Encontré algo divertido!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Mira, mira—allá!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me giro para ver a una multitud más adelante en la\ncalle. Por curiosidad, me acerco..."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Acérquense y prueben suerte con nuestra rifa de\nAño Nuevo! ¡El gran premio de este año es unas\nvacaciones en aguas termales para dos!",
+      "color_text_info_list": [
+        "vacaciones en aguas termales"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Los ganadores del primer premio reciben una\nhamburguesa de zanahoria deluxe, el segundo un\nfardo de zanahorias y el tercero una sola\nzanahoria."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡A todos les encanta una rifa! ¿No es así, mi\npequeña amiga Uma Musume? ¿Te animas a intentarlo?"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Una rifa?! ¡Apúntame! Entrenador, dame un boleto!",
+      "choice_data_list": [
+        "No tengo uno..."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Pero no podemos hacer la rifa sin uno! Nooo, esto\nno es <i>juuuusto!</i>"
+    },
+    {
+      "name": "Señora mayor",
+      "text": "Tranquila, tranquila. No llores, pequeña. Toma,\npuedes quedarte con mi boleto."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Guau! ¡Gracias, señora!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "La anciana amablemente cede su boleto para darle a\nTwin Turbo la oportunidad de jugar."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Está bien, Entrenador! ¡Hagamos girar bien este\nbombo!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Vamos a ganar el primer premio seguro! Uno,\ndos... ¡VROOOM!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Como si estuviera impulsada por un motor turbo de\ndieciséis cilindros, hacemos girar la máquina de\nla rifa a toda velocidad!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Una pequeña bola de plástico cae de la abertura\ndel tambor..."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Santo cielo! ¡Tenemos un ganador del gran premio!\n¡Venga a recoger el cupón para sus vacaciones en\naguas termales! ¡Felicitaciones!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿El \"gran\" premio? Puaj. ¿Entonces esto no es el\nprimer premio, eh...?",
+      "choice_data_list": [
+        "Esto es <i>mejor</i> que el primer premio!"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿De verdad?! ¿Entonces ganamos a lo grande?!\n<i>¡SÍÍÍ!</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Twin Turbo está emocionadísima con el resultado de\nla rifa. De algún modo, conseguimos un viaje\ngratis a las aguas termales."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Genial, las aguas termales! Me pregunto qué sería\ndivertido hacer en un viaje a las aguas\ntermales..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Primero, lanzaría un ataque de salpicaduras en el\nárea de lavado. Luego, probablemente tendría una\npelea de agua caliente con todos en los baños."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Ah, y los huevos en agua termal saben rico. Tal\nvez si metiera un montón de huevos en los baños\ntermales...",
+      "choice_data_list": [
+        "Tal vez sea una mala idea...",
+        "Tal vez sea una mala idea..."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Eh? ¿Por qué? ¡Quiero ir! ¿Qué quieres decir con\nque es una mala idea?!",
+      "choice_data_list": [
+        "Tienes que portarte muy bien en la posada."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Está bien que se desmande en las carreras, pero en\nun lugar público es imperativo que siga la\netiqueta adecuada."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Está bien, entendido! ¡Aprenderé a ser muy buena\ny educada!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Y si lo hago, entonces me llevarás?",
+      "choice_data_list": [
+        "¡Por supuesto!",
+        "¡Por supuesto!"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Yay! Está bien, voy a relajarme en los baños del\ndormitorio con Bakushin O. ¡Muy tranquila!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Es difícil imaginarla realmente tranquila y\nserena, pero aun así, ahora tenemos algo bueno que\nesperar."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Parece que tenemos otro ganador del primer\npremio! ¡Felicitaciones! ¡Recibes una hamburguesa\nde zanahoria de lujo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Uauu, esto se ve realmente rico! ¡Yay! ¡Ganamos!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Este plato se ve bastante elegante, así que\ndeberíamos adornarlo con ingredientes extra y\nhacerlo más colorido."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Estoy pensando en mayonesa... y mostaza... un poco\nde chocolate, camarones... y gomitas de fresa...",
+      "choice_data_list": [
+        "Claro. Puedes poner todos los ingredientes extra\nque quieras."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Jejeje, no te preocupes, Entrenador, ¡vamos a\npartir esto a la mitad!",
+      "choice_data_list": [
+        "¿Qué decimos?!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Le puse un alto a sus planes y disfruté a fondo mi\nmitad del bistec de hamburguesa—con <i>sin</i>\ningredientes extra."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Tenemos un ganador del segundo premio! ¡Es tu día\nde suerte! ¡Te vas a casa con un haz de\nzanahorias!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Oh, ganamos un montón! ¡Yupi!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Tenemos suficientes zanahorias para divertirnos de\nverdad antes de comérnoslas. ¡Incluso podríamos\nalinearlas y hacer una carrera de carros de\nmentira!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Ah, y podemos jugar a fingir! Podemos fingir que\nsomos Nature.",
+      "choice_data_list": [
+        "¿Fingir que somos Nature?"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Sí! Primero, usas dos zanahorias como cuernos y\nhaces una cara aterradora. Y luego pones tu\ncara..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Super súper roja! ¡Como ese sol poniente! ¡Y\nentonces te verás igual que Nature cuando está\nenojada!"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¿Oho? Oye, Turbo, ¿te importaría repetir otra vez\na quién estás fingiendo ser?"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Ay, Nature?! ¿Qué haces aquí?!"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¿Cuántas veces tengo que decírtelo? Estoy <i>siempre</i>\npor aquí. Soy <i>la</i> Uma Musume del centro. ¡Y no lo\nolvides!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Gyaaargh! ¡Pero sí te <i>pones</i> roja cuando estás\nenojada!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Twin Turbo abre el apetito escapando de Nice\nNature. Por suerte, su hambre termina haciendo que\nlas zanahorias sean aún más deliciosas."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Miren aquí! ¡Has ganado el tercer premio! ¡Aquí\nestá tu zanahoria!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Quéee? ¡Solo nos dan <i>una</i> zanahoria! ¡Qué premio\ntan aburrido!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Oye, Entrenador. Conozco un cuento de hadas donde\nalguien cultiva un montón de zanahorias a partir\nde una sola. ¿De verdad es posible?",
+      "choice_data_list": [
+        "Sí, claro que sí.",
+        "Sí, claro que sí."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "De verdad. Entonces, ¡intentémoslo y veamos qué\npasa!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Luego, Twin Turbo explica el método de cultivo que\nrecuerda vagamente de un cuento infantil."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Primero, plantas la zanahoria en el campo. Luego,\nle das un poco de agua..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Y decía que así es como la zanahoria se pone\nbonita, grande y jugosa. <i>Entonces,</i> esperas un poco\nmás, hasta..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡La zanahoria explota y salen volando montones de\nzanahorias pequeñas!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Jejeje. Vale la pena intentarlo, ¿verdad?",
+      "choice_data_list": [
+        "Para nada.",
+        "Para nada."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡¿Qué?! ¡¿Por qué no?! ¡Cualquier cosa podría\npasar!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Pero probablemente no sea una explosión de\nzanahorias, así que decido que se coma la única\nzanahoria como un pequeño bocadillo."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Ohhh, mala suerte! ¡Parece que sacaste un boleto\nvacío! ¡Toma este paquete de pañuelos como premio\nde consolación!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Uuugh... Conseguimos pañuelos... Y solo un\npaquete..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Waaaaah! ¡No quiero pañuelos! ¡Odio los pañuelos!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Quería el primer preeemio! ¡Waaaaah!",
+      "choice_data_list": [
+        "¡Cálmate, Turbo!"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Nunca, nunca, nunca! No te escucho. ¡Odio esto!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Molesta por el terrible resultado de la rifa, Twin\nTurbo está armando un berrinche enorme... No hay\nquien la calme cuando está así."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Odio esto! ¡Odio esto! ¡<i>Odio</i> esto!",
+      "choice_data_list": [
+        "Turbo, suénate la nariz."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "<i>Pfffbbbt!</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Aun así... al menos se sonó la nariz como le\nsugerí. Los pañuelos no deseados cumplieron su\núnico propósito."
+    }
+  ]
+}

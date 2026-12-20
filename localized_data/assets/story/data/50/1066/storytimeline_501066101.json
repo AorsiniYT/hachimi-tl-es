@@ -1,0 +1,293 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Twin Turbo",
+      "text": "¿Mi reso-lución de Año Nuevo? Hmm, buena pregunta,\nbuena pregunta. Voy a decir..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Es para hacer ruido!"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Sí. Suena bonito... ¡Espera, alto! ¡Caramba, casi\nme la crees."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ahora que Twin Turbo está en su año clásico, toca\nrevisar nuestras metas para los próximos doce\nmeses; o sea, los propósitos de Año Nuevo.",
+      "choice_data_list": [
+        "¿Ya decidiste tu meta, Nice Nature?"
+      ]
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¿Yo? Creo que tengo algo en mente."
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Mi propósito de Año Nuevo es competir contra Teio.",
+      "color_text_info_list": [
+        "Teio"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Espera, eso significa... ¿vas a correr contra\nTeio?!",
+      "color_text_info_list": [
+        "★★★"
+      ]
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Sí... Sinceramente, todavía tengo dudas. Quiero\ndecir, ella es una estrella tan deslumbrante que\nprefiero seguir en la sombra. Pero por eso..."
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¡Quiero medir mis piernas contra las suyas pronto,\nantes de perder el valor! Puede que termine en\ndesastre, pero de todos modos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Parece que Nice Nature ha encontrado nueva\ndeterminación. Después de todo, Tokai Teio es más\nque una rival para ella..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "También es alguien a quien Nice Nature tarde o\ntemprano tendrá que enfrentar. Si apunta a lo más\nalto en su año clásico, debe prepararse para ese\nchoque."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Tiene sentido, tiene sentido. Quiero decir, tú\ntambién has crecido mucho, así que sí, buen plan."
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Me alegra que lo apruebes... Entonces, ¿cuál es tu\npropósito? ¿Tienes algo planeado?",
+      "color_text_info_list": [
+        "★★★"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Bueno, eh, sobre eso..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "No sonará genial si solo lo digo, así que lo\npondré por escrito para hacerlo más oficial."
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¿Eh? ¿Vas a escribir caligrafía de Año Nuevo?"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Sí! Y mi letra es súper ordenada, así que se verá\nmuy elegante."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Tienes alguna idea genial, Entrenador? Tiene que\nser un propósito que me anime un montón!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Ella realmente me ha puesto en un aprieto. Pero\ncreo que esta conversación podría haberme dado\njusto la idea."
+    },
+    {
+      "name": "Monólogo",
+      "text": "La resolución de Año Nuevo de Twin Turbo debería\nser...",
+      "choice_data_list": [
+        "¡Vencer a Teio!",
+        "Cuidado con los resfriados.",
+        "Haz una buena acción al día."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Vencer a Teio, eh...? ¡Sí! No puedo dejarte toda\nla paliza a Teio, Nature."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Yo soy la archienemiga de Teio! Bueno, déjame\napuntar esto."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Twin Turbo garabatea rápidamente algunas palabras."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Je, ¿qué te parece? ¿Bonito y ordenado, verdad?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Le echo un vistazo al papel para ver..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "\"¡Basura Teio!\""
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Escribiste \"basura\". Estoy bastante segura de que\nel Entrenador dijo \"vencer\"."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Está bien, Entrenador! ¡Vamos a lograr esta meta!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Más tarde, al toparme con Tokai Teio en el\narcade..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Teio! ¡Un duelo! Te enfrento en cualquier juego;\ntú eliges."
+    },
+    {
+      "name": "Tokai Teio",
+      "text": "¿Estás segura? Está bien, ¡elijo un juego de\nbaile!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Wuh... ¿un juego de baile?!"
+    },
+    {
+      "name": "Tokai Teio",
+      "text": "Woohoo! Lo vencí con una combinación perfecta.\n¿Ves? Soy bastante genial en juegos como este. ♪"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Urk, ni siquiera pude completar la primera\ncanción..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Pero apenas estoy empezando! Solo necesito\npráctica. Al final, te venceré. ¡Vas a perder!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al hablar mal de Tokai Teio, Twin Turbo tuvo algo\nde éxito con su resolución de Año Nuevo, pero a\npesar de sus mejores esfuerzos, se fue sin ganar."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Ohh, interesante. Eso tiene sentido. Es importante\nmantenerse saludable y abrigada."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Está bien, lo voy a anotar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Twin Turbo garabatea algunas palabras rápidamente."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Jeje, ¿qué te parece? ¿Bonito y ordenado, verdad?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Eché un vistazo al papel para ver..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "\"Cuidado con el resfriado.\""
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Escribiste \"resfriado.\" Estoy bastante segura de\nque Trainer dijo \"resfriado<i>s.\"</i>"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Está bien, Entrenador! ¡Vamos a hacer que esta\nmeta se cumpla!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hace fr-frío hoy, ¿no?... Siento que me voy a\nresfriar aquí afuera...",
+      "choice_data_list": [
+        "Quizás deberías intentar quedarte dentro hoy.",
+        "Quizás deberías intentar quedarte dentro hoy."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si su propósito de Año Nuevo es de todos modos\n\"cuidado con el resfriado\", eso sería ideal."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Está bien, simplemente disfrutaré el Año Nuevo en\ntu oficina. ¡Juguemos a algunos juegos! ¡Juegos!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Entrenador, tengo hambreee. ¡Quiero comer algo!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Dame bocadillos! ¡Dame dulces!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Grahhh! Mmm! <i>Masticando, masticando...</i> ¡Impulso\nTurbo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de mantenerse alejada del frío con éxito,\nTwin Turbo acampa en mi oficina a toda máquina.\nParece que hoy ha sido un buen respiro para ella."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Uno al día, ¿eh? Sí, eso podría ser algo bueno\npara hacer este año!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Está bien, lo voy a anotar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Twin Turbo garabatea algunas palabras rápidamente."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Jeje, ¿qué te parece? ¿Bonito y ordenado, verdad?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Eché un vistazo al papel para ver..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "\"Una buena lectura al día.\""
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Escribiste \"lectura.\" Estoy bastante segura de que\nTrainer dijo \"hazaña.\""
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Está bien, Entrenador! ¡Vamos a hacer que esta\nmeta se cumpla!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de deliberar bastante, decido adónde\nllevar a Twin Turbo."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Un café de manga? ¿Qué se supone que deba hacer\naquí?",
+      "choice_data_list": [
+        "Leer una serie completa de manga antes de que\ntermine el día."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si termina una serie completa hoy, eso debería\ncontar como su buena lectura."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Una <i>serie completa</i>? Hmm. Está bien, quizás<i>Racing\nQueen</i> debería ser mi elección. ¡Quería leer eso\ndesde hace tiempo!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Entrenador! ¡Aprendí mucho de este manga! ¿Sabías\nque se puede ir más rápido si conduces justo\ndetrás de otro auto?!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Sí, hice bien en elegir este libro. Voy a probar\nalgunas de las cosas que aprendí, seguro."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de una buena lectura, Twin Turbo ha\naprendido varias técnicas nuevas. Algunas de ellas\npodrían serle útiles incluso durante sus\ncarreras..."
+    }
+  ]
+}

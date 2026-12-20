@@ -1,0 +1,314 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Twin Turbo es tímida, terca y le teme a las\npuertas de salida. Antes de su debut, tendremos\nque resolver varios problemas. Por desgracia..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Ugh... ¡Entrenadorrr! No quiero entrar a las cajas\nde salida. ¡No <i>quiero!</i>"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Espera, ya sé: ¡me paro frente a la puerta!\n¡Problema resuelto! ¡Vamos con eso!"
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¿No te das cuenta de lo absurdo que suena eso? ¡No\nhay forma de que corras sin entrar a la puerta!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Entrenadooor, ¡tienes que <i>hacer</i> algo! ¡Quiero\ncorrer, pero odio las puertas!",
+      "choice_data_list": [
+        "Esto es un problema..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su miedo a las puertas es el primer problema que\ndebemos resolver. Si no pasa la prueba de la\npuerta, ni siquiera podrá debutar..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y aun así, las puertas de salida siguen poniéndola\nnerviosa, provocando desde pánico hasta\nberrinches."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sinceramente, estoy perdido. Su odio a la puerta\nestá tan arraigado que parece una parte\nfundamental de ella..."
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Eh, Entrenador. ¿Quieres que te presente a una\namiga? Es casi una experta en este tipo de cosas.",
+      "choice_data_list": [
+        "¿Una experta?"
+      ]
+    },
+    {
+      "name": "Nice Nature",
+      "text": "Sí. Es muy buena gestionando Umamusume. La\nllaman..."
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¡La Dama de Acero!",
+      "color_text_info_list": [
+        "Dama de Acero"
+      ]
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¡Muy bien, esa es tu señal! ¡Sal!"
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "\"Dama de Acero\"... Vaya apodo. Me considero\nresistente, pero no tenía idea de que me vieran\nasí."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Me llamo Ikuno Dictus. Si se trata de la gestión\nde las Umamusume, creo que puedo darte una opinión\no dos.",
+      "choice_data_list": [
+        "Gracias por aceptar ayudarnos, Ikuno Dictus.",
+        "Gracias por aceptar ayudarnos, Ikuno Dictus."
+      ],
+      "color_text_info_list": [
+        "Ikuno Dictus"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sabiendo que hay aspectos de las Umamusume que\nsolo otras Umamusume pueden entender, pido a la\nperspicaz Ikuno Dictus que observe a Twin Turbo."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Raaaaah!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Grrrahhh! Hayyyahhh!"
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "...Ya veo.",
+      "choice_data_list": [
+        "¿Descubriste algo?"
+      ]
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Es increíblemente tímida, pero es completamente\nincapaz de calmarse... Eso es, bueno..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su análisis confirma mis temores. Y a juzgar por\nla expresión de preocupación en su rostro, no\nhabrá una solución rápida."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Por lo que puedo entender, el miedo a las cajas de\nsalida de Turbo está arraigado en lo más profundo\nde su corazón."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Su timidez innata es un instinto de supervivencia,\ny eliminarla no es tan simple como ayudarla a\nsuperar su miedo a las cajas de salida.",
+      "choice_data_list": [
+        "...Lo pensé.",
+        "...Lo pensé."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Sí! ¡Yo también!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mientras Twin Turbo finge entenderlo por completo,\ncontemplo las observaciones de Ikuno Dictus."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si resolver su miedo a las cajas de salida no\nayuda, realmente no tenemos más remedio que tomar\nel enfoque de \"cambio fundamental\".",
+      "choice_data_list": [
+        "Podríamos intentar meditación zen, o terapia de\nconducta..."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Medicación zen? ¿Terapia oral de colmena? No sé\nqué son, pero suenan mal..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "No. No quiero. No quiero hacer nada así. ¡Así soy\nyo! ¡Soy Turbo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "No sorprende que Twin Turbo no esté de acuerdo.\nForzarla es una opción, pero algo me hace dudar..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Hablamos de <i>Twin Turbo</i>. ¿De verdad algo de eso la\n\"corregiría\"?"
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "¿Entrenamiento mental? Eso <i>sería</i> la opción\nortodoxa. Sin embargo..."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Creo que hay un límite a lo que se puede mejorar."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Al final, no puedes hacer que alguien ame lo que\ndetesta. Y si esa persona no está de acuerdo desde\nel inicio, los resultados decepcionarán."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Así es como funciona la gente. Y... también es\nnaturaleza de las Umamusume."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Asiento mientras habla. A pesar de su apodo de\nacero, Ikuno Dictus muestra calidez hacia Twin\nTurbo."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Puede parecer distante, pero realmente toma en\ncuenta las emociones de los demás. Eso me dice que\npodemos confiar en ella."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Entonces, ¿qué vamos a hacer, Entrenador?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "\"Corregir\" los problemas de Twin Turbo está\ndescartado. Lo que significa..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Whaaat? ¿Tú <i>todavía</i> quieres que practique en la\npuerta de salida? No importa cuánto me hagas\npracticar, ¡las seguiré odiando!",
+      "choice_data_list": [
+        "Está bien que las odies."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Wuh? ¿De verdad?",
+      "choice_data_list": [
+        "Sí, ¡aguanta ese sentimiento!",
+        "Sí, ¡aguanta ese sentimiento!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Le explico que quiero que se deje llevar por ese\nodio intenso desde el momento en que pise la\npuerta de salida."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ya sea positivo o negativo, la energía es energía.\nY eso significa..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "(Uf... Nnngh... <i>¡UGH!</i> Odio, odio, <i>odio</i> las puertas\nde salida... ¡Déjenme saliiir!)"
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>¡Clang!</i>"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "LEMME OOOUT! RAAAAAH!"
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Incredible..."
+    },
+    {
+      "name": "Nice Nature",
+      "text": "¡Guau, ¿de dónde salió ese arranque de velocidad?!\n¿Desde cuándo Turbo sale disparada de la puerta\nasí?!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Trainer! Trainer, Trainer, Trainer!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Lo logré! Fue la salida más genial de todas,\n¿verdad?! ¿Verdad?!",
+      "choice_data_list": [
+        "¡Sí, fue perfecto!",
+        "¡Sí, fue perfecto!"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Sí, sí, <i>¡sííí!</i>"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Je, je, je. Todavía no me gustan las puertas, pero\naguantarme el odio con los dientes apretados no\nestá tan mal."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Dejar salir todo ese odio se siente bastante bien.\n¡Es una sensación a la que podría acostumbrarme!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ese es el conflicto que define a Twin Turbo: es\ntímida y se asusta fácil, pero en el fondo es\nmasoquista... y ansía esa sensación de liberación."
+    },
+    {
+      "name": "Monólogo",
+      "text": "El mayor problema de Twin Turbo podría ser su\nmiedo a las puertas, pero aprovechando ese\ntemperamento, al final encontramos la forma de\nsuperarlo."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Muy impresionante, Entrenador. No se me habría\nocurrido convertir su debilidad en fortaleza."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "La gestión de Umamusume es de verdad una labor de\nposibilidades infinitas.",
+      "choice_data_list": [
+        "No habría podido hacerlo sin tus consejos.",
+        "No habría podido hacerlo sin tus consejos."
+      ]
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "...¿Mi consejo?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "El comentario directo de Ikuno Dictus sobre hasta\ndónde se pueden mejorar las cosas ayudó a aclarar\nmis propios pensamientos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Realmente hay enormes beneficios en tener a\nalguien a quien pedir consejo."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "¿Ah, sí? Me alegra saber que mi consejo te fue de\nutilidad.",
+      "choice_data_list": [
+        "¿Te importa si te pido tu opinión en el futuro\ntambién?",
+        "¿Te importa si te pido tu opinión en el futuro\ntambién?"
+      ]
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "¿Hm? ¿Te refieres a que quieres más de mi opinión\nsobre el manejo de Turbo?",
+      "choice_data_list": [
+        "Exacto. Tu consejo sería de gran ayuda.",
+        "Exacto. Tu consejo sería de gran ayuda."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Con tantas peculiaridades de Twin Turbo, no tengo\nninguna posibilidad de guiarla al éxito por mi\ncuenta. Así que, con eso en mente..."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Gracias. Es un honor que tengan tan buena opinión\nde mí."
+    },
+    {
+      "name": "Ikuno Dictus",
+      "text": "Estoy más que dispuesta a seguir prestando mi\nayuda. También espero aprender tanto de Turbo como\nella de mí."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nos damos la mano bajo el cielo a la luz de la\nluna. Con la victoria en la Twinkle Series como\nmeta compartida, iniciamos nuestra asociación."
+    },
+    {
+      "name": "Monólogo",
+      "text": "En Ikuno Dictus, creo haber encontrado a alguien\nlista y dispuesta a brindarle a Twin Turbo un\napoyo real."
+    }
+  ]
+}

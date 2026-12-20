@@ -1,0 +1,36 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Estudiante A",
+      "text": "¿Así que vas a retarla a una revancha... dándole\nesta carta?"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Sí! ¿Genial, verdad? Con solo ver mi desafío, se\nva a animar un montón a enfrentarme."
+    },
+    {
+      "name": "Estudiante A",
+      "text": "Sí, pero... hay tantas palabras mal escritas...\nPuede que no entienda lo que dices."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Grrr... ¡Estúpida ortografía! ¡Ya verás!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Ay, ay, ay...",
+      "choice_data_list": [
+        "¿Estás bien?"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Me duele... la cabeza... Estúpida... ortografía..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Por concentrarse demasiado, Twin Turbo se dio un\nfuerte dolor de cabeza..."
+    }
+  ]
+}
