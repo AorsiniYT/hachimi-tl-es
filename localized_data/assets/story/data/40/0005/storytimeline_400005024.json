@@ -1,0 +1,63 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Un atronador aplauso nos envuelve, felicitando a\n<chrname> por su victoria."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nuestro esfuerzo y trabajo en equipo dieron sus\nfrutos para lograr este logro. No podría estar más\norgulloso."
+    },
+    {
+      "name": "Darley Arabian",
+      "text": "¡Carrera espectacular, corderita! Ah, pero supongo\nque ya has superado ese apodo."
+    },
+    {
+      "name": "Darley Arabian",
+      "text": "Entrenador<username>, sin duda eres la mejor compañera que\ntu aprendiz podría pedir."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Has logrado otra gran hazaña."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "No pasará mucho tiempo antes de que las huellas\nque has dejado en la tierra se conviertan en\nescalones para los viajeros venideros."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Jeje, no veo la hora de ver cómo tus experiencias\nimpulsan a las futuras corredoras a alcanzar aún\nmayores alturas."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "...Sin embargo, tu carrera no termina aquí."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Nuestro deseo eterno es ver el crecimiento y el\néxito de las Umamusume. Y con ese fin, deseamos\nponerlas a prueba."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Hay un escenario en el que quedará claro si la\ncarrera de su aprendiz ha alcanzado la cima del\nlogro...",
+      "choice_data_list": [
+        "¡Los Grandmasters!"
+      ]
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Precisamente. Con base en sus actuaciones pasadas\ny presentes, juzgaremos si <chrname> tiene lo\nnecesario para subirse a ese escenario."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Si nos cruzamos de nuevo, será como rivales.",
+      "choice_data_list": [
+        "¡Por supuesto!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "El SWBC llega a su fin con <chrname> habiendo\ndemostrado con éxito cuánto ha crecido."
+    }
+  ]
+}

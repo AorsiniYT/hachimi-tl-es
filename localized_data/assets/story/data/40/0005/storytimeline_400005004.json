@@ -1,0 +1,251 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "He venido al gimnasio para prepararme para una\nsesión de entrenamiento en el simulador, cuando..."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Bueno, hola, Entrenador <username>."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡Ah, eres ese entrenador que vi en el salón de\ndescanso el otro día! Um... ¡Hola!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Bitter Glasse, una de las aprendices de la\nEntrenadora Kashimoto, me saluda con energía.",
+      "color_text_info_list": [
+        "Bitter Glasse"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ha llamado mucho la atención desde su\nimpresionante debut.",
+      "choice_data_list": [
+        "¿Vienes a entrenar?"
+      ]
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Sí. Con el éxito de su debut, estamos listas para\nempezar a entrenar de verdad para las carreras\nfuturas."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡No puedo esperar a ver qué me espera! ¡Sería\ngenial si el entrenamiento de hoy me llevara al\nlímite!",
+      "choice_data_list": [
+        "¿Prefieres que tu entrenamiento sea difícil?",
+        "¿Prefieres que tu entrenamiento sea difícil?"
+      ]
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "Por supuesto. No puedo volverme más fuerte si mi\nentrenamiento no es lo suficientemente exigente."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Bitter Glasse tiene la vista puesta en ganar una\ncarrera prestigiosa."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡No busco cualquier victoria! ¡Quiero salir\nvictoriosa de una batalla realmente reñida!"
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "Mi sueño es alzar la victoria en un gran escenario\ncontra rivales fuertes y experimentados."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Esto no son solo palabras, por cierto. Ha\ndemostrado que tiene lo que se necesita."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Dadas sus ambiciones, hemos decidido pedirle a\nByerley Turk que la ayude a entrenar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Una decisión natural, si es fuerza lo que busca.\nAunque tengo curiosidad por ver en qué consiste\nrealmente la ayuda de Byerley Turk...",
+      "choice_data_list": [
+        "¿Estaría bien si observo?"
+      ]
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Por supuesto. No me importa en absoluto."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "Haaaaah!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Bitter Glasse supera su exigente rutina con\nentusiasmo."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "<i>Haa... Haa...</i> ¡Uff, está difícil—pero está genial!"
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Sin duda es un entrenamiento agotador, pero nada\nque no puedas manejar, en mi opinión."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡Me conoces bien! Está bien, pasemos al siguiente\nejercicio."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Es impresionante lo bien que logra mantener la\nvelocidad y la fuerza de sus zancadas a pesar de\nlo mucho que estos ejercicios la están agotando."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Su fuerza física la distingue de todas las demás\ncorredoras que debutaron este año."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Y nunca la he oído quejarse. Ella es realmente el\nejemplo de una trabajadora incansable."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Su fortaleza también se nota en su complexión."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Eso ayudará a ampliar el abanico de posibilidades\nen cuanto a su entrenamiento."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Podría ser buena idea hacerla correr en tierra y\ncésped profundo para fortalecer aún más su físico.",
+      "choice_data_list": [
+        "¿Quieres que su entrenamiento sea aún\n<i>más</i>riguroso?!"
+      ]
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Muchas corredoras del extranjero tienen un físico\nmucho más resistente. Si quiere correr a nivel\ninternacional, es una opción que conviene tener en\ncuenta."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Ya veo... Sería una forma de añadir intensidad sin\nsobrecargar su agenda."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Bueno... ¿Ya ves por qué vinimos a ver a Byerley\nTurk?",
+      "choice_data_list": [
+        "Parece muy estricta..."
+      ]
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Jeje. Quizás, pero como puedes ver por ti misma,\nBitter Glasse tiene ganas de fortalecerse."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Y como el pensamiento de Byerley Turk se centra en\nla disciplina, una corredora fuerte es su ideal."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Así que en cuanto al entrenamiento de Bitter\nGlasse, ella puede ofrecer sabiduría que a mí\nnunca se me ocurriría."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Byerley Turk, propongo que probemos tus ideas.\nPero no en ejercicios que exijan velocidad."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Así que quieres centrarte primero en perfeccionar\nsu físico. Me parece bien. En ese caso..."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡Gracias por tu orientación hoy, entrenadora\nKashimoto!"
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "De nada, y buen trabajo. ¿Cómo te pareció la\nsesión de hoy?"
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡Fue <i>increíble!</i> Sentí que llevaba mi cuerpo al\nlímite, pero sin que fuera abrumador."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡Jeje! Apuesto a que me volví mucho más fuerte\nsolo con el entrenamiento de hoy."
+    },
+    {
+      "name": "Monólogo",
+      "text": "A pesar de lo exigente que pareció su sesión de\nentrenamiento, Bitter Glasse parece más emocionada\nque agotada.",
+      "choice_data_list": [
+        "Parece que te estás divirtiendo mucho.",
+        "Parece que te estás divirtiendo mucho."
+      ]
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "Desde que la Entrenadora Kashimoto aceptó\nentrenarme, me estoy divirtiendo más que nunca."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "Siempre pensé que tener un entrenador significaba\nintercambiar libertad por fuerza."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡Pero ella me anima a hacer lo que quiero y\ntrabaja conmigo para que yo pueda ponerme más\nfuerte!"
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "Planea mi rutina al detalle y también cuida mi\nsalud. ¡Estoy viviendo el mejor momento de mi vida\ngracias a todo su apoyo!"
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Jeje. Tener una aprendiz tan abierta y receptiva\ncomo tú también hace que cada día sea agradable\npara mí."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Mientras sigamos así, solo será cuestión de tiempo\nantes de que tu sueño de competir en una batalla\nintensa se haga realidad."
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Dicho esto, he preparado un calendario de tus\nfuturas carreras."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡No puede ser! ¿Ya elegiste las carreras en las\nque voy a correr?"
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "El éxito en los Clásicos añade prestigio a la\ncarrera de cualquier corredora.",
+      "color_text_info_list": [
+        "Clásicos"
+      ]
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Propongo que apuntemos a una carrera de primavera\nque sirva como trampolín hacia ellos."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡Guau, los Clásicos... Jeje! Me suena bien."
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "¡Un momento, voy a dar otra vuelta! Por fin me\nhabía agotado, pero después de esta charla, ¡estoy\nllena de energía otra vez!"
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "¡Espera!"
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "...Bueno, supongo que está bien. Sigue así, Bitter\nGlasse."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Bitter Glasse quiere ponerse más fuerte. La\nEntrenadora Kashimoto quiere apoyarla. Y Byerley\nTurk tiene la sabiduría que necesitan."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Está claro lo decididas que están las tres a\ntrabajar juntas por un objetivo común."
+    }
+  ]
+}
