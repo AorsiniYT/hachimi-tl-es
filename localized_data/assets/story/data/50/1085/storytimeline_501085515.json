@@ -1,0 +1,215 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Una mañana voy temprano a mi oficina, con la\nesperanza de adelantar el trabajo del día, cuando\nveo a Daiichi Ruby."
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "Vendremos a recogerla a las seis de la tarde\nnuevamente."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Muy bien. Los estaré esperando."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Últimamente parece bastante ocupada, teniendo que\nasistir a una fiesta tras otra.",
+      "choice_data_list": [
+        "(Me pregunto si hay algo que pueda hacer.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Estoy revisando el horario que me compartió cuando\nde repente me llega una idea como un rayo.",
+      "choice_data_list": [
+        "(¡Ya sé!)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...¿Qué estoy viendo?",
+      "choice_data_list": [
+        "¡Ya configuré los números por ti!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Antes de que llegara Daiichi Ruby, ingresé todos\nlos datos necesarios en su equipo de\nentrenamiento."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Muchas gracias por su ayuda."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...¿Qué es exactamente esto?",
+      "choice_data_list": [
+        "¡Te estoy guardando un asiento!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Antes de que llegara, le guardé un asiento en la\ncafetería para el almuerzo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No estoy seguro de que sea de mucha ayuda, pero\nespero que sea mejor que no hacer nada."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Con eso en mente, decido sacar todo su equipo de\nentrenamiento de antemano para que pueda empezar\nde inmediato, cuando..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>¡Resbalón!</i>",
+      "choice_data_list": [
+        "(¡Ay, no!)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Incapaz de soportar el peso del equipo, ¡mi pie\nresbala y caigo! Supongo que me he estado\nexigiendo más de lo que pensaba..."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "¡Cielos! ¿Estás bien?"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "¡Ay, hombre, te raspaste! ¡Vamos a la enfermería!"
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "¿Puedes ponerte de pie? No hace falta que te\nexijas. Podemos ir con calma.",
+      "choice_data_list": [
+        "Gracias. Perdón por la molestia..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Ah... Parece que la enfermera salió un momento."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Bueno, podemos darle primeros auxilios básicos por\nahora... ¿Eh?"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "¿Qué es eso sobre la mesa?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mejiro Ryan ha visto desinfectante y vendajes ya\ncolocados sobre la mesa, junto con una pomada\nelegante que no reconozco."
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Vaya, esta es una pomada muy cara.",
+      "choice_data_list": [
+        "Really?",
+        "Really?"
+      ]
+    },
+    {
+      "name": "Mejiro McQueen",
+      "text": "Sí. También es muy efectiva. Solo se puede comprar\npor pedido especial."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "¡Oh! Ahora que lo pienso, vi a Ruby a lo lejos\nmirándonos hace un rato."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Me pregunto si quizás preparó esto para ti.",
+      "choice_data_list": [
+        "¿Tú crees?"
+      ]
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Digo, ¡no es raro que las estudiantes hagan cosas\nasí por sus entrenadores! Aunque no lo sé con\ncerteza...",
+      "choice_data_list": [
+        "(...¿Ruby hizo esto?)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me parece un poco extraño, pero no se me ocurre\notra conclusión dadas las circunstancias. Por\nahora, decido usar la pomada."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Empiezo a sentir los efectos casi de inmediato."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Te ves bien. ¿Empezamos nuestro entrenamiento?",
+      "choice_data_list": [
+        "¡Estoy completamente curado!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Oh?",
+      "choice_data_list": [
+        "Sí, gracias a esa pomada."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Todavía no estoy seguro de si vino de ella o no,\npero suponiendo que así fue, sigo adelante."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Me alegra que haya sido útil."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su confirmación me hace sonreír.",
+      "choice_data_list": [
+        "Tendré más cuidado de ahora en adelante.",
+        "¡Muchas gracias!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...No. Cuando se trata de problemas causados por\nmis obligaciones personales, no hay razón para que\nte exijas."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Dicho eso..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "La eficiencia de nuestras sesiones de\nentrenamiento ciertamente ha aumentado. Lo\nagradezco."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sus palabras de agradecimiento me llenan de\nalegría. Mientras mis acciones resulten útiles, me\ngustaría seguir haciendo todo lo que pueda por\nella."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Estoy tan conmovido por lo que hizo por mí que\nalzo la voz sin querer."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Estoy bastante acostumbrada a tratar lesiones."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Supongo que eso explica por qué pudo preparar los\nsuministros médicos tan rápido. De todos modos,\nagradezco mucho lo que hizo por mí."
+    }
+  ]
+}

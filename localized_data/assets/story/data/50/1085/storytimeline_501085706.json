@@ -1,0 +1,200 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Un día, mientras salgo con Daiichi Ruby..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por favor, sigue sin mí. Tengo unos asuntos\npersonales que atender antes de volver a la\nacademia.",
+      "choice_data_list": [
+        "Si queda de camino, con gusto te acompaño."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No diría que queda de camino. Voy a ver una lucha\nlibre profesional.",
+      "choice_data_list": [
+        "¡¿En serio?!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Una empresa de un pariente mío patrocina el\nevento... ¿Pasa algo?"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¿Eh? ¿Ruby? ¿Qué haces en un lugar como este? No\nme digas que te interesa la lucha libre."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Vine a ver el combate."
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡¿Qué?!",
+      "choice_data_list": [
+        "Sorprendente, ¿no?",
+        "Sorprendente, ¿no?"
+      ]
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Sorprendente, impactante... pasmoso. Nunca imaginé\nque a alguien como Ruby le gustara la lucha libre."
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Pero verlo con una amiga es mucho más divertido,\n¡así que veámoslo juntas!"
+    },
+    {
+      "name": "Niño A",
+      "text": "¡Vamos, Mysterious Mask! ¡Sé que hoy vas a ganar!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "No puede ser... ¡Mira qué pequeño es comparado con\nsu rival!"
+      ]
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Sí, pero su velocidad y técnica tan pulidas\ncompensan de sobra la desventaja de tamaño!\n¡Mysterious es simplemente increíble!"
+    },
+    {
+      "name": "Niño B",
+      "text": "¡Agh! ¡Cuidado, Mysterious!",
+      "choice_data_list": [
+        "No veo cómo va a salir de esta...",
+        "No veo cómo va a salir de esta..."
+      ]
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Está bieeen!"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Con el público de su lado, puede escapar de\ncualquier situación complicada y arrebatar la\nvictoria de las fauces de la derrota! ¡Es la\nestrella brillante de todos!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Comentarista",
+      "text": "¡Y Mysterious da vuelta la situación con un\nfurioso contraataque tras otro!"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Oh, ¿viste esa pose?! ¡Aquí viene su movimiento\nfinal!",
+      "choice_data_list": [
+        "¡YEAAAH!"
+      ]
+    },
+    {
+      "name": "Comentarista",
+      "text": "Se lanza desde las cuerdas, girando como un\nresorte que se desenrolla, y... ¡es un golpe!"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡BUENOOOOO!"
+    },
+    {
+      "name": "Espectadores",
+      "text": "¡MYS-TE-RIO-US! ¡MYS-TE-RIO-US!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Oh, hombre! ¡Otra pelea fantástica de Mysterious!"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡No importa cuántas veces lo derriben, siempre se\nvuelve a levantar! ¡Absorbe todos los vítores y\nluego se lleva la victoria! ¡Es lo mejor!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me dejé llevar por la emoción, así que muero por\nver la reacción de Daiichi Ruby. Me giro para\nmirarla, y...",
+      "choice_data_list": [
+        "Vaya, ¿estás llorando?"
+      ]
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Lo entiendo totalmente! ¡Es imposible no\nemocionarse al presenciar una batalla tan feroz!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...No es eso. Había tanto polvo en el aire por los\npisoteos en las gradas que algo me entró en los\nojos."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pienso informar a la administración que deben\nesforzarse más en la limpieza del recinto."
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "Uf, qué dura...",
+      "choice_data_list": [
+        "Pensé que te había conmovido esa actuación tan\nincreíble...",
+        "¿Entonces no te gustó de verdad?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No especialmente. Sin embargo, puedo reconocer que\nfue un evento bien planeado y ejecutado pensando\nen la satisfacción del público."
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Dios mío! Qué desperdicio... ¡esto es un deporte\nsobre la <i>pasión!</i>"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Ya está decidido! ¡Algún día te llevaré a otra\npelea!"
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Encontraré un evento estelar que te garantizo que\nte acelerará el corazón!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por favor, no se moleste por mi causa. Le aseguro\nque no es necesario. Me retiro ahora... buenos\ndías, El."
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¿¡Qué?! ¡Pero si vamos por el mismo camino!\n¡Espérame!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y así, el extraño enfrentamiento de hoy entre la\nlucha libre y la sensibilidad de una familia\nprominente termina con Daiichi Ruby siendo la de\nsiempre."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "La pelea estuvo bien montada y llena de drama.\nTuvo al público al borde de sus asientos."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Así que, como pieza de entretenimiento, la\nencontré muy pulida."
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¡Eso es la lucha libre! Suena a que la pelea fue\ntan intensa que hasta te aceleró el corazón."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No, me temo que no pude compartir tu entusiasmo."
+    },
+    {
+      "name": "El Condor Pasa",
+      "text": "¿¡Qué?! ¿¡Tu corazón es de piedra?!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ni siquiera una pelea tan intensa como esa bastó\npara conmover a Daiichi Ruby. El evento de lucha\nlibre de hoy es una prueba más de su naturaleza\ninquebrantable."
+    }
+  ]
+}

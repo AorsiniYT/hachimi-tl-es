@@ -1,0 +1,451 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Ya entramos en la segunda mitad del campamento de\nverano. Nuestro objetivo ha sido aprovecharlo al\nmáximo, pero..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Ah!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Phew...",
+      "choice_data_list": [
+        "¡¿Estás bien?!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby tropezó y cayó durante un trote\nligero."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Solo se me enredó el pie en la arena. No hay de\nqué preocuparse.",
+      "choice_data_list": [
+        "¿No te lastimaste?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Estoy bien."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Había oído que de pequeña tuvo problemas en las\npiernas, así que me preocupa... pero parece que de\nverdad está bien. Aun así...",
+      "choice_data_list": [
+        "(Está claramente agotada.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby se ha estado exigiendo día y noche\ndesde que empezó el campamento de verano."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Todo su esfuerzo es para prepararse para el Shuka\nSho, la última corona del recorrido de la Triple\nTiara que nos espera después del Rose Stakes.",
+      "choice_data_list": [
+        "(Todavía no ha logrado correr a su máximo\npotencial en carreras de media distancia...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su entrenamiento llegó a un callejón sin salida.\nMe encantaría que se tomara un descanso para\ndespejar la mente y dejar que su cuerpo se\nrecupere, pero no creo que acepte.",
+      "choice_data_list": [
+        "...¡¿Helios?! ¡¿Cuándo llegaste?!"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Waheeey! ♪ ¡Rubae siempre tiene un papel\nprotagónico en el show de Helios! ☆"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Por cierto, ¿acabas de caerte?! ¿Estás bien?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Estoy bien. Fue una pena que tuvieras que ver eso."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡No pasa nada! Si acaso, ¡me dan ganas de llevarte\na casa y cuidarte!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Me siento la Uma más afortunada del mundo desde\nque te conocí! ¡Gracias, universo! ♪",
+      "choice_data_list": [
+        "(En realidad, esto podría funcionar...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Decido charlar con Daitaku Helios mientras tomamos\nun respiro. Tal vez hablar con alguien tan\ndistinta ayude a Ruby a despejar la mente.",
+      "choice_data_list": [
+        "¿Estás en un descanso, Helios?"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "No. ¡Solo vine a charlar!",
+      "choice_data_list": [
+        "¿En serio? ¿Eso no significa que sigues...?"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Sí! ¡Sigo entrenando! ¡Pero todo bien!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡El entrenamiento va con la vibra! ☆ Si veo a mi\namorcito, ¡ahí estoy!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Lamento si te preocupé antes."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pero como puedes ver, estoy perfectamente bien.\nPor favor, vuelve a tu entrenamiento.",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿Qué, ya?! ¡Pero quiero pasar más tiempo contigo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby aún no ha logrado despejar la mente.\nAunque no podamos superar este muro en su\nentrenamiento, al menos me gustaría aliviar algo\nde su tensión acumulada.",
+      "choice_data_list": [
+        "Oigan, ¿por qué no entrenan juntas?"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Ahora <i>esa</i> sí es una idea genial! Por eso eres un\ncrack."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Propongo una rave de planchas emocionante o un\nmaratón de concentración total.",
+      "choice_data_list": [
+        "¡Rave de planchas emocionante!",
+        "¡Maratón de concentración total!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No entiendo bien qué es, pero no puede ser peor\nque la otra opción. Y si solo son planchas, habrá\npocas probabilidades de lesión."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Waheeey! ¡Entendido!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Estás seguro, Trainer?",
+      "choice_data_list": [
+        "¡Un core fuerte es importante para casi todo!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Bien, aquí es donde se hace la rave!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daitaku Helios nos lleva a una sala grande en uno\nde los edificios del campamento... donde\nencontramos un club en toda regla.",
+      "choice_data_list": [
+        "¡¿Qué es este lugar?!"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿Esto? ¡Es algo que armé con mi banda! ☆ ¡Vamos!\n¡La fiesta ya empezó!"
+    },
+    {
+      "name": "Amigo de Helios",
+      "text": "¡Wooo! ¡Me encantan las planchas!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Las Umamusume se mueven al ritmo de la música\nenergética, haciendo varios ejercicios, como\nplanchas de araña y escaladores.",
+      "choice_data_list": [
+        "¡Es como si hubiéramos entrado a otro mundo!"
+      ]
+    },
+    {
+      "name": "Amigo de Helios",
+      "text": "¡Oigan! No se queden ahí paradas, ustedes dos...\n¡Oh! ¡D-Daiichi Ruby!"
+    },
+    {
+      "name": "Amigo de Helios",
+      "text": "¡Ey, DJ! ¡Ponte al tanto! Tenemos una invitada\nespecial... ¡cambia la pista!"
+    },
+    {
+      "name": "DJ Umamusume",
+      "text": "¡En eso!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>Ta-ta-ta, tra-la-laaa... ♪</i>",
+      "choice_data_list": [
+        "...¡¿De verdad están poniendo música clásica?!"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Yooo, buen trabajo, DJ!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Yo te cuido bien, Rubae! ¡A darle a las planchas!\n♪"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Aunque la sala parece un club, el ambiente es\namistoso y relajado. En medio de esta escena,\ntodas las miradas se dirigen a Daiichi Ruby..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Me temo que debo rechazar tu amable oferta."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Ouch!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿Supongo que este tipo de cosas te pone nerviosa,\neh?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No es... para mí. Sin embargo..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "La combinación de música y unidad de equipo sí\nmejora la efectividad del entrenamiento para\nalgunas."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que es buena idea desarrollar el método más\nefectivo para uno mismo."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "...!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "No sé por qué, ¡pero me gustas aún más!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>Dum, dum, dum... ♪</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby se para junto a Daitaku Helios y, por\nun breve momento, parece estar absorbiendo la\nmúsica."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de despedirnos de Daitaku Helios,\ncontinuamos nuestro entrenamiento."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No tengo idea de qué podría ser, y por eso mismo\nlo quiero. Creo que algo nuevo podría ser justo lo\nque necesitamos."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Oh, claro que sí! ¡Yo me encargo!",
+      "choice_data_list": [
+        "Ahora, Ruby..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Por qué no me muestras un ejemplo primero,\nTrainer?",
+      "choice_data_list": [
+        "¿Yo?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Parece ser un tipo de entrenamiento con el que no\nestás familiarizado."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Agradecería que lo probaras primero y luego\ndecidieras si me será útil o no."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Eso tiene sentido. Y como ventaja, ella descansará\nun poco mientras yo lo pruebo.",
+      "choice_data_list": [
+        "Helios, ¿puedes explicármelo primero?",
+        "Helios, ¿puedes explicármelo primero?"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Claro! ☆ ¡Ven acá!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Y le digo a Palmster: \"¿No es como totalmente\ndistinto? Súper emotivo ahora mismo.\"",
+      "color_text_info_list": [
+        "Palmster"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Luego digo: \"¿De verdad <i>estamos</i> a punto de tener\nuna guerra de salpicaduras?\" Y salto directo al\nagua... ¡fue una locura de tanta salpicadura!",
+      "choice_data_list": [
+        "Uh-huh...",
+        "Uh-huh..."
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Y no vas a creerlo, ¡pero Palmster traía un traje\nde baño debajo del conjunto deportivo! ¿No es\nsúper injusto?!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Pero ella dijo: \"¡No, eso es <i>amor!</i> ☆\" Resulta que\nsabía que yo iría directo a la playa, ¡así que lo\nllevaba puesto para poder acompañarme de\ninmediato!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿No es la mejor? ¡Me quiere muchísimo! Bueno, ¡<i>es</i>\nmi mejor amiga! Ah, y déjame contarte sobre Jordan\ny City...",
+      "choice_data_list": [
+        "Espera, un momento.",
+        "Espera, un momento."
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿Qué onda?",
+      "choice_data_list": [
+        "¿Qué tipo de entrenamiento es este exactamente?"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Es un maratón de concentración!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "O sea, me encanta hablar, pero mis amigas dicen\nque algunos piensan que soy DEMASIADO intensa."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Y pensé que escucharme es básicamente como\nentrenar! ¡Jajaja!",
+      "choice_data_list": [
+        "¿Entonces el entrenamiento es ver cuánto\naguantamos escuchando?",
+        "¿Entonces el entrenamiento es ver cuánto\naguantamos escuchando?"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Va! ☆"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Confío en que ya has tomado una decisión,\nEntrenador."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Crees que el entrenamiento de Helios es necesario\npara mí?",
+      "choice_data_list": [
+        "...No."
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿¡Quééé?! ¿¡Lo dices en serio?!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Eh, igual sigo feliz, así que da igual. ♪",
+      "choice_data_list": [
+        "¿Lo estás? ¿Por qué?"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Je, je... ¡Eso sería contarlo todo! ☆"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Es tan tierna. ♪"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de despedirnos de Daitaku Helios, seguimos\ncon el entrenamiento."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "<i>Haa... Haa...</i>",
+      "choice_data_list": [
+        "Deberíamos tomar un descanso pronto."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No... todavía no. Voy a correr una vuelta más."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si logro una más, creo que...",
+      "choice_data_list": [
+        "...¿Acabas de darte cuenta de algo?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No, discúlpame. Terminemos por hoy.",
+      "choice_data_list": [
+        "Buena idea. Hoy lo hiciste genial."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gracias."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al final no encuentro una solución clara a nuestro\nproblema, pero creo que tenemos que decidir\npronto.",
+      "choice_data_list": [
+        "(¿Seguimos insistiendo o vamos con lo que mejor se\nle da?)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tras visitar la casa de Daiichi Ruby, donde conocí\nla historia y los logros de su familia, creo\nentender por qué está tan enfocada en el camino\nconvencional.",
+      "choice_data_list": [
+        "(Sin embargo, lo más importante es...)"
+      ]
+    },
+    {
+      "name": "Madre de Ruby",
+      "text": "Ruego que puedas sacar a relucir lo que más brilla\nen ella."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ya sé qué camino permitirá que Daiichi Ruby brille\ncon más fuerza.",
+      "choice_data_list": [
+        "(Voy a recomendarle que se cambie a velocista\ndedicada.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Aunque vaya en contra de sus sentimientos, es una\ndecisión que debo tomar. Ese es mi trabajo como\nentrenador de la heredera de la magnificencia."
+    }
+  ]
+}

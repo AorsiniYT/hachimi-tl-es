@@ -1,0 +1,37 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Ruby's Butler",
+      "text": "Disculpe, señorita... ¿Seguirá adelante con la\ncena programada? Quizá debería descansar hasta que\nse le pase el dolor de cabeza."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No. No puedo permitirme descansar por algo así.",
+      "choice_data_list": [
+        "¿Qué pasa?",
+        "¿Qué pasa?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No es algo que te concierna."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si me disculpas, mis clases están por empezar."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Esto es... ngh... nada...)"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby sigue sufriendo de dolor de cabeza\npor un tiempo."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Ruby's Butler",
+      "text": "Lamento que haya tenido que lidiar con esto tan\ntarde por la noche."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Solo estaba cumpliendo con mi deber. Ahora, si no\nhay nada más, me retiro...",
+      "choice_data_list": [
+        "¿No descansaste mucho ayer?",
+        "¿No descansaste mucho ayer?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Buenos días. Y no, no descansé. Surgió algo\nurgente."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pero sí descansé <i>algo</i>, así que no será necesario\ncambiar nuestro horario de entrenamiento...\n¿Empezamos?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Parece que Daiichi Ruby tiene algo de falta de\nsueño tras lidiar con un asunto en casa."
+    }
+  ]
+}

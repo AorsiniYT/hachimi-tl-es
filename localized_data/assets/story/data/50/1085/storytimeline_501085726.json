@@ -1,0 +1,35 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Un día, mientras salía con Daiichi Ruby..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Esos son muñecos de Umamusume."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby mira una máquina de garra llena de\npeluches de Umamusume.",
+      "choice_data_list": [
+        "Son \"Cuties\". Están muy de moda ahora."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿En serio?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sigue mirando fijamente los peluches. No lo habría\nimaginado, pero creo que en realidad le interesan.\nEn ese caso...",
+      "choice_data_list": [
+        "Quizá lo intente."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "¡De ninguna manera puedo fallar ahora!"
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Un día, justo cuando salgo del distrito comercial\ndespués de hacer unos mandados...",
+      "choice_data_list": [
+        "Ah, Ruby."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hola, Trainer.",
+      "choice_data_list": [
+        "¿Qué haces por aquí?"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Es raro ver a Daiichi Ruby en el distrito\ncomercial, así que me pregunto por qué\nestá aquí. Entonces ella mira un taller de\nreparación de autos al final de la calle."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Mi mayordomo notó un problema con nuestro auto de\ncamino a casa. Tenemos un contrato con este taller\ny estábamos cerca, así que lo trajimos para una\nrevisión."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Parece que va a tomar algo de tiempo, así que iba\na irme a casa sola cuando te vi desde el otro lado\nde la calle.",
+      "choice_data_list": [
+        "¿Entonces me esperaste?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Bueno, vamos al mismo lugar y tenemos algo que\nhablar. Decidí que sería el uso más eficiente de\nmi tiempo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ahora, ¿nos vamos?",
+      "choice_data_list": [
+        "¡Ah, perdón! ¿Podrías esperar un minuto?"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Acérquense y prueben suerte con nuestra rifa de\nAño Nuevo! ¡El gran premio de este año es unas\nvacaciones en aguas termales para dos!",
+      "color_text_info_list": [
+        "vacaciones en aguas termales"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Los ganadores del primer premio reciben una\nhamburguesa de zanahoria deluxe, el segundo un\nfardo de zanahorias y el tercero una sola\nzanahoria."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡No dejes pasar esta oportunidad! ¡Consigue un\nboleto ahora y gira para tener la oportunidad de\nganar!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Una rifa.",
+      "choice_data_list": [
+        "Quiero intentarlo antes de volver."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Está perfectamente bien. No creo que tome mucho\ntiempo.",
+      "choice_data_list": [
+        "¿Tú también quieres intentarlo?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que me abstendré.",
+      "choice_data_list": [
+        "¡Me lo imaginaba!",
+        "¡Me lo imaginaba!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Jalo la palanca de la máquina de rifas mientras\nDaiichi Ruby observa."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Una pequeña bola de plástico cae de la abertura\ndel tambor..."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Santo cielo! ¡Tenemos un ganador del gran premio!\n¡Venga a recoger el cupón para sus vacaciones en\naguas termales! ¡Felicitaciones!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Felicidades.",
+      "choice_data_list": [
+        "¡Gracias!"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Vaya, alguien parece feliz! ¡Eso es lo que me\ngusta ver! ¿Te gustan mucho las aguas termales,\neh?",
+      "choice_data_list": [
+        "¡Creo que un viaje relajante es justo lo que\nnecesito!"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Parece que debes estar trabajando bastante duro...\nOh, ¡tienes una insignia de entrenador! Supongo\nque eso te <i>convierte </i>en estudiante de la Academia\nTracen...",
+      "color_text_info_list": [
+        "Academia Tracen"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Ahhh, ya entiendo. Eres bastante dura con tu\nentrenador, ¿eh? ¡Eso no está bien! Tienes que ser\nmás amable.",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Lo tendré en cuenta. Gra—",
+      "choice_data_list": [
+        "Ella es amable."
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Oh?",
+      "choice_data_list": [
+        "De hecho, es muy amable."
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Ah... ¡Claro! Perdón por hablar de más. ¡Espero\nque ustedes dos disfruten sus vacaciones!",
+      "choice_data_list": [
+        "¡Gracias!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No creo que \"agradable\" sea la palabra adecuada.",
+      "choice_data_list": [
+        "¿Qué?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Antes, en el distrito comercial, dijiste que yo\nera \"agradable\"."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Antes que nada, debo decirte que no hace falta que\nte preocupes por mis sentimientos."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Además, si de verdad querías defenderme,\n\"agradable\" difícilmente es la descripción\nadecuada.",
+      "choice_data_list": [
+        "Tienes razón. Lo que <i>debí</i> haber dicho es...",
+        "Tienes razón. Lo que <i>debí</i> haber dicho es..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Solo dije \"agradable\" porque el hombre dijo que\nella debería ser más amable. Lo que realmente\nquería decir era que Daiichi Ruby me trata\nperfectamente bien.",
+      "choice_data_list": [
+        "Eres muy respetuosa."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ya veo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Por favor, avísame cuando hayas decidido la\nfecha de tus vacaciones.",
+      "choice_data_list": [
+        "¡Creo que por ahora solo voy a guardar el boleto!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No estoy en posición de tomarme unas vacaciones\ntranquilas ahora mismo. No me daré un premio hasta\nestar satisfecho con mis logros y mi crecimiento\npersonal.",
+      "choice_data_list": [
+        "¡Seguiré trabajando hasta ser más como tú!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...No hace falta que seas como yo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Dicho eso... creo que es maravilloso seguir\ntrabajando por una meta hasta estar satisfecho\ncontigo mismo.",
+      "choice_data_list": [
+        "¡Gracias!",
+        "¡Gracias!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y así, decido guardar el boleto hasta sentir que\nme he ganado un relajante baño en un manantial\ntermal."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Parece que tenemos otro ganador del primer\npremio! ¡Felicitaciones! ¡Recibes una hamburguesa\nde zanahoria de lujo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Esta hamburguesa de carne es absolutamente\ndeliciosa! ¡Y mira nada más lo grande que es!"
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Es del tamaño perfecto para compartir con tu\namiga, ¿no crees?",
+      "choice_data_list": [
+        "¿Quieres un poco, Ruby?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No, gracias. Disfruta tu premio.",
+      "choice_data_list": [
+        "¡Sabía que dirías eso!",
+        "¡Sabía que dirías eso!"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "...¿Ruby? ¿Como la de... la familia de la\nmagnificencia?!",
+      "choice_data_list": [
+        "Sí, ella es Daiichi Ruby."
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Eh, en ese caso, ¡de verdad me encantaría que\nprobaras esta hamburguesa de carne! ...¿Por favor?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Puedo pedirte que expliques por qué?"
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Me gustaría tener tu visto bueno! Seguro tienes\nun paladar muy exigente."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Esta hamburguesa de carne de zanahoria de lujo es\nel orgullo de todo el distrito comercial! ¡Seguro\ncomplacerá a <i>cualquiera</i> que la pruebe!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "¿Qué quieres hacer?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Puedo darte mis impresiones personales sobre el\nsabor, si eso sirve."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Sí, eso es todo lo que necesito! ¡Muchísimas\ngracias!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby y yo volvemos a la academia y comemos\nla hamburguesa de carne juntos.",
+      "choice_data_list": [
+        "(¡Está muy buena! Pero...)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "La expresión de Daiichi Ruby no ha cambiado. Aun\nasí, sigo mirándola con nerviosismo, preguntándome\nqué pensará."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al día siguiente..."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Entonces... ¿qué te pareció?!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "<i>Gulp...</i>"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Estaba absolutamente deliciosa."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡SÍÍÍÍÍ!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Supongo que todos en el distrito comercial estaban\nesperando con ansias, pues los vítores y aplausos\nresuenan desde todas direcciones en respuesta a su\nrespuesta."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Tenemos un ganador del segundo premio! ¡Es tu día\nde suerte! ¡Te vas a casa con un haz de\nzanahorias!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Te llevaste un buen premio! ¡Nuestras zanahorias\nson buenísimas!"
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Eres estudiante de la Academia Tracen, ¿verdad?\nApuesto a que te encantan las zanahorias.",
+      "color_text_info_list": [
+        "Academia Tracen"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Las zanahorias son muy nutritivas, así que hago lo\nposible por comerlas cuando puedo."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "...Eh, supongo que eso significa que te gustan,\n¿no?",
+      "choice_data_list": [
+        "Son una parte necesaria de su dieta."
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Entendido! Bueno, ¡asegúrate de disfrutarlas!",
+      "choice_data_list": [
+        "Pero son muchísimas..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si no puedes comerlas todas, tengo una sugerencia.",
+      "choice_data_list": [
+        "Entonces lo dejo en tus manos."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Muy bien."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por favor, envía estas zanahorias a la cafetería\nde la Academia Tracen."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Puedo pedir prestados un bolígrafo y papel?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Unos días después..."
+    },
+    {
+      "name": "Estudiante A",
+      "text": "¡Guau, mira! ¡Hoy vuelven a tener ensalada de\nzanahoria todo lo que puedas comer! ¡Genial!"
+    },
+    {
+      "name": "Estudiante B",
+      "text": "Escuché que donaron las zanahorias de forma\nanónima a la cafetería con una nota escrita con\nuna letra súper elegante. ¡Apuesto a que son de\nalgún caballero distinguido!",
+      "choice_data_list": [
+        "¿Un caballero distinguido, eh?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Yo también necesito almorzar. Disculpa,\nTrainer."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Miren aquí! ¡Has ganado el tercer premio! ¡Aquí\nestá tu zanahoria!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Lamento solo poder darte una, ¡pero espero que la\ndisfrutes!",
+      "choice_data_list": [
+        "¿Por qué no la tomas tú, Ruby?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Agradezco el gesto, pero deberías comerla tú.",
+      "choice_data_list": [
+        "Pero no creo que pueda..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No me hago ilusiones sobre mis habilidades\nculinarias. Si la preparara yo mismo, sé que no\nsería nada especial."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Cocinar las zanahorias en aceite mejora la\nabsorción del betacaroteno.",
+      "choice_data_list": [
+        "¿En serio?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Hay algo más que necesites hacer, o podemos\nvolver a la academia?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Vuelvo a mi lugar y cocino la zanahoria en aceite\ncomo sugirió Daiichi Ruby. Al probarla, sale\nligeramente dulce.",
+      "choice_data_list": [
+        "(Pero no la llamaría nada especial...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Aun así, gracias a la sugerencia de Daiichi Ruby,\ndebería ser un poco más nutritiva de lo que habría\nsido de otra forma. Me siento un poco más\nsaludable ahora... supongo."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Ohhh, mala suerte! ¡Parece que sacaste un boleto\nvacío! ¡Toma este paquete de pañuelos como premio\nde consolación!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Un premio de consolación...",
+      "choice_data_list": [
+        "Aw..."
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Estas cosas pasan a veces! ¡Siempre hay una\npróxima vez!",
+      "choice_data_list": [
+        "Es cierto. Si hago un poco más de compras,\nentonces—"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No quiero ser grosera, pero por favor no te\navergüences."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ya tienes tus resultados. Es mejor aceptar la\nrealidad y arreglártelas con lo que hay."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si hay un premio que de verdad deseas, consíguelo\npor tus propios medios y no por suerte.",
+      "choice_data_list": [
+        "Cierto. Lo siento..."
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Yo, eh, también lo siento."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Está bien."
+    }
+  ]
+}

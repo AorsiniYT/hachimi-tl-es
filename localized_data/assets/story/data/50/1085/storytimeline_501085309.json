@@ -1,0 +1,297 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Espectador A",
+      "text": "Daiichi Ruby se ve realmente en su mejor momento\nhoy... Tengo que admitir que estaba un poco\npreocupado en el Japanese Oaks."
+    },
+    {
+      "name": "Espectador A",
+      "text": "Pero parece que estará perfecta para el Shuka Sho.\n¡No puedo esperar!"
+    },
+    {
+      "name": "Espectador B",
+      "text": "¿Verdad? ¡Es como sacado de un manga! ¡Alguien de\nla familia de la magnificencia corriendo las\ncarreras más gloriosas! Realmente espero que siga\nasí.",
+      "choice_data_list": [
+        "(Estará bien.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su cambio de dirección puede causar algunas olas,\npero cuando la gente la vea brillar más que nunca,\nsus expectativas podrían dispararse.",
+      "choice_data_list": [
+        "(No, <i>definitivamente</i> lo harán.)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Mi pierna derecha se sintió extraña por un\nmomento.)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(...Solo la vigilaré por ahora. Si el problema\npersiste, tomaré las medidas necesarias.)"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Unos días después, Daiichi Ruby me contacta y me\ndice que su pierna se siente mal, así que la llevé\ndirecto con su médico."
+    },
+    {
+      "name": "Doctor",
+      "text": "Tienes una infección purulenta aguda en la pierna\nderecha. Un flemón, para ser más específico.",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Doctor",
+      "text": "No hay necesidad de preocuparse. Viniste a\nrevisarte de inmediato, así que tus síntomas no se\nhan vuelto graves."
+    },
+    {
+      "name": "Doctor",
+      "text": "Deberías estar corriendo de nuevo en poco tiempo.\nCreo que estarás completamente recuperada antes\ndel Shuka Sho.",
+      "choice_data_list": [
+        "(No creo que a Ruby le preocupe eso...)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "De hecho, he decidido retirarme de todas mis\ncarreras hasta fin de año."
+    },
+    {
+      "name": "Doctor",
+      "text": "¿¡Qué!? ¡Pero esto no debería afectar tu capacidad\npara correr hasta ese punto!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Como seguramente habrás notado durante tu examen,\ntengo un problema congénito con la forma de mis\npiernas."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por lo tanto, creo que cualquier problema con mis\npiernas debe abordarse con cautela,\nindependientemente de su gravedad."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Entrenador, dejaré en tus manos la decisión de si\ncorro o no en cada carrera.",
+      "choice_data_list": [
+        "¡Entendido!",
+        "¡Entendido!"
+      ]
+    },
+    {
+      "name": "Doctor",
+      "text": "Pero... ¿estás segura? No quiero entrometerme,\npero escuché que era tu sueño correr en el Shuka\nSho y la Queen Elizabeth II Cup."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Mi sueño..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Agradezco tu preocupación."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sin embargo, ahora tengo una nueva misión."
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "Disculpe la interrupción, ¿pero empiezo a\norganizar una conferencia de prensa?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sí. Por favor."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Puede ser un poco pronto, pero ¿por qué no\nanunciamos mi nueva meta y el cambio en los planes\nde carreras de este año al mismo tiempo?"
+    },
+    {
+      "name": "Entrevistador A",
+      "text": "Entonces, si me permites resumir..."
+    },
+    {
+      "name": "Entrevistador A",
+      "text": "Sufriste una lesión después del Rose Stakes que,\naunque no es grave, te mantendrá entrenando el\nresto del año mientras vigilas tu condición."
+    },
+    {
+      "name": "Entrevistador A",
+      "text": "¿Es correcto, Entrenador?",
+      "choice_data_list": [
+        "Sí. Es correcto."
+      ]
+    },
+    {
+      "name": "Reportera A",
+      "text": "Cuando dices que estarás en pausa el resto del\naño... ¿eso significa que has renunciado al Shuka\nSho y a la Queen Elizabeth II Cup?"
+    },
+    {
+      "name": "Reportero B",
+      "text": "Bueno, tendrás otra oportunidad en la Queen\nElizabeth II Cup el próximo año. Estoy seguro de\nque a todos nos interesa ver qué logrará la\nheredera de la magnificencia en su año sénior."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Tengo un anuncio más que hacer sobre mi próxima\ncarrera meta."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Correré en el Takamatsunomiya Kinen en primavera."
+    },
+    {
+      "name": "Reporteras",
+      "text": "...What?"
+    },
+    {
+      "name": "Reportera A",
+      "text": "Creo que tu madre y tu abuela ganaron esa carrera.\nApuntar a una racha de tres generaciones\nciertamente tiene sentido."
+    },
+    {
+      "name": "Reportero B",
+      "text": "¡Ya veo! Me sorprendió un poco porque el\nTakamatsunomiya Kinen es de 1,200 metros... Eso es\ndefinitivamente un sprint."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Lo es. Y tras esa carrera, anuncio que yo, Daiichi\nRuby, correré en el circuito de sprint."
+    },
+    {
+      "name": "Reporteras",
+      "text": "...?!"
+    },
+    {
+      "name": "Entrevistador A",
+      "text": "E-eh... Para que quede claro, ¿estás diciendo que\nel Takamatsunomiya Kinen no será un caso especial\ny que solo correrás sprints después de eso?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Es correcto."
+    },
+    {
+      "name": "Reportera A",
+      "text": "¿Y la Triple Corona de Primavera Sénior? ¿La\nTriple Corona de Otoño Sénior? <i>Todas</i> las carreras\nmás populares son de media y larga distancia."
+    },
+    {
+      "name": "Reportera A",
+      "text": "¿¡Estás diciendo que no piensas correr en esas\ncarreras!?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Así es."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Me uno al circuito de sprint, donde me convertiré\nen el nuevo símbolo de mi gloriosa familia."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No es un \"sueño\", que es un deseo con cierto\nmargen. De lo que hablo es..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Mi misión, una que llevaré a cabo guiada por el\norgullo que tengo por mi familia."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Yooo!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿Oíste eso, Palmster? Rubae va a correr sprints..."
+    },
+    {
+      "name": "Mejiro Palmer",
+      "text": "¡No puede ser!"
+    },
+    {
+      "name": "Mejiro Palmer",
+      "text": "¡Guau, tienes razón! ¡Está en las noticias ahora\nmismo!"
+    },
+    {
+      "name": "Mejiro Palmer",
+      "text": "¿La joven heredera? No mentiré, no me lo esperaba."
+    },
+    {
+      "name": "Mejiro Palmer",
+      "text": "¡Pero eso es genial, Helios! ¡Ahora pueden correr\njuntas!"
+    },
+    {
+      "name": "Mejiro Palmer",
+      "text": "Eh, ¿Helios? ¿Holaaa?"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Awww sííí!"
+    },
+    {
+      "name": "Mejiro Palmer",
+      "text": "Gyah!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Todo le está saliendo a Helios! ¡Esto sí que va a\npasar! El próximo año..."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Rubae y yo vamos a estar juntas! ☆"
+    },
+    {
+      "name": "Monólogo",
+      "text": "A pesar de un poco de caos en el medio, la\nconferencia de prensa termina muy bien."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gracias por tu ayuda hoy.",
+      "choice_data_list": [
+        "Debe haber sido difícil para ti.",
+        "Debe haber sido difícil para ti."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No fue nada que requiera atención especial. Todo\nlo que pasó estuvo dentro de lo esperado."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Imagino que el próximo año probablemente traerá su\npropio conjunto único de exigencias."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Espero que tú también te esfuerces por seguir el\ncamino correcto en adelante.",
+      "choice_data_list": [
+        "¡Entendido!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ahora, entonces..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "¿Ruby?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "El año aún no ha terminado..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pero me gustaría que supieras que cuento con tu\napoyo de nuevo el próximo año.",
+      "choice_data_list": [
+        "¡Por supuesto! ¡No puedo esperar!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y así, fijamos la próxima carrera meta de Daiichi\nRuby como el Takamatsunomiya Kinen en la primavera\nde su año sénior."
+    }
+  ]
+}

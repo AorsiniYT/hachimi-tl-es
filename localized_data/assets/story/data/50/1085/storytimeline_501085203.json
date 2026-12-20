@@ -1,0 +1,168 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Transeúnte A",
+      "text": "¡Guau! ¡Mira toda esta gente! ¿Todos están aquí\npor el Japanese Oaks?"
+    },
+    {
+      "name": "Transeúnte A",
+      "text": "Hay <i>muchísima</i> más gente que de costumbre... ¿Crees\nque es porque corre la heredera de la\nmagnificencia?"
+    },
+    {
+      "name": "Transeúnte B",
+      "text": "¡Pues claro! Todos quieren verla correr."
+    },
+    {
+      "name": "Transeúnte B",
+      "text": "¡Todos quieren estar aquí para ver a su familia\nllevarse por fin el título de Reina de las Oaks!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "El hipódromo de Tokio ya está lleno de emoción\ncuando llegamos. Las expectativas sobre Daiichi\nRuby son aún mayores que en el Oka Sho.",
+      "choice_data_list": [
+        "(Aunque esta vez será mucho más desafiante.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Hemos entrenado mucho para intentar descubrir cómo\npuede correr al máximo en 2,400 metros, pero no\nhemos encontrado una solución."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Voy a la conferencia de prensa.",
+      "choice_data_list": [
+        "Está bien...",
+        "Está bien..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Supongo que ella también es consciente del muro\ncon el que nos hemos topado."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "<i>Ay...</i>"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Tengo que hacer esto."
+    },
+    {
+      "name": "Espectadores",
+      "text": "<i>¡Aplauso, aplauso, aplauso!</i>"
+    },
+    {
+      "name": "Fan de la familia",
+      "text": "¡Daiichi Ruby! ¡Por favor, gana hoy el Japanese\nOaks y borra la mancha en la gloriosa carrera de\ntu madre!"
+    },
+    {
+      "name": "Fan de la familia",
+      "text": "¡Reclama la corona para la familia de la\nmagnificencia!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Estoy muy agradecida por el apoyo de todos."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hoy he venido a ganar y a añadir el Japanese Oaks\na la lista de los gloriosos logros de mi familia."
+    },
+    {
+      "name": "Fans",
+      "text": "<i>¡Clap, clap, clap!</i>"
+    },
+    {
+      "name": "Reportera A",
+      "text": "Se muestra bastante confiada a pesar de toda la\npresión que tiene encima."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Está bajo más presión que nunca, pero responde con\ncalma. El ánimo y la afirmación no parecen ser\nnecesarios para ella.",
+      "choice_data_list": [
+        "(Aun así...)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Esa es mi evaluación final."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Solo queda la carrera... Aquí voy.",
+      "choice_data_list": [
+        "...¡Ruby!",
+        "...¡Ruby!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Yes?",
+      "choice_data_list": [
+        "Tienes un talento genuino."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No estoy segura de qué intentas decir.",
+      "choice_data_list": [
+        "Digo que tienes lo necesario.",
+        "Digo que tienes lo necesario."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Corrió de forma impecable en sus pruebas y trajo\nuna velocidad increíble a la Fillies' Revue. Ambas\ncarreras son prueba de su habilidad.",
+      "choice_data_list": [
+        "Quiero que creas en ti misma.",
+        "Quiero que creas en ti misma."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Tienes razón."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Necesito creer en la sangre que corre por mis\nvenas...",
+      "choice_data_list": [
+        "No solo eso."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No dependemos solo de su linaje. Ella ha puesto\ntodo el esfuerzo necesario para tener éxito.\nCombina ese esfuerzo con su talento innato, y...",
+      "choice_data_list": [
+        "Puedes superar cualquier obstáculo."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Estoy segura de que he hecho todo lo necesario."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ahora tengo que dar todo lo que tengo en esta\ncarrera... y ganar."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby aún no ha llegado a entrenar... Estoy\nun poco preocupado, así que voy a buscarla."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Un auto se detiene de repente y se abre la puerta.",
+      "choice_data_list": [
+        "¡Conozco ese auto!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Hola, Entrenador."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Lamento muchísimo no haber podido asistir al\nentrenamiento hoy."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por favor, acepta mis más sinceras disculpas.",
+      "choice_data_list": [
+        "¿Qué te mantuvo tan ocupada?",
+        "¿Qué te mantuvo tan ocupada?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Me disculpo nuevamente."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sin embargo, me temo que no puedo compartir\ninformación concreta contigo, ya que involucra\nasuntos confidenciales de mi familia."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Reconozco que una excusa así no inspira mucha\nconfianza; de hecho, todo lo contrario."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Así que pienso esforzarme aún más de ahora en\nadelante para recuperar tu confianza."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby parece genuinamente arrepentida, así\nque decido pasar por alto la falta de hoy y\nconcentrarme en sus esfuerzos futuros."
+    }
+  ]
+}

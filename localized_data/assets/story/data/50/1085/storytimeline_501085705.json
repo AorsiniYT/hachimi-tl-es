@@ -1,0 +1,197 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Un día, de camino de vuelta tras una salida con\nDaiichi Ruby, le muestro un mapa que preparé."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Qué es esto?",
+      "choice_data_list": [
+        "Es una cafetería especial para gente que sabe."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de buscar un lugar adecuado para que ella\nse relaje, encontré una pequeña cafetería en un\ncallejón que importa mezclas de té poco comunes."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que ya he descansado lo suficiente por ahora.",
+      "choice_data_list": [
+        "¿Oh? Es que esperaba aprender sobre el té..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Está bien. Pero que sea breve."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me siento un poco mal por sorprenderla con la\ninvitación, pero espero que el lugar sea de su\nagrado."
+    },
+    {
+      "name": "Matón callejero A",
+      "text": "¡Oye! ¡Tú! ¿Quién te dio permiso para bajar por\nesta calle?"
+    },
+    {
+      "name": "Matón callejero B",
+      "text": "No eres de por aquí, ¿verdad? ¿Intentas escuchar a\nescondidas nuestra reunión?!",
+      "choice_data_list": [
+        "¿Qué? ¡N-no!"
+      ]
+    },
+    {
+      "name": "Matón callejero A",
+      "text": "¿Y qué haces aquí, entonces? Si no tienes nada que\nesconder, ¡suéltalo ya!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Parece que nos metimos en el callejón equivocado y\nacabamos abordados por unos tipos bastante\nintimidantes.",
+      "choice_data_list": [
+        "¡Solo tomamos el camino equivocado, eso es todo!"
+      ]
+    },
+    {
+      "name": "Matón callejero A",
+      "text": "¿Crees que nací ayer? ¡Demuéstralo!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Matón callejero B",
+      "text": "¿Vas a hacer el ridículo delante de tu amiguita\ncamarón?",
+      "choice_data_list": [
+        "Vamos, dennos un respiro..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Empiezan a meter a Daiichi Ruby en esto. Me pongo\ndelante de ella y estoy a punto de retroceder con\nella cuando..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Ya terminaron?"
+    },
+    {
+      "name": "Matón callejero A",
+      "text": "...¿Perdón?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pregunto si ya terminaron con su pequeña perorata."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No sé cuál es su problema, pero <i>nosotros</i> tenemos\nprisa."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Así que, si no les importa, hagan el favor de\napartarse."
+    },
+    {
+      "name": "Matón callejero B",
+      "text": "¡Guau, no te achicas!... ¡¿Y de verdad no tienes\nmiedo?!"
+    },
+    {
+      "name": "Matón callejero A",
+      "text": "Disculpe, señorita."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Es cierto. No se suele ver este té en Japón."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pero eso solo significa que no se distribuye en\nesta región. El sabor no tiene nada de particular,\nasí que debería ser fácil de disfrutar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "En cuanto llegamos a la cafetería, Daiichi Ruby\nempieza a explicar sobre el té que ofrecen como si\nnada hubiera pasado.",
+      "choice_data_list": [
+        "(Aun así, cuando pienso en lo que pasó...)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No sé cuál es su problema, pero <i>nosotros</i> tenemos\nprisa."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Así que, si no les importa, hagan el favor de\napartarse."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Las cosas no habrían terminado bien para mí si\nhubiera habido un altercado. Pero ella intervino\npara ponerle fin antes de que llegara a eso. Me\nprotegió.",
+      "choice_data_list": [
+        "¡Gracias!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Hm?",
+      "choice_data_list": [
+        "Me salvaste allá atrás."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...No sé de qué hablas."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Solo les informé que teníamos un lugar al que ir."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No fue nada digno de mención."
+    },
+    {
+      "name": "Monólogo",
+      "text": "...¿Será posible que no sintiera ni el más mínimo\nmiedo de verse envuelta en esa situación?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Para ella, solo estaba exponiendo su asunto.\nImpresionado por su serenidad y su valor, de\npronto suelto...",
+      "choice_data_list": [
+        "¡Perdón por subestimarte!",
+        "Supongo que me preocupé un poco..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Estás <i>haciendo una reverencia?</i> Por favor, levanta\nla cabeza."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Aunque me parece extraño que no sienta miedo ante\ngente tan intimidante como la que conocimos antes,\nno puedo evitar querer imitar su forma de\ncomportarse."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Sobre qué exactamente?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Abro la boca para explicarle cómo su falta de\nmiedo podría llevarla directo al peligro, pero..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ciertamente, si las cosas hubieran ido más allá,\nalguien de mi casa podría haber tenido que\nintervenir y <i>persuadirlos</i> de que se echaran atrás."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sin embargo, no me gusta cuidarme demasiado.\nAdemás, estaba bastante segura de que no escalaría\nhasta el punto que pareces haber imaginado."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Justo entonces, veo a su mayordomo sentado en otra\nmesa, asintiendo con la cabeza. Al darme cuenta de\nque nos ha estado siguiendo todo el tiempo,\npercibo el temible poder que ejerce su familia."
+    }
+  ]
+}

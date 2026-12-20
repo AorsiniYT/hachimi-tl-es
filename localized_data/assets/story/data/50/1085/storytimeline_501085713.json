@@ -1,0 +1,83 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby se lesionó, así que la acompaño a la\nenfermería."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gracias por revisar esto tan rápido, Doctora."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ahora, Entrenador, retomemos nuestro\nentrenamiento."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No puedo darme el lujo de perder el tiempo por una\nlesión tan menor como esta.",
+      "choice_data_list": [
+        "Vamos con calma y descansa.",
+        "Bueno... siempre que lo mantengamos dentro de lo\nrazonable."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Me temo que no puedo aceptar eso. Por favor, dame\nalguna prueba de que necesito ese descanso."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Anticipando este tipo de respuesta, despliego una\nimpresión de un artículo reciente que preparé\njusto para esto y se lo muestro.",
+      "choice_data_list": [
+        "Como ves, intentar aguantar el dolor da resultados\nineficientes."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Understood."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "En ese caso, me concentraré en mi tratamiento. Si\nme disculpas ahora."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por supuesto. Empezaré con un trote ligero."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su forma se descompone desde el momento en que\nintenta correr. A juzgar por su expresión, sabe\nbien que es por su lesión.",
+      "choice_data_list": [
+        "Demos por terminado el día."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Understood."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Descansa poco después, pero esa breve carrera\nparece haber prolongado su lesión. Al final le\ntoma algo de tiempo recuperarse por completo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Ya estoy de vuelta.",
+      "choice_data_list": [
+        "¡Parece que estás lista para continuar!",
+        "¡Parece que estás lista para continuar!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No siento ningún dolor. Debería volver a mi mejor\nforma en poco tiempo."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby logra superar su lesión, y su\nrecuperación avanza sin contratiempos."
+    }
+  ]
+}

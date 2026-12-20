@@ -1,0 +1,32 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Daiichi Ruby",
+      "text": "<i>Ay...</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby parece un poco cansada justo cuando\nestamos por comenzar nuestra reunión.",
+      "choice_data_list": [
+        "¿Tomamos un descanso?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si lo dice por preocupación hacia mí, no es\nnecesario."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "He tomado medidas para asegurarme de que mi fatiga\nno pase al día de mañana."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si de verdad cree que un descanso es justificado,\npor favor deme alguna prueba convincente de por\nqué."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ella también parece ser muy consciente de su\nfatiga. Probablemente debería ajustar su\ncalendario de carreras."
+    }
+  ]
+}

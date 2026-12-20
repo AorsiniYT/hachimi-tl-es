@@ -1,0 +1,637 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Presentadora de TV",
+      "text": "¡Feliz Año Nuevo a todos los que nos están viendo!"
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "¡Abróchense los cinturones, porque hoy les traemos\nlas noticias de la Twinkle Series de este año más\nrápido que nadie!"
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "Para empezar, nuestro segmento anual de Año Nuevo:\n\"¡Las Umamusume a seguir este año!\""
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "Primero, de la familia Mejiro, ¡no le quiten el\nojo a Mejiro McQueen y Mejiro Ryan!",
+      "color_text_info_list": [
+        "Mejiro McQueen"
+      ]
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "Mejiro McQueen fue de maduración tardía, ¡pero la\nhabilidad de esta estrella como fondista floreció\nde verdad en su año clásico en el Kikuka Sho!",
+      "color_text_info_list": [
+        "Kikuka Sho"
+      ]
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "¡Pero no olvidemos a Mejiro Ryan! Pese\na varias derrotas ajustadas, ¡mostró una\ndeterminación increíble en la Triple Corona\nClásica! ¿Qué resultados le traerá este año?"
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "¡Siguiente! El año pasado llamó la atención al\ncambiar de repente al circuito de velocidad, ¡y\ntodos queremos ver cómo Daiichi Ruby representa\na la familia de la magnificencia este año!"
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "Con Ruby, que persiguió la Triple Tiara, y McQueen\ny Ryan, que pulieron sus habilidades en el\nrecorrido de la Triple Corona Clásica...",
+      "color_text_info_list": [
+        "McQueen",
+        "Ryan"
+      ]
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "Quienes esperaban un enfrentamiento entre las\ntres en su año sénior quizá se decepcionen...\n¡pero no teman! ¡Habrá nuevas chispas\nen las carreras de velocidad este año!"
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "Y por último, pero no menos importante, ¡tenemos a\nTokai Teio!"
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "Este apenas será su año clásico, ¡pero ya está\nllamando la atención con su talento excepcional!"
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "¡Ya declaró que superará incluso a la propia\nEmperatriz, Symboli Rudolf! ¿Cuántas coronas\nlogrará conquistar en las Clásicas?!"
+    },
+    {
+      "name": "Presentadora de TV",
+      "text": "¡La Twinkle Series de este año promete ser más\ncandente que nunca! ¡Y ahora, pasemos a nuestro\nsiguiente segmento! ♪",
+      "choice_data_list": [
+        "(\"Decepcionados\", ¿eh?)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "El público quedó desconcertado tras la conferencia\nde prensa de Daiichi Ruby en el Rose Stakes.\nSupuse que el revuelo se calmaría en el nuevo\naño..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ser el centro de atención no es motivo de\npreocupación."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Saco el tema después de desearnos feliz año nuevo.\nComo era de esperar, está completamente\nimperturbable."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "De hecho, es algo bueno, siempre que pueda hacer\nlo que hay que hacer.",
+      "choice_data_list": [
+        "Lo que hay que hacer, ¿eh...?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sí. ¿Qué cree que es, Entrenador?",
+      "choice_data_list": [
+        "Supongo que necesitamos aumentar tu velocidad."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ya está bendecida con una velocidad increíble,\npero si podemos pulir esa habilidad hasta un\nbrillo perfecto, podrá alcanzar el resplandor\nsupremo que busca su familia."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "En efecto. Una vez que haya hecho realidad mi\nvoluntad, estoy segura de que la gente renovará\nsus esperanzas y expectativas en mí.",
+      "choice_data_list": [
+        "¡Seguro que tienes razón!",
+        "¡Seguro que tienes razón!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Decido seguir su ejemplo y enderezar mi postura.\nEntonces, de la nada..."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Feliiiz Año Nuevo!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Rubae! ¡Entrenador! ¡Feliz Año Nuevo! ¡Skrt skrt!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Feliz Año Nuevo.",
+      "choice_data_list": [
+        "Feliz Año Nuevo, Helios."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby ni siquiera pestañea ante el\nalboroto. Me pregunto si habrá <i>algo</i>que la haga\nperder la compostura... Lo dudo.",
+      "choice_data_list": [
+        "¿Qué pasa?",
+        "¿Qué pasa?"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Je, je, ¡solo quería muchísimo ver a Rubae! ☆"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Ah, y conoces el Takamatsunomiya Kinen?! ¡Tengo\nbuenas vibras, así que también voy a correr!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "El Takamatsunomiya Kinen es una carrera G1, y hace\nfalta más que <i>buenas vibras</i> para recibir una\ninvitación. Dicho de otro modo, tiene el talento\nnecesario para entrar en la carrera.",
+      "choice_data_list": [
+        "(Daitaku Helios también corre, ¿eh...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Con carreras graduadas desde el año pasado,\nes una de las principales contendientes del\ncircuito de velocidad este año. Hasta ahora\nsus caminos nunca se habían cruzado, pero...",
+      "choice_data_list": [
+        "Parece que Helios podría ser tu rival este año.",
+        "Parece que Helios podría ser tu rival este año."
+      ],
+      "color_text_info_list": [
+        "carreras graduadas"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hm..."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Ejeje! ☆ ¡Así que tú también lo crees!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿No somos la pareja perfecta?! Tenemos quince\ncentímetros de diferencia de altura y, vamos.\n¿Rojo y azul? ¡Uuuy! ♪",
+      "choice_data_list": [
+        "No era exactamente lo que quería decir."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que la única persona a la que realmente\nnecesito enfrentar es a mí misma."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Oh. ¿Espera qué?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No estoy acostumbrada al enfoque de concentrar mi\natención en una sola persona."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Analizo a todos por igual y me esfuerzo por\nconquistar mis propias debilidades. Creo que ese\nes el camino hacia la victoria asegurada.",
+      "choice_data_list": [
+        "(Ahora que lo pienso, dijo lo mismo antes.)"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Uuuh, suena bien!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sí, bueno, creo que ya logró su objetivo de\nsaludar. Espero que llegue a casa sin problemas."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Uf! Otra vez me esquivó..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Yo también debería irme."
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>Bzzzt, bzzzt...</i>"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "¿Todo bien?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Tenía una clase programada después de esto, pero\nparece que la profesora no se siente bien, así que\nla reprogramaremos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Espera, ¿Daiichi Ruby tiene un raro momento de\ntiempo libre? Sin duda insistirá en entrenar por\nsu cuenta, pero si tengo la oportunidad, no está\nde más preguntar."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Supongo que entrenaré por mi—",
+      "choice_data_list": [
+        "¿Podría robarte un ratito?",
+        "¿Podría robarte un ratito?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...¿Qué tiene en mente?",
+      "choice_data_list": [
+        "¿Cuánto tiempo tienes hasta tu próximo compromiso?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Alrededor de una hora."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Debería ser tiempo de sobra. Me gustaría que se\nrelajara al menos un poco antes de lanzarse de\nnuevo al entrenamiento.",
+      "choice_data_list": [
+        "Busquemos un nuevo tipo de comida de Año Nuevo.",
+        "Recemos por crecer en un santuario cercano.",
+        "¡Año nuevo, ¡FIEESTA nueva! ☆"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nada es más refrescante que una buena\ncomida. Además, una nueva versión de la\ncocina tradicional le iría muy bien a quien\naspira a ser el nuevo símbolo de su familia."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Me temo que no entiendo a qué se refiere.",
+      "choice_data_list": [
+        "Eh, ¡quizá sea más fácil mostrártelo!"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "¿Oh? ¡Buenos días, Ruby!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nos topamos con Fine Motion apenas salimos. Forma\nparte de una familia renombrada del extranjero y\nestá aquí en la academia para continuar sus\nestudios."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hola, Fine. Feliz Año Nuevo."
+    },
+    {
+      "name": "Fine Motion",
+      "text": "¡Ah, cierto! ¡Feliz Año Nuevo! ♪",
+      "choice_data_list": [
+        "(Se ven tan elegantes juntas...)"
+      ]
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Oigan, ¿están libres ahora?"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "Estaba pensando en buscar un nuevo tipo de\nplatillo de Año Nuevo. ¿Les gustaría acompañarme?",
+      "choice_data_list": [
+        "¡Ah! ¿Oíste, Ruby?!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gracias por la invitación. De hecho, mi agenda se\nacaba de despejar."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Con gusto la acompañaremos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Considerando los refinados antecedentes de Fine\nMotion, supongo que tiene en mente algún\nrestaurante fantásticamente lujoso. Sin embargo..."
+    },
+    {
+      "name": "Dueña de ramen",
+      "text": "¡Orden lista! ¡Tres tazones de nuestro especial de\nAño Nuevo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nos trajo a una tienda de ramen. Antes de que\npudiera recuperarme del golpe de mis expectativas\nchocando con la realidad, Fine Motion ya había\nterminado de pedir por los tres."
+    },
+    {
+      "name": "Fine Motion",
+      "text": "¡Guau, se ve delicioso! Todas estas verduras y...\nEsta cosa roja y blanca es kamaboko, ¿verdad? ¡Qué\nfestivo!"
+    },
+    {
+      "name": "Dueña de ramen",
+      "text": "Estos fideos especiales simbolizan una plegaria\npor lazos largos e inquebrantables que resistan el\npaso del tiempo."
+    },
+    {
+      "name": "Fine Motion",
+      "text": "He oído que los platillos tradicionales de Año\nNuevo tienen significados especiales. Supongo que\nes cierto. ¿No es maravilloso, Ruby?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...En efecto.",
+      "choice_data_list": [
+        "Oye, Ruby..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "La expresión de Daiichi Ruby parece más rígida de\nlo habitual. Quizá el ramen de una tienda local no\nsea de su agrado. Le pregunto si quiere que me\ncoma también el suyo, pero..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Está bien. De vez en cuando recibo a invitados de\notros países que desean comer lo mismo que la\ngente del lugar."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Conozco bien la manera correcta de disfrutar esto."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Empezamos?"
+    },
+    {
+      "name": "Fine Motion",
+      "text": "¡Sí!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "<i>Sopla, sopla...</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Hoy termina siendo un día especial en el que puedo\nver a Daiichi Ruby comer ramen con una gracia\nimpecable."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Estoy casi seguro de que hay un santuario a poca\ndistancia en auto. Quizá respirar el aire de un\nlugar sagrado resulte refrescante."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Muy bien.",
+      "choice_data_list": [
+        "¡¿Vas a ir?!",
+        "¡¿Vas a ir?!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sí. No me importa acompañarte."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No sé muy bien por qué, pero decidió acompañarme.\nNos subimos a mi auto y partimos hacia el\nsantuario."
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "Woiya... Haiya... Concédeme la salvación y\nlímpiame de toda impureza...",
+      "choice_data_list": [
+        "¿Matikanefukukitaru?"
+      ]
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "¡Esa soy yo! ¡A tu servicio!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nos topamos con Matikanefukukitaru, una corredora\na la que le encanta la adivinación, en el\nsantuario.",
+      "choice_data_list": [
+        "¿Es tu primera visita del año nuevo?"
+      ]
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "¡Sí!"
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "¡El Año Nuevo es el momento de saludar a los\ndioses y descargarles todos tus problemas!",
+      "choice_data_list": [
+        "...¿En serio?"
+      ]
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "Esta también es tu primera visita, ¿verdad?\nAdelante. ¡Hay un lugar libre frente al cepillo de\nofrendas!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Solo vine a acompañar a mi entrenador.",
+      "choice_data_list": [
+        "¿No vas a rezar?",
+        "¿No vas a rezar?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No. No deseo nada de los dioses."
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "¡¿Huuuh?! ¡¿Nada de nada?!"
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "Supongo que hay gente así... Pero si tu entrenador\nte necesita aquí, eso debe significar..."
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "Bueno, Entrenador. Esto funciona así: tienes que\nlanzar una moneda a la caja. ¡Que suene tilín\ntilín!",
+      "choice_data_list": [
+        "Sé qué hacer, ¡pero gracias!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y así, bajo la atenta mirada de Daiichi Ruby, hago\nmi ofrenda y rezo para que tenga un año exitoso.",
+      "choice_data_list": [
+        "(¡Que el esfuerzo de Ruby dé frutos!)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de tomarme un momento para reflexionar\nsobre mi deseo, siento un impulso de motivación\npara ayudarla a alcanzar su meta.",
+      "choice_data_list": [
+        "(¡Muy bien, que tengamos un gran año!)"
+      ]
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "Woiya... Haiya... Concédeme comida y mucha\ndiversión...",
+      "choice_data_list": [
+        "¿No pediste un deseo hace un momento?"
+      ]
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "¡Los dioses son portadores de un poder ilimitado!\n¡Pueden con unas cuantas plegarias más!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Ya veo."
+    },
+    {
+      "name": "Matikanefukukitaru",
+      "text": "¡Cielos! ¡¿Entonces sí vas a rezar?!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No. Sigo pensando que no es necesario."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Dicho eso... he llegado a comprender que rezar\npuede tener un efecto significativo en ciertas\npersonas.",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Asegúrate de recordar la plegaria que acabas de\nhacer."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "¡N-no! ¡No lo decía en serio!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No sé por qué se me escaparon esas palabras. Nunca\nquise decirlas, pero tienen algo familiar..."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Mira quién está de vuelta!",
+      "choice_data_list": [
+        "¡Así que <i>eras</i> tú!",
+        "¡Así que <i>eras</i> tú!"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿Creías que me había largado, eh?! ¡Eso es puro\nrollo de \"pensé que podrías sobrevivir sin mí\"!",
+      "choice_data_list": [
+        "Pero cómo—"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Eso fue todo cosa tuya. Eres un fiestero de lo más\nnormal.",
+      "choice_data_list": [
+        "...?!"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿Hacemos esto o qué?! ¿Dónde es la fiesta?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby parece que está a punto de irse.\nQuizá sea hora de intentar romper esta maldición\nfiestera... ¡O sea, que mejor nos dejamos llevar!",
+      "choice_data_list": [
+        "¡Hagamos una fiesta de verdad!"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Waheeey! ¡Salud!",
+      "choice_data_list": [
+        "¡Salud!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Esta fiesta es auténtica! ¡Nada mal para ser de\núltimo minuto!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daitaku Helios y yo armamos la mejor fiesta\nposible dadas las circunstancias. Quizá no se\ncompare con los eventos a los que Daiichi Ruby\nestá acostumbrada, pero aun así...",
+      "choice_data_list": [
+        "¡Hoy yo seré tu anfitrión!",
+        "¡Hoy yo seré tu anfitrión!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Parece estar evaluando la situación. Creo que se\nquedará por ahora, aunque sea por cortesía. Tengo\nque asegurarme de que sienta que este descanso\nvale la pena."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Los bocadillos están por aquí! ¡Tenemos Barras de\nResistencia!",
+      "choice_data_list": [
+        "Están llenas de zanahorias, así que ya sabes que\nson saludables."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sí, estoy al tanto. Escuché una presentación de la\nempresa que las fabrica hace algún tiempo, y me\ndieron algunas muestras."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡¿En serio?! ¡¿Así que podías comer todas las que\nquisieras?!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Y ese es un video de mi carrera en ese monitor de\nallá! ¡Gracias a Palmster por la filmación! ☆",
+      "choice_data_list": [
+        "Podría ser una buena investigación sobre sprints."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y así, hacemos lo posible por mostrarle a Daiichi\nRuby un buen rato con todo lo que pudimos preparar\ncon tan poco aviso."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Tengo otro compromiso pronto, así que ya me\nvoy."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡NOOO! ¡¿Ya?!",
+      "choice_data_list": [
+        "¿La pasaste bien?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No tengo criterios para evaluar este tipo de\nfiesta."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Awww!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Aun así, pude sentir cuánto corazón le pusieron\nustedes dos a su hospitalidad.",
+      "choice_data_list": [
+        "Oh..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que cumplieron a cabalidad su papel como\nanfitriones. Gracias."
+    }
+  ]
+}

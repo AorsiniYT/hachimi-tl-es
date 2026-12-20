@@ -1,0 +1,250 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Daiichi Ruby",
+      "text": "<i>Haa... Haa...</i>"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Duele... Apenas puedo respirar... ¡Pero no puedo\ndetenerme!)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hnng... ¡Hyaaaaah!"
+    },
+    {
+      "name": "Locutor",
+      "text": "Y la ganadora del Japanese Oaks de este año es...\n¡la heredera de la magnificencia, Daiichi Ruby!\n¡Ha hecho sentir orgullosa a su madre!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...! <i>Haa... Haa...</i>"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Me cuesta muchísimo mover las piernas... Creo\nque... yo...)"
+    },
+    {
+      "name": "Espectadores",
+      "text": "¡Daiichi Rubyyy! ¡Felicidades!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Espectador A",
+      "text": "¿Qué demonios...? ¡Se fue sin más después de\nsemejante hazaña!"
+    },
+    {
+      "name": "Espectador B",
+      "text": "Ya, pero no puedes esperar que haga todo lo que\nqueremos. Además, ¿no te pareció que se veía algo\ncansada?"
+    },
+    {
+      "name": "Espectador A",
+      "text": "Pues claro que sí. ¡Es atleta y acaba de terminar\nuna carrera!",
+      "choice_data_list": [
+        "(¡Ruby!)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Corro a la sala de espera y encuentro a Daiichi\nRuby esforzándose por recuperar el aliento. De\nverdad lo dio todo en la carrera."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Normalmente pone cara de calma después, pero esta\nvez se exigió tanto que no puede ocultar su\ncansancio."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "<i>Haa... Haa...</i>"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Lamento que hayas tenido que ver eso. Estoy bien.",
+      "choice_data_list": [
+        "¿Segura que estás bien?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sí. Físicamente no tengo nada malo. Pero..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "¿Qué pasa?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Olvida que dije algo. No es nada."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gané el Japanese Oaks. Eso significa—",
+      "choice_data_list": [
+        "¡Ah, claro!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...?",
+      "choice_data_list": [
+        "¡Fantástico, Ruby! ¡Felicidades!",
+        "¡Fantástico, Ruby! ¡Felicidades!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gracias."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Mi próxima meta sigue siendo el Shuka Sho. Pero\nantes de eso... tengo una propuesta.",
+      "choice_data_list": [
+        "Yes?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "En lugar de hacerla mi próxima carrera, me\ngustaría incluir primero el Rose Stakes como meta\npreliminar.",
+      "color_text_info_list": [
+        "Rose Stakes"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "El Rose Stakes es una carrera de 1,800 metros.\nMuchas corredoras se ponen a prueba ahí antes de\ncorrer el Shuka Sho."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Tenemos el campamento de verano por delante. Creo\nque deberíamos mantener el impulso que tomemos ahí\nhasta la gran carrera."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Cada año, las estudiantes se esfuerzan por mejorar\nsus habilidades en el campamento de verano de la\nAcademia Tracen.",
+      "color_text_info_list": [
+        "Academia Tracen"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tengo que estar de acuerdo en que sería mejor\nllenar el tiempo entre el campamento y el Shuka\nSho con otra carrera y que se acostumbre mejor a\ndistancias más largas.",
+      "choice_data_list": [
+        "Está bien. Vamos por el Rose Stakes."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gracias.",
+      "choice_data_list": [
+        "Muy bien. Te espero en la entrada."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Understood."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby terminó una carrera de 2,400 metros\ncon una victoria espectacular. Pero en lugar de\ndisipar mis preocupaciones, solo confirmó lo que\nsospechaba.",
+      "choice_data_list": [
+        "(Ruby brilla más en las carreras cortas.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Dada la dificultad que tuvo hoy y su cansancio\nextremo, no me cabe duda: su verdadero talento se\nvio en la velocidad que mostró en el Fillies'\nRevue."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ella misma es muy consciente de ello, pero no creo\nque piense abandonar la ruta popular que sigue.\nComo su entrenador, no sé qué hacer...",
+      "choice_data_list": [
+        "(¿Debería seguir sus deseos? ¿O...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "El Shuka Sho es de 2,000 metros, una distancia que\ndebería poder manejar. Solo tengo que pensar en\ncómo puede mejorar en el campamento de verano."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gracias por esperarme. Volvamos a la academia.",
+      "choice_data_list": [
+        "¡Vale!",
+        "¡Vale!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Ya no hay duda de que mi aptitud de distancia es\npara las carreras cortas.)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Hay corredoras increíbles que compiten en\ncarreras cortas y dejan legados asombrosos. Y sin\nembargo...)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ese no es mi camino."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Lo único que deseo es recorrer el glorioso camino\nque todos esperan...)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Como el ilustre Tenno Sho o el tan popular Arima\nKinen... La trayectoria que mi carrera debe seguir\nya está trazada.)",
+      "color_text_info_list": [
+        "Tenno Sho",
+        "Arima Kinen"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(¿De verdad sería lo mejor para mí alejarme de\ntodo eso?)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Qué diría Madre?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...No. Todavía es demasiado pronto para decidir."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Primero intentaré superar mis dificultades con la\ndistancia en el campamento de verano y ponerme a\nprueba en el Rose Stakes.)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(Haré todo lo posible por cumplir mi misión.)"
+    },
+    {
+      "name": "Monólogo",
+      "text": "\"Daiichi Ruby se aseguró la victoria en el\nJapanese Oaks, pero apenas terminó la carrera se\nretiró a su sala de espera.\""
+    },
+    {
+      "name": "Monólogo",
+      "text": "\"Aseguró a todos que estaba bien en la conferencia\nde prensa posterior, para alivio de sus fans.\nAhora, para nuestro siguiente segmento...\""
+    },
+    {
+      "name": "Madre de Ruby",
+      "text": "Eso es..."
+    },
+    {
+      "name": "Madre de Ruby",
+      "text": "Lo sabía, Ruby. Tú..."
+    }
+  ]
+}

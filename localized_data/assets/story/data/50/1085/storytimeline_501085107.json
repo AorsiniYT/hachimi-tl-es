@@ -1,0 +1,333 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Hoy es el Día de San Valentín, un día en que la\ngente expresa sus sentimientos regalando chocolate\na amigos, seres queridos y personas que aprecia.",
+      "choice_data_list": [
+        "(Me pregunto si a mí también me tocará algo...)",
+        "(Me pregunto si a mí también me tocará algo...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Pero, por desgracia, no pasa nada en\nparticular, y el Día de San Valentín llega a su\nfin sin sobresaltos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al día siguiente, llego a mi oficina y me\nencuentro con Daiichi Ruby sosteniendo una caja\nque se parece mucho a un regalo.",
+      "choice_data_list": [
+        "¿Eso es...?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Son unos chocolates que recibí.",
+      "choice_data_list": [
+        "¿Ah, sí? ¿De quién?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Miracle y Helios me los dieron juntas ayer.",
+      "color_text_info_list": [
+        "Miracle"
+      ]
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Feliz San Valentín de parte de Miracle y mía! ☆"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Cómo no te iba a dar algo! Así que le pregunté a\nMiracle qué te gusta, ¡y decidimos conseguirte\nalgo juntas!"
+    },
+    {
+      "name": "K.S.Miracle",
+      "text": "Bueno... queríamos darte algo que de verdad te\ngustara, así que juntamos ideas."
+    },
+    {
+      "name": "K.S.Miracle",
+      "text": "Esto es para ti... ¿Lo aceptas?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por supuesto, jamás sería tan descortés como para\nrechazarlo, considerando todo el empeño que le\npusieron."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Y es de buena educación expresar gratitud\ncorrespondiendo con un regalo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Así que esperaba que tuvieras algunas ideas para\nposibles regalos de agradecimiento.",
+      "choice_data_list": [
+        "¿Por qué me preguntas a mí?",
+        "¿Por qué me preguntas a mí?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Me da vergüenza admitirlo, pero no estoy muy\nfamiliarizada con esta costumbre en particular.",
+      "choice_data_list": [
+        "Habría pensado que estabas acostumbrada a elegir\nregalos de agradecimiento..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Es cierto que entrego regalos de agradecimiento\ncon regularidad. Si mi idea de lo que constituye\nun regalo común es aceptable, entonces supongo que\nno hay problema."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Siempre y cuando las manualidades o los\npañuelos de seda sean muestras de aprecio\nadecuadas para unos chocolates.",
+      "choice_data_list": [
+        "Ahhh..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que tú las entiendes bien y tienes un buen\nmanejo de las relaciones entre estudiantes."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Agradecería mucho tu orientación."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y así, termino llevando a Daiichi Ruby a unos\ngrandes almacenes. Con el Día de San Valentín ya\npasado, la tienda ya empezó a promocionar el Día\nBlanco para regalos de agradecimiento."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "El empaque de esa marca es bastante elaborado, ¿no\nte parece?",
+      "choice_data_list": [
+        "Parece algo que le gustaría a Helios."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...En efecto. El empaque de un regalo para Helios\ndebería tener algo de estilo.",
+      "choice_data_list": [
+        "Oh, dice que estos chocolates son de comercio\njusto."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que Miracle apreciaría algo que aborde\nproblemas serios de la industria. Tomaré nota de\neste."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Por sus comentarios queda claro que observa con\natención a la gente a su alrededor. No sé si en\nrealidad necesita mi consejo.",
+      "choice_data_list": [
+        "Parece que ya estás lista para decidir.",
+        "Parece que ya estás lista para decidir."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No, sospecho que mi criterio es insuficiente.",
+      "choice_data_list": [
+        "¿Por qué lo dices?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ellas eligieron chocolates que creyeron que me\nharían feliz."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Aunque lo que yo elegí sea adecuado, no estoy\nconvencida de que de verdad las haga felices a\nellas dos."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Me encantaría escuchar tu opinión desde esa\nperspectiva.",
+      "choice_data_list": [
+        "Se pondrán felices con solo recibir algo que\nelegiste tú misma."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ya veo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "En ese caso, elegiré según mis propios criterios.\nSi me esperas un momento, voy a echar un vistazo\npor allá.",
+      "choice_data_list": [
+        "Claro.",
+        "Claro."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mientras ella mira, veo una exhibición especial de\nchocolates rojo rubí en forma de corazón,\nbrillando como joyas.",
+      "choice_data_list": [
+        "(¿¡Dos mil yenes por chocolate?!)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Vaya precio. Sin embargo, al verlos destacados en\nsu exhibición especial, me recuerdan a Daiichi\nRuby misma."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Cállate! ¿¡Esto es para <i>mí?!</i>"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "...¿¡Chocolate salido directo del corazón?!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Son una muestra de mi aprecio por el regalo que me\ndiste."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Elegí estas espléndidas trufas de chocolate para\nti. Son una variedad de colores y sabores. Espero\nque las disfrutes."
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¿¡Trufas?! ¡Qué lujo!"
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "¡Mil gracias, Rubae! ¡Se ven buenísimas!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Y para ti, Miracle, conseguí una barra de\nchocolate de comercio justo. Está hecha con cacao\norgánico, así que puedes disfrutarla sin culpa."
+    },
+    {
+      "name": "K.S.Miracle",
+      "text": "Vaya, chocolate de origen ético."
+    },
+    {
+      "name": "K.S.Miracle",
+      "text": "Gracias por preocuparte, Ruby... Fue un gesto muy\nsincero."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ambas parecen muy contentas con los chocolates que\neligió Daiichi Ruby. Diría que su misión fue todo\nun éxito.",
+      "choice_data_list": [
+        "Me alegra que les hayan gustado los regalos.",
+        "Me alegra que les hayan gustado los regalos."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "A mí también. Gracias por tu ayuda."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ahora que eso está resuelto, me marcho.",
+      "choice_data_list": [
+        "Espera un momento.",
+        "Espera un momento."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tomo una caja de mi escritorio y la abro para\nrevelar uno de los chocolates brillantes que vi en\nlos grandes almacenes. No pude resistirme a\ncomprárselo.",
+      "choice_data_list": [
+        "Parece un rubí, y eso me hizo pensar en ti..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "¡Por supuesto, no espero nada a cambio!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Este chocolate rojo te recuerda a... mí?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Tienes bastante imaginación."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "Ah, cierto. Espera un segundo, por favor."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tomo una caja de mi escritorio y la abro para\nrevelar uno de los chocolates brillantes que vi en\nlos grandes almacenes. No pude resistirme a\ncomprárselo.",
+      "choice_data_list": [
+        "Parece un rubí, y eso me hizo pensar en ti..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "(Quizá la regué...)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Vaya sorpresa."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "De hecho, compré el mismo.",
+      "choice_data_list": [
+        "¿¡En serio?!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Esto es para ti, Trainer."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby me entrega un chocolate rojo rubí\nidéntico al que le compré."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Lo pedí después de verlos en los grandes\nalmacenes."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pensé que sería la manera ideal de expresar mi\ngratitud por todo tu esfuerzo.",
+      "choice_data_list": [
+        "Bueno, supongo que las grandes mentes piensan—",
+        "Bueno, supongo que las grandes mentes piensan—"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "En realidad, elegí este chocolate porque me\nrecordó a un granate."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Como todos sabemos, la palabra \"granate\" proviene\nde las semillas de granada, que traen a la mente\nla frase \"el esfuerzo da frutos\"."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Sin embargo, eso significa que estaríamos\nintercambiando regalos idénticos.",
+      "choice_data_list": [
+        "¡Estoy muy feliz con eso!",
+        "¡Estoy muy feliz con eso!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "En ese caso, yo también estoy feliz."
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "El campamento de verano casi termina, pero Daiichi\nRuby sigue batallando."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "(Ya me decidí.)",
+        "(Ya me decidí.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "La mejor forma de que Daiichi Ruby brille es\ncambiarla a los sprints. He decidido sugerírselo,\npero aún no he reunido suficiente información.",
+      "choice_data_list": [
+        "(Si tan solo tuviera una forma de convencerla...)"
+      ]
+    },
+    {
+      "name": "Estudiantes",
+      "text": "Espera... ¡No puede ser! ¿Esa es...?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Un grupo de estudiantes estalla de emoción, y\nhasta Daiichi Ruby lo ha notado. En el centro de\ntodo el alboroto, encuentro..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Vaya... ¿Nadie se anima?",
+      "choice_data_list": [
+        "(¡Es Mejiro Ramonu!)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mejiro Ramonu es la primera ganadora de la Triple\nTiara en la historia. Su increíble habilidad\ncautivó al mundo entero con una velocidad\nimpactante."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Escuché que este año no vendría al campamento de\nverano, pero que apareciera de la nada con solo\nunos días restantes demuestra cómo se deja llevar\npor sus impulsos."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "¿Estás segura de que dejarás pasar esta\noportunidad de correr conmigo?",
+      "choice_data_list": [
+        "(Está buscando una compañera de carrera...)"
+      ]
+    },
+    {
+      "name": "Estudiante A",
+      "text": "Sí, a mí no me cuentes. ¡No hay forma de que pueda\ncorrer contra Ramonu!",
+      "color_text_info_list": [
+        "Ramonu"
+      ]
+    },
+    {
+      "name": "Estudiante B",
+      "text": "Igual, solo de pensarlo me tiemblan las piernas...\nAlguien debería ir a buscar a Rudolf."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Qué decepción."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Espero que el auto todavía esté cerca."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Espera un momento, por favor."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Correré contigo.",
+      "choice_data_list": [
+        "(¿¡Ruby?!)"
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "¿De veras?"
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Muy bien, entonces. Vamos. ¿Dónde está la pista de\ncésped por aquí, a ver?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ya me cambié de ropa.",
+      "choice_data_list": [
+        "¿Puedo preguntarte por qué haces esto?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que hay una relación directa entre ganarle a\nRamonu y estar a la altura de las expectativas que\nhay sobre mí.",
+      "choice_data_list": [
+        "Oh?"
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Todavía no decidimos la distancia. ¿Alguna\npetición?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Qué opinas de 2,400 metros, la misma distancia\nque el Japanese Oaks?",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si puede vencer a Mejiro Ramonu a esa distancia,\nlas expectativas sobre su actuación en el Oaks sin\nduda se dispararían, aunque sinceramente no puedo\ndecir que espere un buen resultado."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Es una apuesta. Aunque suele ser tan cautelosa, se\nsiente desesperada por intentarlo.",
+      "choice_data_list": [
+        "(Pero esto todavía podría llevar a algo.)"
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Por mí está bien. ¿Vamos?"
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Je, je... ¡Ja, ja, ja!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mejiro Ramonu corre con gracia, sin ataduras.\nDaiichi Ruby, en cambio, parece un poco fuera de\nlugar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Está claro cómo va a terminar esto."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Hmm..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Eres una... compañera de carrera aburrida.",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "¿Sabes? Tener hambre no es excusa para morder todo\nlo que se te cruce.",
+      "choice_data_list": [
+        "(Cree que correr con Ruby no valió la pena...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "De repente, mi corazón arde. Ella no sabe cómo\ncorre realmente Daiichi Ruby. No conoce la\nvelocidad relampagueante que saca en los sprints.",
+      "choice_data_list": [
+        "(¡No dejaré que llame aburrida a esa gloriosa\nvelocidad!)"
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Ahh... Debí haber llamado a mi auto.",
+      "choice_data_list": [
+        "Espera, por favor."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Entrenador?",
+      "choice_data_list": [
+        "Me gustaría que corrieras contra Ruby una vez más."
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "¿Para la misma experiencia aburrida? En absoluto."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "A menos que... de verdad creas que puedes\nconvencerme de lo contrario."
+    },
+    {
+      "name": "Monólogo",
+      "text": "El peso de la atención de Mejiro Ramonu es\nabrumador. Pero aun así..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Te avergüenzas del trabajo duro? Si no, deja de\ndesviar la mirada y mantén una mirada segura.\nEndereza los hombros y mantén la espalda erguida."
+    },
+    {
+      "name": "Monólogo",
+      "text": "La Daiichi Ruby en la que creo no tiene nada de\nqué avergonzarse. Debería avanzar hacia el futuro\ncomo si fuera suyo para tomarlo.",
+      "choice_data_list": [
+        "Te mostrará de lo que es capaz la heredera de la\nmagnificencia."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...!",
+      "choice_data_list": [
+        "Tiene una velocidad muy superior a la tuya.",
+        "Tiene una velocidad muy superior a la tuya."
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "¿Oh? ¿Así de rápida es?"
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "...Nombra las condiciones.",
+      "choice_data_list": [
+        "1,600 metros. Como el Oka Sho."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...!"
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "¿Y tú, señorita? ¿Te sientes segura?"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "Escucha, Ruby."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Lo sentí desde que la vi correr por primera vez.\nSu velocidad y la increíble vitalidad que la llena\nen la recta final son la mismísima definición de\n\"gloriosa\"."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Permanece siempre gloriosa, siempre suprema, y\nbrilla siempre con más intensidad."
+    },
+    {
+      "name": "Monólogo",
+      "text": "El resplandor que ha estado persiguiendo puede ser\ndistinto, pero hay algo que puedo afirmar con\ncerteza."
+    },
+    {
+      "name": "Monólogo",
+      "text": "En lo que a mí respecta, lo que más brilla dentro\nde ella es...",
+      "choice_data_list": [
+        "Es la forma en que <i>tú</i> corres, Ruby.",
+        "Es la forma en que <i>tú</i> corres, Ruby."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...!",
+      "choice_data_list": [
+        "Lo que brilla está dentro de ti.",
+        "Lo que brilla está dentro de ti."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "¿Ya terminaron? Si ustedes dos todavía quieren\ncharlar, entonces yo solo—"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No. Lamento haberte hecho esperar."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Por favor, corre contra mí."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No estoy seguro de si mis palabras la alcanzaron,\npero <i>sí</i> estoy seguro de que las transmití con\ntotal confianza."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "¡Hup!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mejiro Ramonu demuestra su resistencia al correr\ncarreras consecutivas sin cansarse mientras\nDaiichi Ruby la persigue."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Está esperando el momento para usar su arma más\nformidable: ese arranque de velocidad que emplea\nen la recta final. Apunta al instante en que pueda\nbrillar con más intensidad.",
+      "choice_data_list": [
+        "(...¡Ahora, Ruby!)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hyaaah!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "...Qué lástima."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Gano de nuevo.",
+      "choice_data_list": [
+        "..."
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Pero no estuvo nada mal.",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Tu velocidad al final... Tienes un arma bastante\nbuena ahí."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Mi arma..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "No diría que estoy... satisfecha. Pero si\nsiguieras practicando..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Correría contigo otra vez."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby está sumida en sus pensamientos tras\nsu carrera con Mejiro Ramonu.",
+      "choice_data_list": [
+        "(Quiero hablar sobre cambiar su gira, pero...)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Trainer."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Tú... crees que mi velocidad brilla con\nintensidad.",
+      "choice_data_list": [
+        "Yeah!",
+        "Yeah!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Incluso logré hacerle frente a Ramonu con ella."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si puedo brillar con más intensidad con mi\nvelocidad..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si ese resplandor no viene de la gira que estoy\ncorriendo, sino de dentro de mí..."
+    },
+    {
+      "name": "Madre de Ruby",
+      "text": "Nunca olvides la clase de corredora que fui."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...",
+      "choice_data_list": [
+        "¿Ruby?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "He llegado hasta aquí creyendo que solo puedo ser\nla mejor corriendo en las carreras más populares."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pero dices que... puedo cumplir mi misión por otro\ncamino.",
+      "choice_data_list": [
+        "¡Así es!",
+        "¡Así es!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hmm..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Brillaré con más intensidad que nadie... Y lo haré\npor el camino que más me conviene.",
+      "choice_data_list": [
+        "¡Ah! ¿Te refieres a...?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Primero debo informarle de mi decisión."
+    }
+  ]
+}

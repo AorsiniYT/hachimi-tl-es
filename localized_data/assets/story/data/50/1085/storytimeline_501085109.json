@@ -1,0 +1,311 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Recepcionista del hotel",
+      "text": "Espere un momento y alguien la acompañará al\nsalón.",
+      "choice_data_list": [
+        "Claro."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Hoy es un día festivo especial, y Daiichi Ruby y\nyo hemos sido invitados a un gran evento."
+    },
+    {
+      "name": "Monólogo",
+      "text": "El propósito del evento es celebrar sus logros, y\ncomo su entrenador, he sido invitado a asistir\ncomo invitado de honor.",
+      "choice_data_list": [
+        "(Uy... estoy nervioso.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me dijeron que entre los invitados especiales\nestarían miembros de su familia, además de\nnumerosas figuras destacadas del ámbito político y\nempresarial. Debo cuidar mi comportamiento...",
+      "choice_data_list": [
+        "(Estaré bien. ¡Con la frente en alto!)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Heh.",
+      "choice_data_list": [
+        "¿Ruby? ¿Acabas de...?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Concéntrate. Es la hora."
+    },
+    {
+      "name": "Anfitrión",
+      "text": "Damas y caballeros, gracias por su paciencia.\nAhora, por favor den un cálido aplauso a..."
+    },
+    {
+      "name": "Anfitrión",
+      "text": "¡Daiichi Ruby y su entrenador!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>Aplauso, aplauso, aplauso...</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "El público nos recibe con aplausos corteses\nal entrar al salón. Veo figuras políticas y\nempresariales, atletas famosos y académicos\nrespetados. Es una reunión llena de estrellas."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Les agradezco profundamente su cálida bienvenida."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Es un verdadero honor estar aquí frente a tantos\ninvitados distinguidos."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Gracias al apoyo de todos ustedes, he llegado tan\nlejos."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Seguiré dando lo mejor de mí para honrar el nombre\nde mi familia en el futuro."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Espero que todos sigan observando, con la\nconfianza de que verán nada menos que el brillo\nque esperan de la familia de la magnificencia.",
+      "choice_data_list": [
+        "Gracias por su apoyo."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>¡Aplausos, aplausos, aplausos!</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "La fiesta comienza en serio y, tras los saludos\niniciales, las cosas por fin se calman lo\nsuficiente para que yo recupere el aliento."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Voy a salir un momento.",
+      "choice_data_list": [
+        "Huh?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por favor, atiende a los invitados mientras tanto.\nCon permiso.",
+      "choice_data_list": [
+        "¡Espera! ¿Puedes darme algún consejo primero?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...No creo que sea necesario. Solo compórtate como\nconsideres apropiado.",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Confío en que sabrás manejarlo."
+    },
+    {
+      "name": "Huésped A",
+      "text": "Muy interesante. ¿Quién habría pensado que algo\nasí estaba pasando tras bambalinas en el Mile\nChampionship?"
+    },
+    {
+      "name": "News Mogul",
+      "text": "Entiendo que uno de nuestros empleados tuvo el\nhonor de ayudarte.",
+      "choice_data_list": [
+        "Así es. Y tuvimos una carrera fantástica gracias a\nsu cooperación."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "La gente empieza a acercarse en cuanto Daiichi\nRuby me deja solo, y respondo sus preguntas con\ntoda la confianza que puedo."
+    },
+    {
+      "name": "Huésped B",
+      "text": "Pero seguramente la presión debió ser increíble,\nal convertirte en entrenador de la heredera de la\nmagnificencia.",
+      "choice_data_list": [
+        "Sin duda fue intimidante."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No ha sido precisamente pan comido, pero al\nrecordar nuestro camino juntos, he ganado\nmuchísimo de ello.",
+      "choice_data_list": [
+        "Pero agradezco todo lo que ha pasado."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "La fiesta termina sin contratiempos y regresamos a\nla academia en un auto que los anfitriones\nprepararon para nosotros."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Buen trabajo hoy.",
+      "choice_data_list": [
+        "Gracias. Tú también..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tal vez sea por soltar la tensión, pero en cuanto\nme hundo en el asiento suave, una ola de\nsomnolencia me invade.",
+      "choice_data_list": [
+        "(No debo... bostezar...)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Por favor, relájate.",
+      "choice_data_list": [
+        "Hm?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hoy estuviste muy tenso. Debes estar agotado."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Es un trayecto corto de regreso a la academia,\npero disfruta de un breve momento de descanso.",
+      "choice_data_list": [
+        "¿Y tú?"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ella tuvo que soportar el estrés tanto como yo,\nasí que debe sentirse igual. Aun así, sigue\nsentada perfectamente erguida aunque solo estamos\nlos dos en el auto."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No tienes por qué preocuparte. Estoy acostumbrada.",
+      "choice_data_list": [
+        "Bueno, entonces yo también me quedaré despierto.",
+        "Bueno, entonces yo también me quedaré despierto."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Entiendo tu preocupación."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Pero puedes tomarte un descanso sin importar lo\nque yo haga."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "No hace falta que te molestes con formalidades\ninnecesarias.",
+      "choice_data_list": [
+        "Lo sé, pero quiero hacerlo."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Puede parecer un gesto sin sentido, pero quiero\nestar listo para actuar en cualquier momento y\npoder ayudarla cuando lo necesite.",
+      "choice_data_list": [
+        "Parte de ser glorioso es... estar siempre\npre...parado..."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "¿Entrenador?",
+      "choice_data_list": [
+        "<i>Zzz... Zzz...</i>"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Imagínate quedarte dormido justo después de decir\nsemejante cosa."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Aun así, hoy te comportaste de manera\nespléndida."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Por fin despierto cuando llegamos a la academia.\nMe da un poco de vergüenza haberme dormido, pero\nel hermoso cielo nocturno me quita esa sensación."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Puede parecer un gesto sin sentido, pero quiero\nestar listo para actuar en cualquier momento y\npoder ayudarla cuando lo necesite.",
+      "choice_data_list": [
+        "Ser tu entrenador implica estar siempre preparado.",
+        "Ser tu entrenador implica estar siempre preparado."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Entonces, haz lo que te parezca.",
+      "choice_data_list": [
+        "(Decirlo no lo hace más fácil...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ajusto mi postura, pero no sirve de nada. De\nhecho, mientras más pienso en mantenerme\ndespierto, más cansado parezco ponerme."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sin poder luchar contra la somnolencia, siento que\nmi conciencia se va alejando lentamente.",
+      "choice_data_list": [
+        "(No... Debo seguir... despierto...)"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Entrenador."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Toma, bebe un poco de café.",
+      "choice_data_list": [
+        "¿De dónde salió esto?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hay una cafetera en el auto, así que me tomé la\nlibertad.",
+      "choice_data_list": [
+        "<i>¿Tú</i> lo preparaste?!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Estoy segura de que tienes una visión del yo ideal\nen el que deseas convertirte."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si es así, por favor procura lograrlo."
+    },
+    {
+      "name": "Monólogo",
+      "text": "La taza de café que Daiichi Ruby preparó para mí\nes increíblemente fuerte. Es como si me hubiera\ndado el regalo del calor en esta gélida noche de\ninvierno."
+    }
+  ]
+}
