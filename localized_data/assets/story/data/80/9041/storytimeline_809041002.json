@@ -1,0 +1,116 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Entro al espacio de realidad virtual para preparar\nun próximo partido de práctica usando el\nsimulador."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Hola. ¿Tienes un momento?",
+      "choice_data_list": [
+        "¿Qué pasa?"
+      ]
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Pensé en una zancada de sprint más eficiente\nbasada en mi conocimiento acumulado. Quiero\nprobarla, ¿te importaría cronometrarme?",
+      "choice_data_list": [
+        "¡Claro que no!"
+      ]
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Je, gracias. Empecemos, entonces."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Haaah!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Godolphin Barb corre como el viento. Su zancada\nparece más rápida que antes, pero cuando dobla la\ncurva...",
+      "choice_data_list": [
+        "(¿Se inclina hacia adentro solo con la parte\nsuperior del cuerpo?)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Seguro perderá el equilibrio, lo que a su vez la\nfrenará. Esto no parece muy eficiente..."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Entonces, ¿qué te pareció?",
+      "choice_data_list": [
+        "...Esas curvas necesitan trabajo.",
+        "Me pareció que necesitabas un descanso."
+      ]
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Oh... ¿qué en particular necesita mejorar?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sugiero que, para mantener la velocidad, desplace\nsu centro de gravedad hacia adentro mientras\nmantiene el cuerpo erguido."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Je, bien hecho."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Tienes toda la razón. Estaba inclinando la parte\nsuperior del cuerpo hacia adentro sin desplazar mi\ncentro de gravedad.",
+      "choice_data_list": [
+        "Espera, ¿eso fue a propósito?"
+      ]
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Lamento si te sientes engañado, pero tenía que\nasegurarme de una cosa..."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "De si tenías o no los ojos claros necesarios para\ncuidar a mis amados hijos."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Je. Me alegra saber que ves con tanta claridad."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Espero que uses esa perspicacia para guiar a las\nestudiantes."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Resulta que estaba poniendo a prueba mi capacidad\nde observación. Ahora que me gané su confianza, no\npuedo decepcionarla."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Je, vaya que eres peculiar, preocupándote por la\ncondición física de una IA. ¿Qué te hizo pensar\neso?",
+      "choice_data_list": [
+        "La forma en que redondeaste las esquinas estaba\nmal."
+      ]
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Vaya... Entonces estabas observando mi forma de\ncorrer con mucha atención."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Y tu muestra de preocupación antes que nada... esa\namabilidad será de gran ayuda para las\nestudiantes."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "Je, je, parece que puedo confiarlas a tu cuidado\ncon tranquilidad."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "No las decepciones, Trainer."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No estoy muy seguro de qué acaba de pasar, pero\nsupongo que me gané su reconocimiento."
+    }
+  ]
+}
