@@ -1,0 +1,396 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Mr. C.B.",
+      "text": "Entonces, el viento sopla hacia el sureste, y el\ncielo huele a lluvia... Podría simplemente dejarme\nllevar por el viento."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "O... de vez en cuando podría echar un vistazo y\ndirigirme a lo que parezca interesante."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ya he acompañado a C.B. en bastantes paseos a\nestas alturas."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No puedo decir nada sobre adónde vamos. Todo lo\nque puedo hacer es seguirla. Aun así, he aprendido\nmucho sobre ella. Por ejemplo..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Creo que hay un zoológico por aquí..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si, por ejemplo, decide ir al zoológico..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Quizá tome la ruta panorámica y siga estos\nárboles. Podría comprar una bebida en el camino."
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Nueve de cada diez veces, nunca llega realmente\nal zoológico."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Oye, ahí está! La frontera entre la lluvia y el\nsol."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Guau, la lluvia brilla bajo la luz del sol.\nParece que piedras preciosas caen del cielo.",
+      "choice_data_list": [
+        "Mmm, ¿y qué pasó con el zoológico?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...¿Zoológico? Ah, sí, mencioné algo de eso,\n¿verdad?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "C.B. es incapaz de hacer planes. O más bien, es\nincapaz de llevarlos a cabo, y probablemente no le\nimporta. Además..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "<i>Miau.</i> Qué lindo eres. ¿Sabrías decirme en qué\npueblo estamos?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ajaja, supongo que no... Probablemente debería\nhaber traído mi teléfono, ¿verdad?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Anda vagando solo con la ropa que lleva puesta,\nasí que se pierde con facilidad."
+    },
+    {
+      "name": "Dueña de ramen",
+      "text": "¡Ayuda! ¡Tuvimos un cliente que se fue sin pagar!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Mm? ¿La que se está escapando?"
+    },
+    {
+      "name": "Dueña de ramen",
+      "text": "Esa es. Tráemela y te invito a comer."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Ooh, me suena bien! Justo me estaba dando hambre."
+    },
+    {
+      "name": "Monólogo",
+      "text": "También se mete en problemas..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Oye, ¿ves a alguien por allá?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ahí, ese hombre. Está... cantando. Debe sentirse\ngenial."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tiene encuentros misteriosos..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "El amanecer siempre se ve más vívido que el\natardecer. Me pregunto por qué."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Eso fue realmente algo, ¿no? Ver cómo se agrietaba\nla cáscara del huevo poco a poco..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, los pichones recién nacidos son tan lindos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "E incluso se queda fuera hasta el amanecer."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su tiempo libre es aún más libre de lo que\nimaginaba. Por supuesto, también infringe las\nreglas escolares."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si no hubiera prometido no interferir en sus\npaseos, los habría detenido muchas veces.",
+      "choice_data_list": [
+        "(But...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "De algún modo, nunca me importó realmente."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Una tarde, nos topamos inesperadamente con cierta\npareja de regreso a su casa."
+    },
+    {
+      "name": "Madre de C.B.",
+      "text": "Oh, C.B. Llegas justo a tiempo para la cena."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Mamá, papá! No me dijeron que pasarían."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ah, sí. Este es mi entrenador."
+    },
+    {
+      "name": "Madre de C.B.",
+      "text": "Ah, así que eres el entrenador del que tanto he\noído hablar."
+    },
+    {
+      "name": "Madre de C.B.",
+      "text": "Tenía ganas de conocerte, pero siempre parecemos\nno encontrarnos."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Quedo bastante cerca, así que se pasan a verme de\nvez en cuando. Creo que ya ves por qué."
+    },
+    {
+      "name": "Padre de C.B.",
+      "text": "Queremos darle su espacio, pero no podemos evitar\npreocuparnos. Creo que seguiremos pasando por un\ntiempo más."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, se preocupan demasiado."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Oye, quédate a cenar, Entrenador. Te garantizo que\ntodo estará delicioso."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No veo razón para rechazar su invitación."
+    },
+    {
+      "name": "Padre de C.B.",
+      "text": "Eso me recuerda, oigo que has estado acompañando a\nC.B. en sus paseos últimamente."
+    },
+    {
+      "name": "Madre de C.B.",
+      "text": "Debe volverte loco. A veces la acompañamos, y es\ntoda una rebelde."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Es cierto que va adonde le place, para bien o para\nmal, y en detrimento de mi ansiedad.",
+      "choice_data_list": [
+        "Dime algo que no sepa..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sus padres parecen malinterpretar mi respuesta y\nempiezan a defenderse alarmados."
+    },
+    {
+      "name": "Madre de C.B.",
+      "text": "¡Pero... bueno, eso no es necesariamente malo!"
+    },
+    {
+      "name": "Padre de C.B.",
+      "text": "Cierto. Nunca toma el camino trillado, así que se\nle abren mundos enteros.",
+      "choice_data_list": [
+        "(Tiene razón...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "He vivido algunos de esos mundos: la frontera\nentre la lluvia y el cielo, un pichón naciendo, un\ntrovador junto al mar, alguien que sale sin\npagar..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nunca habría visto nada de eso yendo y viniendo\nsolo entre mi oficina y la pista.",
+      "choice_data_list": [
+        "(Mundos enteros, ¿eh...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "La recluté a C.B. al principio porque me enamoré\nde su forma de correr y de cómo desafía el sentido\ncomún."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Cómo corre tan libre, siguiendo solo su corazón.\nEl porcentaje de victorias no significa nada para\nella, y sin embargo gana."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tiene ese poder que te hace creer que puede\nhacerlo todo, y llena incluso el mundo más gris de\ncolor.",
+      "choice_data_list": [
+        "La libertad es su mejor cualidad."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Huh?",
+      "choice_data_list": [
+        "Como su entrenador, puedo decirlo con confianza."
+      ]
+    },
+    {
+      "name": "Madre de C.B.",
+      "text": "...!"
+    },
+    {
+      "name": "Madre de C.B.",
+      "text": "Oh... bueno, me alegra que pienses así."
+    },
+    {
+      "name": "Padre de C.B.",
+      "text": "Entiendo por qué C.B. te eligió. Espero que sigas\nayudándola a crecer."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ajaja, ustedes..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Oye..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Unos días después, caminamos junto al río por la\nnoche."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Recuerdas cuando dijiste que querías ver lo que\nyo veo durante una carrera?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Eso fue antes de que firmara conmigo. Mi plan era\nver las cosas desde su perspectiva, amar las\ncarreras tanto como ella."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Quieres intentarlo de nuevo?",
+      "choice_data_list": [
+        "Huh?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Solo la imaginación no bastó, así que se me\nocurrió una idea mejor."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Y si corro mientras te llevo a cuestas?",
+      "choice_data_list": [
+        "No, es demasiado peligroso.",
+        "No, es demasiado peligroso."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No te preocupes, no iré tan rápido. Además, solo\nserá una corta distancia.",
+      "choice_data_list": [
+        "Pero..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Por favor? No me importa si aún no lo entiendes."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Solo quiero que veas lo que yo veo."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al darme cuenta de que no cambiará de opinión, a\nregañadientes termino sobre su espalda."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Bueno, vamos. ¡Agárrate fuerte!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Salta ligeramente, despacio al principio. Luego,\nde repente, se agacha hasta casi tocar el suelo..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Uf!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y despega.",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "El paisaje se vuelve una corriente borrosa de\ncolores mientras el viento silba en mis oídos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sus hombros suben y bajan. Puedo oír su\nrespiración, sentir los latidos de su corazón."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ajaja, ¿entonces? ¿Está genial, verdad?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su voz juguetona se funde con la noche y se\ndesvanece en un instante."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Corre y corre, a una velocidad inalcanzable para\npiernas humanas, sobre una distancia imposible de\nrecorrer con pulmones humanos."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "<i>Haa... Haa...</i> Bueno, es un cambio respecto a\ncorrer sola, eso seguro."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Aunque fue divertido. Muy divertido... Entonces,\n¿qué opinas?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Hay un mundo de diferencia entre correr sobre el\ncésped con tus propias piernas y que te lleven a\ncuestas junto al río.",
+      "choice_data_list": [
+        "No diré que lo entiendo del todo. Pero..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Saltábamos de arriba abajo mientras ganábamos\nvelocidad, y el paisaje pasaba borroso a nuestro\nalrededor..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "La oleada de emoción cada vez que acelerábamos,\nllamando mi atención hacia adelante, siempre\nadelante.",
+      "choice_data_list": [
+        "Fue increíble."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Eso fue lo más cerca que un humano puede llegar a\nver lo que ve una Uma Musume. De eso estoy seguro."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y nunca lo habría experimentado si ella no fuera\nuna rompe reglas que no le hace caso a nadie.",
+      "choice_data_list": [
+        "Gracias por compartir esa visión conmigo."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, claro."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Tenía el presentimiento de que lo apreciarías."
+    }
+  ]
+}

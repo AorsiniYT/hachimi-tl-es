@@ -1,0 +1,299 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Umamusume A",
+      "text": "<i>Haa... Haa...</i> Maldita sea. ¡MALDITA SEA!"
+    },
+    {
+      "name": "Umamusume B",
+      "text": "Todavía no soy lo suficientemente buena. La\npróxima vez, yo... <i>Sollozo.</i>"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Así que esto es todo. ¡Esta es la Serie\nTwinkle!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Je... ¡Ajajá!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "La actuación debut de Mr. C.B. sacude al público."
+    },
+    {
+      "name": "Joven de pelo castaño",
+      "text": "¡Guau... ¡WOW! La forma en que corrió gritaba\n<i>¡libertad!</i>"
+    },
+    {
+      "name": "Espectador joven A",
+      "text": "¡Podríamos presenciar el nacimiento de una\ncampeona de la Triple Corona con nuestros propios\nojos!"
+    },
+    {
+      "name": "Espectador de mediana edad A",
+      "text": "¡C.B. es una corredora excepcional, sin duda!\nPero... está lejos de ser la primera."
+    },
+    {
+      "name": "Espectador de mediana edad A",
+      "text": "E incluso entre los mejores de los mejores, solo\ndos han conseguido la Triple Corona. No es una\nhazaña sencilla."
+    },
+    {
+      "name": "Espectador joven A",
+      "text": "Sí... es cierto. Solo dos de cuántos intentos.\nCaramba."
+    },
+    {
+      "name": "Joven de pelo castaño",
+      "text": "¡Aun así, deposito mis esperanzas en Mr. C.B.!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sin duda, su carrera debut está causando revuelo\nen la comunidad hípica, aunque por ahora solo sean\nondas."
+    },
+    {
+      "name": "Monólogo",
+      "text": "En cuanto a la propia C.B., tras dar este\nimportante primer paso en su carrera..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Uao, qué empinada está!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Se fue de excursión.",
+      "choice_data_list": [
+        "(¿Por qué?)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al salir del hipódromo dijo «Me voy a las\nmontañas», como si su debut apenas mereciera un\ncomentario, y mucho menos una celebración."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "De todos modos, ¿estás segura de que quieres\nacompañarme? Estoy bien haciendo lo mío."
+    },
+    {
+      "name": "Monólogo",
+      "text": "La Academia está cerca, así que desde el punto de\nvista de la seguridad podría dejarla sola."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Pero dado el momento de su visita, supongo que\neste lugar es importante para ella.",
+      "choice_data_list": [
+        "Sí, si no te importa.",
+        "Sí, si no te importa."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Oh?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Bueno, haz lo que quieras. ¡Intenta seguirme el\npaso!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Pasan unas horas mientras la sigo de cerca, con\nganas de ver adónde nos lleva."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Una mielada, por favor."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Resulta ser un puesto de mieladas."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nunca llegamos a la cima. A mitad de la montaña,\ndio media vuelta y regresó caminando.",
+      "choice_data_list": [
+        "..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Qué pasa? Ah, ¿querías una también?",
+      "choice_data_list": [
+        "No..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Hm?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Parece sinceramente confundida de por qué estoy\nconfundido.",
+      "choice_data_list": [
+        "¿Por qué dejaste de caminar de repente?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Ah, porque me aburrí!",
+      "choice_data_list": [
+        "Entonces... ¿no había algún lugar a donde\nquisieras ir?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No, ningún lugar en particular. Solo pensé en\ndisfrutar la vista desde lo más alto.",
+      "choice_data_list": [
+        "...¿Esa fue toda tu razón?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sí. Y si te preguntas por la mielada, es porque,\nbueno, quería una."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ahora, estoy pensando en el río. Quiero ver el\nagua brillando al atardecer.",
+      "choice_data_list": [
+        "Ya veo..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Déjame adivinar, pensaste que iba a los lugares\ncon un propósito real.",
+      "choice_data_list": [
+        "O sea, sí..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ah, bueno, fue mi error. Solo salí a dar mi paseo\ndiario."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Los únicos destinos reales que tengo son casa, la\ncasa de mis padres, o... el hipódromo. Eso es\ntodo. Ahora lo sabes."
+    },
+    {
+      "name": "Monólogo",
+      "text": "C.B. es un espíritu libre."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Creía que ya lo sabía, pero resulta ser incluso\nmás caprichosa de lo que imaginaba."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No es que quiera limitar su libertad ni nada. Pero\nsería útil poder predecir un poco mejor su\ncomportamiento."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Quieres acompañarme en mis paseos? ¿Por qué?",
+      "choice_data_list": [
+        "Quiero entenderte mejor.",
+        "Quiero entenderte mejor."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Entenderme? ¿Yendo a pasear?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Creo que participar en las mismas actividades y\nver lo que ella ve me ayudará a entenderla."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mm-hmm... Ya veo.",
+      "choice_data_list": [
+        "Si prefieres ir sola, también está bien."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No, no me importa. Pero prométeme una cosa."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Queda estrictamente prohibido que interfieras.\nSolo puedes seguir. Un paseo no es divertido si no\nes libre. ¿Entendido?",
+      "choice_data_list": [
+        "¡E-entendido!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "He conseguido el visto bueno para acompañarla en\nsus paseos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>¡Toc, toc!</i>"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "¡Hola! Llegó equipo nuevo, así que quería\navisarte."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Guau, mira esto! Supongo que mañana haré\nentrenamiento con pesas."
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Jeje, ¡espero que te sea de ayuda!"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Por cierto, ¿ya decidiste tu próxima carrera?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Huh?"
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "De hecho, fui a ver tu debut ayer. Estuviste tan\nimpresionante que no veo la hora de ver más...\nJeje. ♪"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nunca había visto a Tazuna tan animada. El debut\ndebe haberle causado una gran impresión.",
+      "color_text_info_list": [
+        "Tazuna"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ahora que lo pienso, aún no decidimos la próxima\ncarrera de C.B. Me pregunto qué pensará ella.",
+      "choice_data_list": [
+        "¿Tienes algo en mente?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Hmm, el nombre de la carrera no me importa tanto;\nsolo quiero un desafío."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si es competencia lo que quiere, entonces tal vez\nel Asahi Hai Futurity Stakes, que corona al\ncampeón juvenil.",
+      "color_text_info_list": [
+        "Asahi Hai Futurity Stakes",
+        "juvenil"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Otra opción podría ser el Kyodo News Hai, una\ncarrera clasificatoria para los Clásicos que\ncomenzará la próxima primavera.",
+      "color_text_info_list": [
+        "Kyodo News Hai"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Está bien, entonces ¿qué tal el Kyodo News Hai?\nQuiero correr contra los grandes con grandes\nambiciones.",
+      "choice_data_list": [
+        "¡Suena bien!"
+      ]
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "Jeje. Le tengo cariño a esa carrera. ¡No veo la\nhora de verte en ella!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Iniciamos nuestros días de entrenamiento para el\nKyodo News Hai, mientras avanzo en mi comprensión\nde C.B."
+    }
+  ]
+}

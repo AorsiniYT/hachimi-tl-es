@@ -1,0 +1,215 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Un día, después de todas nuestras victorias..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Oye, ¿quieres irte de viaje?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su pregunta llega de la nada."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ganamos esos boletos, ¿recuerdas? Los acabo de\nencontrar por ahí.",
+      "choice_data_list": [
+        "(Ah, es cierto...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Por completo me olvidé de esos boletos de aguas\ntermales que ganamos en una rifa."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Parece que el cielo nocturno es muy bonito allí.\n¿Suena divertido, verdad?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Planeo irme ahora, así que te daré tu boleto y tú\ndecides qué hacer con él.",
+      "choice_data_list": [
+        "¿Eh? ¡E-espera un momento!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "La invitación repentina no me deja tiempo para\npensar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Por suerte, no tengo nada planeado. Empaco algunas\ncosas rápidamente y salgo corriendo tras ella."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sin embargo..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ya desapareció por completo entre la multitud.",
+      "choice_data_list": [
+        "(Supongo que nos encontraremos allí...)",
+        "(Supongo que nos encontraremos allí...)"
+      ]
+    },
+    {
+      "name": "Dueño del ryokan",
+      "text": "Mr. C.B.? Sí, ya se registró.",
+      "choice_data_list": [
+        "¿Podría llevarme hasta ella?"
+      ]
+    },
+    {
+      "name": "Dueño del ryokan",
+      "text": "Me temo que se fue hace no mucho, dijo que iba a\ndar un paseo."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Pido más detalles, pero parece que C.B. no\nespecificó un destino.",
+      "choice_data_list": [
+        "(No es que esperara que lo hiciera...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sería una lástima venir de viaje juntas solo para\nno vernos nunca."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Poco después, el sol comienza a ponerse y la luna\nmuestra su rostro.",
+      "choice_data_list": [
+        "(¡Sí, claro...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mientras miro hacia la luna, recuerdo algo que\nella dijo."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Parece que el cielo nocturno es realmente bonito\nallí. ¿Suena divertido, verdad?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ah.",
+      "choice_data_list": [
+        "¡Ahí estás!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "La encuentro parada sola en un lugar con una vista\ndespejada de la luna y una brisa agradable\nsoplando."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, llegaste justo a tiempo."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mira, las nubes se despejaron."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sigo su mirada hasta la luna que brilla allá\narriba."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Curioso, ¿verdad?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Tenía el presentimiento de que nos encontraríamos,\naunque no hicimos planes para ello."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sabía que terminaríamos mirando la luna juntas."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Me entiendes? Si no, es—",
+      "choice_data_list": [
+        "Creo que sí. Un poquito."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Really?",
+      "choice_data_list": [
+        "Si no, no habría venido aquí."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mmm. Supongo que tienes razón, jeje."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Es como si pudiéramos leer la mente del otro...\npero de una manera no invasiva."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ahora diría que estamos perfectamente\nsincronizadas.",
+      "choice_data_list": [
+        "Sí.",
+        "Sí."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Te importa si nos quedamos un poco más? Quiero\nsaborear el momento."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Disfrutamos de la luna y una conversación\ntranquila hasta que el viento se vuelve demasiado\nfrío, luego regresamos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Remojándome en las aguas termales..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Uf, qué buen baño!",
+      "choice_data_list": [
+        "¡De acuerdo!",
+        "¡De acuerdo!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ahora que estoy cómoda después del baño, empiezo a\ntener sueño."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ah, creo que lo tengo.",
+      "choice_data_list": [
+        "Huh?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Lo que estás pensando. ¿Puedo adivinar?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Tienes calor y sueño. Quieres meterte en tu futón\nesponjoso.",
+      "choice_data_list": [
+        "¡Diste en el clavo!"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Ajajá, sí! Igual yo. ¡Esta noche voy a dormir muy\nbien!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Entonces, buenas noches. Y dulces sueños."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Siento que Mr. C.B. y yo hemos formado un vínculo\nirremplazable durante este tiempo juntos."
+    }
+  ]
+}

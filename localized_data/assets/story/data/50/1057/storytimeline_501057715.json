@@ -1,0 +1,91 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "En medio de una sesión de entrenamiento, empieza a\nllover.",
+      "choice_data_list": [
+        "¡Es un buen momento para parar!"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Pero por qué? ¡La lluvia se siente tan agradable!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, y nunca volverá a llover exactamente igual.\nSería un desperdicio no correr bajo la lluvia\nmientras pueda."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No te preocupes, ¡estoy acostumbrada a correr bajo\nla lluvia! Puedes entrar primero.",
+      "choice_data_list": [
+        "Me quedaré aquí contigo.",
+        "No, el entrenamiento terminó."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿No vas a entrar? Está bien, de verdad."
+    },
+    {
+      "name": "Monólogo",
+      "text": "La lluvia aumenta el riesgo de lesiones. Dejarla\nsola sería irresponsable de mi parte como\nentrenador."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sabes que es más arriesgado, pero no vas a\ndetenerme, ¿verdad?",
+      "choice_data_list": [
+        "Quieres correr, ¿verdad?",
+        "Quieres correr, ¿verdad?"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si ella quiere correr, es mi trabajo apoyarla. Se\nle ilumina el rostro ante mi respuesta."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mm, es cierto. Ahora mismo tengo tantas ganas de\ncorrer que me duele."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje. ¡Gracias, Entrenador!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mientras ella disfruta de la lluvia, observo con\natención para asegurarme de que no se lastime."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿De verdad? Pero mi corazón quiere correr.",
+      "choice_data_list": [
+        "Esto es para proteger tu propia libertad.",
+        "Esto es para proteger tu propia libertad."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Pero me estás quitando mi libertad.",
+      "choice_data_list": [
+        "No serás libre si te lastimas."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Hmm, no tengo una réplica a eso. Está bien, me\nrindo."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Pero sabes... Jeje."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Creo que estás empezando a parecerte a alguien con\nesa terquedad. Me resulta familiar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Con una risita de C.B., nuestra sesión de\nentrenamiento llega a su fin."
+    }
+  ]
+}

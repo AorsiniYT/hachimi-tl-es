@@ -1,0 +1,53 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Mr. C.B. no se presenta al entrenamiento. Me\npreocupo y empiezo a buscarla, cuando un colega se\nme acerca."
+    },
+    {
+      "name": "Trainer Colleague",
+      "text": "¡Tu rutina de entrenamiento es fantástica! Se nota\nde verdad que no dormiste pensando en ello.",
+      "choice_data_list": [
+        "Todavía está en progreso.",
+        "Todavía está en progreso."
+      ]
+    },
+    {
+      "name": "Trainer Colleague",
+      "text": "Apuesto a que tu entrenada... ah, hablando del rey\nde Roma. Bueno, espero que también le guste. ¡Nos\nvemos!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...",
+      "choice_data_list": [
+        "Me alegra verte bien.",
+        "Me alegra verte bien."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sí, perdona. Simplemente no tenía ganas."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Y antes de darme cuenta, el tiempo se había\nescapado."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Aunque escuché parte de su conversación hace un\nmomento. ¿Tienes un nuevo régimen para mí?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Me presentaré a nuestra próxima sesión. Realmente\nquiero ver lo que preparaste."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Una vez más, lo siento mucho."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Parece sinceramente arrepentida a su manera, así\nque la dejé ir con una advertencia."
+    }
+  ]
+}

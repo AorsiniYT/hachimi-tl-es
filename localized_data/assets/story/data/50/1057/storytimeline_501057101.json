@@ -1,0 +1,325 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Mientras camino por la escuela durante Año\nNuevo..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Así que, Rudolf, por fin es tu año de debut, ¿eh?",
+      "color_text_info_list": [
+        "Rudolf"
+      ]
+    },
+    {
+      "name": "Maruzensky",
+      "text": "Jeje, realmente vas a animar la pista. ¡No puedo\nesperar!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Veo a Mr. C.B. pasando el rato con sus amigas en\nla cafetería."
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Gracias, pero eso no será hasta dentro de unos\nmeses. Puedes guardar tus amables palabras hasta\nentonces."
+    },
+    {
+      "name": "Maruzensky",
+      "text": "¡Vamos, eso está a la vuelta de la esquina!\nApuesto a que tu motor está rugiendo como loco,\nlisto para llevar tus habilidades y sueños al\nextremo."
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Je, me sobreestimas, Maruzensky."
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Mi espíritu está dispuesto, pero mis habilidades\naún no están a la altura."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Hablando de sueños... el tuyo es traer felicidad a\ntodas las Umamusume, ¿verdad?"
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Efectivamente. He perseguido ese sueño desde la\ninfancia."
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Para llevar la felicidad a todas las Umamusume,\nnecesito el poder de hacer que las cosas pasen. Y\npara conseguirlo, debo reinar en la cima."
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Así que, como es natural, mi próximo debut debería\nser un día de gran anticipación para mí."
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Y sin embargo, al comenzar el entrenamiento,\ndescubro que la alegría no es la única emoción en\nmi pecho."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Jaja! Quieres decir que estás nerviosa. Eso se\nllama ser normal."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No te preocupes, puedes lograr cualquier cosa."
+    },
+    {
+      "name": "Maruzensky",
+      "text": "Así es. Tienes nuestro sello de aprobación.",
+      "color_text_info_list": [
+        "★★★"
+      ]
+    },
+    {
+      "name": "Maruzensky",
+      "text": "Y sabes, creo que ahora entiendo cómo te sientes.\nYo también quiero dar ejemplo a todos los chicos."
+    },
+    {
+      "name": "Maruzensky",
+      "text": "Así que no estás sola en esto. ¡Haremos que tu\nsueño se haga realidad juntas!"
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "...Gracias. Tengo suerte de tener amigas como tú."
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Bueno, debo irme."
+    },
+    {
+      "name": "Maruzensky",
+      "text": "¡Yo también! Disculpa, C.B."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No te preocupes. ¿Tienen algo entre las dos?"
+    },
+    {
+      "name": "Rudolf y Maruzensky",
+      "text": "No, me pidieron que entrenara a alguien. Bueno,\nprometí ayudar a una de las pequeñas."
+    },
+    {
+      "name": "Rudolf y Maruzensky",
+      "text": "¿Eh? ¡Espera, qué?!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Ajaja! Bueno, te dejo atender a tus pupilas."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tras unas burlas de C.B., las dos salen de la\ncafetería."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Cuando me acerco a desearle un feliz año nuevo..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "(Su sonrisa da paso a una expresión severa que\nnormalmente nunca veo en ella.)",
+      "choice_data_list": [
+        "(...?)"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Ay, me asustaste! ¡Feliz año nuevo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "¿Debería preguntar? Probablemente no quiso que la\nviera así..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al final, decido guardármelo para mí."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Uf! Tiempo perfecto para dar un paseo."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Adónde vamos hoy? Como es Año Nuevo, ¿quieres\nplanear algo de verdad?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Podríamos buscar poesía en la librería, relajarnos\nen un café, o hacer lo de siempre e ir a un\nsantuario..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Por qué no eliges tú por una vez?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Bueno, supongo que elegiré...",
+      "choice_data_list": [
+        "La librería.",
+        "Un café.",
+        "Un santuario."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Claro. Paseemos, entonces."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Salimos rumbo a la librería, y unas horas\ndespués..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Estamos mirando el océano."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mmm...",
+      "choice_data_list": [
+        "Mmm, ¿qué pasó con la librería?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ajaja, ¿ya deberías estar acostumbrada a esto?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Además, ¿no te dan ganas de mirar el mar cuando\nestás de humor poético?",
+      "choice_data_list": [
+        "(¿Así funciona?)",
+        "(¿Así funciona?)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No diría que lo entiendo, pero supongo que así es\npara ella."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Mm. Amo el océano."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Pasamos un relajante Año Nuevo juntas, pero no me\nacerco a descubrir qué la preocupaba."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Solo puedo renovar mi determinación de quedarme a\nsu lado otro año y esperar que me lo cuente algún\ndía."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Uh, un café. Vendría bien algo de comer."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Salimos al pueblo, y unas horas después..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Terminamos en su casa.",
+      "choice_data_list": [
+        "¿Qué pasó con el café?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jaja, recordé que mi mamá me envió mochi de Año\nNuevo."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Está un poco temprano para comerlos, pero pensé:\n¿por qué no?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Iré a asarlos. ¿Qué salsa prefieres? Yo soy más de\nsalsa.",
+      "choice_data_list": [
+        "¿Salsa?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ah, ¿te vas a unir al club?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y así, nos relajamos y nos zampamos un poco de\nmochi."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Pasamos un relajante Año Nuevo juntas, pero no me\nacerco a descubrir qué la preocupaba."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Solo puedo renovar mi determinación de quedarme a\nsu lado otro año y esperar que me lo cuente algún\ndía."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Buena idea. Estaría bien rezar de vez en cuando."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Vamos directo a nuestro destino, algo poco común."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Está bien."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Terminamos de orar juntos."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, pedí muchas cosas. Quizás fui un poco\ndemasiado codiciosa.",
+      "choice_data_list": [
+        "¿Puedo preguntar?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Hm? Bueno, ya sabes, el debut de Rudolf se acerca.\nTambién le deseé suerte a Ace, y a Maruzen...",
+      "color_text_info_list": [
+        "Maruzen"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Y a nosotras también, por supuesto. Quiero hacer\nde este año uno bueno.",
+      "choice_data_list": [
+        "Oh..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No esperaba que un espíritu libre como ella\ndeseara cosas tan... ¿normales?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ajaja, te ves sorprendida."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Puedo hacer deseos como todos, ¿sabes...? Un deseo\nno es nada."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "De todas formas, quiero comer algo de regreso. Me\nmuero de hambre."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Pasamos un relajante Año Nuevo juntas, pero no me\nacerco a descubrir qué la preocupaba."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Solo puedo renovar mi determinación de quedarme a\nsu lado otro año y esperar que me lo cuente algún\ndía."
+    }
+  ]
+}

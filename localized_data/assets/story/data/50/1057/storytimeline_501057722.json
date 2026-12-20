@@ -1,0 +1,45 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Mientras camino por el pasillo, me topo con el Sr.\nC.B."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Oh!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Uf... Eres tú. Pensé que eras otro profesor.",
+      "choice_data_list": [
+        "¿Pasó algo con alguno de tus profesores?",
+        "¿Pasó algo con alguno de tus profesores?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No realmente. Lo de siempre."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "\"Deja de faltar a clase.\" \"Al menos entrega tus\ntrabajos.\" \"Las fechas de entrega existen por una\nrazón.\""
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Uf, siento la cabeza pesada, y el ánimo también..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Voy a tomar un poco de aire fresco. Nos vemos\nluego."
+    },
+    {
+      "name": "Monólogo",
+      "text": "A C.B. le da dolor de cabeza tanto regaño que ha\nrecibido..."
+    }
+  ]
+}

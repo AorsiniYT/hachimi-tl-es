@@ -1,0 +1,214 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Después de escuchar a C.B. hablar de lo divertido\nque es acampar, me adentro en las montañas para\nprobarlo yo mismo, pero..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Así que te perdiste por completo. Bueno, menos mal\nque pasé por aquí.",
+      "choice_data_list": [
+        "Me siento tan torpe..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No hay nada malo en interesarse por acampar. <i>Es</i>\ndivertido."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Iba a regresar a mi campamento—¿quieres venir?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Asiento sin dudarlo y la sigo."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Aquí estamos.",
+      "choice_data_list": [
+        "Eh, ¿dónde está todo tu equipo de acampar?"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "No veo una tienda de campaña, una estufa ni nada.\nY todo lo que lleva es una mochila."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Bueno, eso viene después. Todo lo que como y uso\nen el campamento, lo recolecto o lo hago yo misma.\n¡Es divertido!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Disculpe! Si lo ayudo a podar las ramas secas,\n¿puedo quedarme con lo que no necesite para mi\ncampamento?"
+    },
+    {
+      "name": "Groundskeeper",
+      "text": "Ah, claro. Puede quedarse con todas las ramas que\nquiera."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Vamos, Entrenador, toma un par de tijeras de\npodar. Vamos a buscar madera para sillas y una\nfogata."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Bueno, ya que tenemos algunas ramas..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Saca un trozo grueso de tela de su mochila y lo\nusa para crear una silla improvisada con las ramas\nde los árboles.",
+      "choice_data_list": [
+        "¡A mí me toca!",
+        "¡A mí me toca!"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ooh, se ve bien, se ve bien."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No podemos perdernos los sabores de la temporada.\nY en esta época del año..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Mira, verduras silvestres!",
+      "choice_data_list": [
+        "¿También podemos comer esas hojas?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ah, no, esas no se pueden comer. Lo que está a tus\npies sí se puede comer, aunque tiene un sabor\nbastante fuerte."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Guau, qué grande! Eso será nuestro plato\nprincipal.",
+      "choice_data_list": [
+        "¿Eh? Pero no tenemos caña de pescar..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Tenemos manos, ¿no? ¡Vamos, si se nos escapa,\nnuestro plato principal serán verduras!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "No quisiera eso, así que me concentro y pongo la\nmira en el pez.",
+      "choice_data_list": [
+        "¡<i>Tendré</i> carne!",
+        "¡<i>Tendré</i> carne!"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ajaja, buen grito de batalla. ¡Y de verdad lo\natrapaste!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Felicidades, la victoria es tuya!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Listo, a cocinar! Encendí una fogata, así que usa\nlas ramas para ensartar lo que conseguimos.",
+      "choice_data_list": [
+        "¡Entendido!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Cuando todo esté listo, nos sentamos en sillas\nimprovisadas y miramos en silencio mientras el\npescado y las verduras se cocinan lentamente."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Estoy agotado tras andar por la montaña, pero es\nun buen cansancio."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Creo que ya están listos. Adelante, prueba un\nbocado.",
+      "choice_data_list": [
+        "¡Va... ¡Qué rico!",
+        "¡Va... ¡Qué rico!"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Está bueno, verdad? Ahora me toca a mí."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mm, ¡la generosidad de la Madre Naturaleza!\nRecogido y asado al momento... no hay nada mejor\nque esto."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Y aquí llega el sueño después de comer.\n<i>Bostezó.</i> Voy a echar una siesta corta."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sigo su ejemplo y cierro los ojos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Aquí en las montañas tranquilas, lejos del\nbullicio de la ciudad, pierdo la noción del tiempo\ny siento que soy parte de la naturaleza."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Ahh, qué buena siesta! ¿Nos vamos a casa?",
+      "choice_data_list": [
+        "Me alegra haber venido aquí.",
+        "No quiero irme..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Ajaja, aunque casi te pierdes!",
+      "choice_data_list": [
+        "Bueno, la pasé divertida gracias a ti."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Empiezo a decir: \"Hagamos esto otra vez en algún\nmomento,\" pero me detengo. Las promesas solo la\natan."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sabes, vengo de vez en cuando, así que..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Si nos volvemos a encontrar, sería divertido.",
+      "choice_data_list": [
+        "...¡Sí!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Solo sigue el viento y sus caprichos. Pero quién\nsabe, tal vez la lleven de vuelta a mí en algún\nmomento."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, ¿te quieres quedar aquí? Es bastante\npeligroso de noche, ¿sabes? Y el clima también\npuede ser impredecible."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Niego rápidamente con la cabeza mientras ella\nsonríe burlona.",
+      "choice_data_list": [
+        "¡Volveré! Quiero seguir soñando a tu lado.",
+        "¡Volveré! Quiero seguir soñando a tu lado."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...¿Sí? Bueno, entonces volvamos a ello."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y con eso, empieza a caminar a paso tranquilo,\ntarareando una melodía caprichosa mientras avanza."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nuestro tiempo onírico juntos terminó, pero aún\nquedan muchos sueños por delante."
+    }
+  ]
+}
