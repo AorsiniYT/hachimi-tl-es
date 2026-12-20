@@ -1,0 +1,224 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "???",
+      "text": "¡Por favor! No quiero molestar, pero ¿no podría\nponerme en contacto con ella?"
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "De verdad lo siento, pero como le expliqué, eso no\nestá en mis manos."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al volver a la academia, noto a un hombre\npersiguiendo insistentemente a Mejiro Ardan. Ella\nclaramente está incómoda con la situación.",
+      "choice_data_list": [
+        "¿Todo bien aquí? ¿Llamo a seguridad?"
+      ]
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Oh, no hace falta... Agradezco su preocupación,\npero no será necesario."
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Esta persona es editor de una revista. Al parecer,\nmi hermana mayor le causó algunos problemas.",
+      "choice_data_list": [
+        "¿Su hermana mayor?"
+      ]
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Sí, Mejiro Ramonu."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Este cuadro solo refleja la perspectiva\nsuperficial de la artista sobre lo bueno y lo\nbello de este mundo."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su mirada escalofriante destella en mi mente. Al\nprincipio pensé que parecían hermosos fragmentos\nde hielo reluciente, pero, pensándolo bien, se\nparecen más bien a..."
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Um... ¿Estás bien?",
+      "choice_data_list": [
+        "Perdón, ¿qué dijiste?"
+      ]
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Bueno, ella iba a ser la protagonista del\nreportaje especial de su revista..."
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "¡Pero me canceló a última hora, de la forma más\neducada y distinguida que jamás haya visto!"
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "No he podido comunicarme con ella desde\nentonces... Venir a esta academia fue mi último\nrecurso, ¡y tuve la suerte de encontrarme aquí con\nsu hermana menor!",
+      "choice_data_list": [
+        "Ya veo..."
+      ]
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "<i>Sob...</i> ¿Qué pudo hacerla cambiar de opinión tan de\nrepente? Oí que era del tipo caprichoso, ¡pero no\npensé que fuera <i>tan</i> voluble!"
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "...Primero, disculpo la brusquedad de mi hermana."
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Ramonu es ciertamente caprichosa, como dices, pero\nno es de las que rompen una promesa sin motivo."
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Sin ser entrometida, ¿podría preguntar si hay algo\nen la sesión de fotos que creas que pudo haberle\ndisgustado?"
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "Bueno... el tema gira en torno a las joyas, y\nRamonu sería una joya en sí misma.",
+      "choice_data_list": [
+        "Joyas..."
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "En cierto modo, sí se parece a una joya. Pero\ndesde que la vi parada frente a ese cuadro en la\ngalería, me di cuenta de que no es solo una gema\npara admirar.",
+      "choice_data_list": [
+        "¿Le explicaste el motivo de tu elección?"
+      ]
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "Le dije que era porque es igualita a una gema...\n¿Crees que fue un mal motivo?"
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Mi hermana es muy perceptiva. Si determinó que tus\nintenciones eran superficiales o poco sinceras,\ntendría sentido que rechazara aparecer..."
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "¿Yo? ¿Poco sincero?! ¡Jamás! O sea, esta sesión de\nfotos se trata de—"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Justo entonces, un auto entra por la reja de la\nacademia y se detiene frente al dormitorio. Quien\nbaja del vehículo no es otra que..."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Gracias. Eso es todo lo que necesito de tus\nservicios hoy."
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "¡Ramonu!"
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Oh, Ardan, qué buen momento. Acabo de volver de\ncomprar una selección de vestidos."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Les pedí que los traigan aquí, así podrás echarles\nun vistazo cuando lleguen. Ahora, si me disculpas."
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "¡Espera, Ramonu! ¡Soy... soy un gran admirador\ntuyo! ¡Un devoto, incluso! ¡Estoy enamorado de ti!",
+      "choice_data_list": [
+        "...?!"
+      ]
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "Me encuentro perdidamente fascinado por tu\nimponente belleza en la pista... Esa gloriosa\nforma de correr tuya quedó grabada en mi alma para\nsiempre."
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "¡Créeme cuando te digo lo absolutamente feliz que\nfui cuando mi jefe aprobó mi proyecto con la\ncondición de que lograra convencerte de aceptar!"
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "¡Te lo suplico! ¡Por favor, reconsidera! ¡Quiero\nque el mundo conozca tu belleza! Si hay algo en tu\ncorazón, ¡dame otra oportunidad!",
+      "choice_data_list": [
+        "(Guau...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Su apasionada muestra me convenció incluso a mí.\nMejiro Ardan asiente levemente. ¡Sin duda, una\ndeclaración tan sincera basta para hacerla cambiar\nde opinión!"
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "...Disculpa, ¿de qué se trata todo esto?"
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "¿Q-qué? Yo, eh... ¿Eh?",
+      "choice_data_list": [
+        "(¡Está tan impactado que cayó de rodillas!)"
+      ]
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "¡R-Ramonu! ¿Recuerdas la sesión de fotos? ¿La de\nla revista?"
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Lamentablemente, no logro recordarla. Recibo\ntantas solicitudes de sesiones de fotos y\nentrevistas."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Pero esos ojos tuyos sí me resultan familiares...",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Bueno, no tengo motivo para rechazarlo, siempre\nque el día de la sesión no choque con mi agenda."
+    },
+    {
+      "name": "Mejiro Ramonu",
+      "text": "Entonces, tengo accesorios que elegir, así que me\nretiro."
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "...¿Eh? ¿Acaba de aceptar la sesión?",
+      "choice_data_list": [
+        "Parece que sí."
+      ]
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "¡SÍÍÍ!",
+      "choice_data_list": [
+        "Whoa!"
+      ]
+    },
+    {
+      "name": "Magazine Editor",
+      "text": "¡Voy a trabajar con Ramonu! ¡Gracias, dioses\nbenditos! ¡Gracias, Ramonu, por tu deslumbrante\nbelleza! ¡Gracias, gracias, <i>gracias!</i>"
+    },
+    {
+      "name": "Mejiro Ardan",
+      "text": "Oh, Ramonu... Qué hechicera tan traviesa eres a\nveces..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Empiezo a preguntarme si al principio rechazó la\noferta de la sesión por un capricho, sobre todo\npor lo divertida que parecía con nuestra cautelosa\ncharla y deliberación...",
+      "choice_data_list": [
+        "(Mmm... ¿Creen que es como una gema, eh?)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mejiro Ramonu, una Umamusume que brilla como una\njoya. No puedo evitar pensar que su maravillosa\nbelleza se siente casi... de otro mundo."
+    }
+  ]
+}
