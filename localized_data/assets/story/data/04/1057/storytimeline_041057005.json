@@ -1,0 +1,157 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Me topo con una cara conocida mientras deambulo\npor el campus. Las clases deberían estar en sesión\nahora mismo..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Oh, hola. Qué casualidad verte por aquí.",
+      "choice_data_list": [
+        "¿Qué haces?",
+        "¿Qué haces?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Clases de canto. Simplemente no lograba entrar en\nambiente en el aula."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Así que la maestra me dejó buscar un lugar para\nlas lecciones que me funcionara."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Bueno, si nada más, siempre puedes contar con que\nsigue su instinto. Me pregunto qué tipo de lugar\npreferiría...",
+      "choice_data_list": [
+        "¿Te importa si me uno?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Adelante. Te interesan las cosas más raras,\n¿verdad?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Siento la brisa contra mi piel. ♪ Y mi latido\ndesde adentro. ♪",
+      "choice_data_list": [
+        "Aquí se escucha un buen eco.",
+        "Aquí se escucha un buen eco."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sí. Se siente bien cantar en un lugar grande como\neste, pero..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Bah, este no es el lugar."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mmm, tampoco aquí. Se siente más o menos igual que\ncantar en el aula.",
+      "choice_data_list": [
+        "¿Ni un escenario de verdad serviría?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ojalá no me preguntes—yo tampoco sé cuál es la\nrespuesta correcta."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Solo quiero algo más... Mmm... Bueno, da igual. ¡A\nla siguiente!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Supongo que realmente no sabe lo que quiere.\nHuelga decir que yo tampoco tengo idea, así que\ntodo lo que puedo hacer es seguirla."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ahh, el viento se siente bien."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Además... Mmm, ¡este paisaje!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Impulsándome hacia mis sueños, con el pulso a toda\nvelocidad..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No me importa lo que deje atrás, ¡voy a ganar y\nnada me detendrá!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Sí, me gusta! ¡Este es el lugar!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Estamos en la azotea. Se siente liberador, con el\ncielo a nuestro alrededor, pero a diferencia de un\nescenario, estamos cercados."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mira el horizonte. La mayoría de los escenarios no\nte dejan ver tan lejos."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mira todos los edificios reflejando el cielo.\n¡Parecen aficionados agitando sus varitas\nluminosas!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Y hasta tienes al sol como reflector! ¿Entonces?\n¿El mejor escenario de todos, verdad?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sus palabras parecen hacer aparecer un escenario\nante mis ojos, y verla cantar a todo pulmón lo\nhace aún más real.",
+      "choice_data_list": [
+        "Tienes razón. Es un escenario.",
+        "Tienes razón. Es un escenario."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, sabía que lo entenderías. Está bien.\nAhora... creo que podría tenerlo dentro.",
+      "choice_data_list": [
+        "¿Tener qué?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "La sinceridad, eso es."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mi profesor de canto se toma en serio la\nenseñanza, ¿entiendes? Y la sinceridad merece\nsinceridad a cambio."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Obviamente, no es que <i>no pueda</i> cantar en el salón\nde clases, pero... Bueno, no quería. Sería\ninsincero."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ahora, creo que por fin puedo regresar."
+    },
+    {
+      "name": "Profesora",
+      "text": "¡Tú, ahí! ¿Qué hace un estudiante en la azotea\ndurante la clase?!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ah, esa sería la orientadora. Disculpa, ¿puedes\ncubrirme?",
+      "choice_data_list": [
+        "Huh?"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Con un guiño juguetón, Mr. C.B. se escurre justo\nal lado del profesor furioso."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Para dar lo mejor de sí en su actuación,\nnecesitaba ser fiel a sus sentimientos. Esta ha\nsido una aventura muy C.B."
+    }
+  ]
+}

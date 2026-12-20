@@ -1,0 +1,279 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Cuando me topo con C.B. en la ciudad, claramente\nno se siente bien. Aun así, insiste en que no es\nnada grave, así que al menos la acompaño a casa."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ajaja, disculpa la molestia. <i>Sigh...</i> Eres un\nsalvavidas.",
+      "choice_data_list": [
+        "¿Estás seguro de que no necesitas ver a un médico?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sí, estaré bien. Estoy segura de que se me pasará\ndespués de dormir bien... <i>Cough.</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me preocupa un poco, pero no quiero quedarme de\nmás. Me dispongo a irme, cuando..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Espera."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Vivo sola, y... no tengo nada a mano. ¿Te\nimportaría comprarme un poco de agua?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "No solo no tenía agua, no tenía nada de comida.\nTermino comprando todo tipo de cosas y cocinando\npara ella."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ahh... Ese udon me cayó de maravilla. Gracias,\nrealmente no tenías que... Pero es de gran ayuda.",
+      "choice_data_list": [
+        "Me alegro."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Coloco comida preparada, medicina y bebidas\nsuplementarias en la mesa. Esto debería bastarle\npara unos días en cama."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mientras tanto, siento que C.B. me está\nobservando.",
+      "choice_data_list": [
+        "...?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Lo siento. Por rechazar todas tus ofertas de\nreclutamiento."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Estoy segura de que eres un gran y amable\nentrenador. Se nota. No hay nada malo en ti. Es\nsolo que...",
+      "choice_data_list": [
+        "Solo..."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "... Hace muchísimo tiempo..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Hace muchísimo tiempo me uní a un prestigioso\nequipo de club. Allí me entrenaron un montón de\nentrenadores famosos."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "\"Tus fortalezas brillan más cuando lideras al\npelotón.\" \"Deberías aprender varios estilos de\ncarrera para enfrentar cualquier situación.\""
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "\"Haz eso y los títulos de G1 y los premios de la\nURA—incluso la Triple Corona podrían ser tuyos.\"\nTodos tenían algo que decirme. Pero..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "No logré interesarme en los títulos de G1 ni en la\nTriple Corona."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sé que es lo que los entrenadores más desean. Sé\nque son logros enormes y la máxima fuente de\norgullo."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Pero por alguna razón, ganar esta o aquella\ncarrera por tal o cual gloria, o lo increíble que\nes ganar esta carrera tantas veces..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Simplemente... no podía hacerme importar nada de\neso. Y así..."
+    },
+    {
+      "name": "Trainer",
+      "text": "¿Por qué no puedes simplemente escuchar?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Nunca pude estar en la misma sintonía que todos\nesos entrenadores. Así que renuncié."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Todavía no entiendo cosas así. Sabes, como cómo\nRudolf corre por el futuro de todas las Umamusume."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Algunos quieren ver sonreír a alguien, o crear\nexpectativa por algo... Y mira, entiendo por qué\nson metas nobles."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Pero para mí, el césped no es ese tipo de lugar.\nEstá ahí para que corras en él—y nada más."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Y eso es pura dicha.",
+      "choice_data_list": [
+        "(Ya veo...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Vive para correr. Sus valores fundamentales no\ncoinciden con los de la sociedad."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Dicho eso, no significa que tengamos que compartir\nel mismo sueño. Muchos estudiantes se unen a un\nentrenador solo para poder debutar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mientras ambas podamos ser flexibles, deberíamos\npoder superar nuestras diferencias, pero...",
+      "choice_data_list": [
+        "(Quizás no puede, y por eso duda.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Es incapaz de dar un solo paso con el que no esté\nde acuerdo. En ese sentido, su personalidad la\nfrena más de lo que su actitud de espíritu libre\ndeja ver."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al reflexionar sobre todo lo que dijo Mr. C.B., se\nme ocurre una idea."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Los honores que los entrenadores valoran no la\natraen. Pero, ¿qué tal si su entrenador se\nalineara con sus valores en su lugar?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "¿Y si su entrenador pudiera simplemente amar las\ncarreras por las carreras, como ella?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¿Quieres ver lo que yo veo durante una carrera?",
+      "choice_data_list": [
+        "Quiero saber qué te tiene tan cautivada.",
+        "Quiero saber qué te tiene tan cautivada."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Eh, ¿por qué?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Explico brevemente mi razonamiento."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...¿Coincidir con <i>mis</i> valores? ¿Tú?",
+      "choice_data_list": [
+        "¿No te gustaría eso?"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...No, no es eso. Me has tomado por sorpresa."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Pero... bueno, está bien. No suena mal. No está\nnada mal. ¿Por qué no lo intentamos?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Veamos... Está bien, cierra los ojos."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Y ahora imagina: estás en el cajón de salida\nestrecho, y frente a ti, césped verde hasta donde\nalcanza la vista."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "A tu lado, en línea, están diez de las mejores\ncorredoras. Rudolf y Ace... Chicas que sabes que\nte pondrán las cosas difíciles."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Suena la fanfarria y se abre el cajón! Liberada\nde ese espacio oscuro y estrecho, sales disparada\nhacia el césped verde!"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "El césped está suave hoy. El aire fresco te\nacaricia. Las chicas a tu alrededor avanzan poco a\npoco, disputando la posición."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Pero no estás de ese humor. En cambio, te quedas\nal fondo y observas la carrera desde allí."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Pronto llega la tercera curva, ¡una pendiente!\nAceleras, llevando tu emoción cuesta arriba y\nluego cuesta abajo—hasta la curva final."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Todos están acelerando. Aprovecha el calor del\nmomento—¡alcanza al líder! Una vez más, clavas las\npezuñas en el suelo, inhalas profundo, exhalas,\ny..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Corre!",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "¡Más rápido que el viento, más rápido que la luz!\nMás rápido, más rápido—suéltalo todo y sigue\nadelante. Nadie puede detenerte ahora. ¡Nadie\npuede sujetarte!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Cuando abro los ojos, ella me devuelve la mirada,\nradiante de emoción."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Jeje, creo que me dieron ganas de salir corriendo.\nEntonces, ¿qué te pareció? ¿Qué opinas?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Entendí lo que vi. Mi corazón casi saltó solo de\nimaginarlo. Pero al mismo tiempo..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Hm?",
+      "choice_data_list": [
+        "(No creo poder igualar su pasión...)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sus palabras eran a la vez tiernas y apasionadas,\ny rebosaban amor. Lo que yo sintiera debía estar\nmuy lejos de lo que ella siente."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Quizás fue ingenuo de mi parte pensar que podría\namar las carreras tanto como ella.",
+      "choice_data_list": [
+        "Yo... probablemente no lo entendí, honestamente."
+      ]
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ajaja, ¿de verdad? Bueno... Bueno, tiene sentido,\nsupongo."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Sabes, si hubieras dicho lo contrario, podría\nhaber firmado un contrato en ese mismo momento.\nEres... ¿cómo se dice?"
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Eres demasiado sincera, ¿no? Jeje."
+    }
+  ]
+}
