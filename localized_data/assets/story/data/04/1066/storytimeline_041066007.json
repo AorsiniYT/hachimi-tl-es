@@ -1,0 +1,268 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Estamos en el campamento de verano y Twin Turbo\ncorre emocionada como siempre. Pero aunque está\nempapada en sudor..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hah, hah... ¡Entrenador! ¡Todavía estás sonriendo!\n¡Está bien!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Viene periódicamente a verme, diciendo siempre lo\nmismo."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Entrenador! ¡Todavía estás sonriendo! ¡Jejeje!\n¡Ugh, <i>tos, Haa...</i> ¡Jeje!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Haaah, hah... <i>Tos, tos...</i> haaah..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Cómo estuvo mi carrera? ¿Me viste como una\nestrella... como Teio?",
+      "choice_data_list": [
+        "¡Claro que sí!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Por ahora, su luz puede ser más tenue que la de\nTokai Teio, pero brilla intensamente a su manera.",
+      "choice_data_list": [
+        "¡Estuviste como un fuego artificial!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Le digo que mientras corría, la arena que\nlevantaba al aire brillaba bajo la luz del sol,\ncomo las chispas de un fuego artificial."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿¡De verdad?!",
+      "choice_data_list": [
+        "¿De verdad?"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Mnnnnngh! ¡Entrenador! ¡Solo mira! ¡Yo también lo\nvoy a hacer!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "¿Hacer qué? Se va corriendo antes de que pueda\npreguntarle."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿SABES ALGO DIVERTIDO QUE PODRÍA HACER?!"
+    },
+    {
+      "name": "Umamusume A",
+      "text": "Ay, otra vez me pones en un apuro... Mmm... ¡Esta\nnoche hay curry para cenar!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "No, no es eso. ¡Algo divertido! ¡Como waaah! ¡Y\nhyaaah! ¿Me entiendes?"
+    },
+    {
+      "name": "Umamusume A",
+      "text": "¿Qué? No se me ocurre ahora mismo... Mmmm... Ah,\nen realidad, un lugareño me dijo que ahora hay\nluciérnagas."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿¡Luciérnagas?! ¿¡De verdad?!"
+    },
+    {
+      "name": "Umamusume A",
+      "text": "Eso fue lo que dijo. Al parecer, están en lo\nprofundo de las montañas, aunque no dijo\nexactamente dónde..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Ya! ¡Voy a atrapar a unas cuantas!"
+    },
+    {
+      "name": "Umamusume A",
+      "text": "¡¿Qué?! ¡Espera, Turbo! ¡No debes atrapar a las\nluciérnagas! ¡Oye, espera!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ya casi es hora de cenar, pero no se ve a Twin\nTurbo por ningún lado. Quería hablar con ella\nsobre el entrenamiento de hoy.",
+      "choice_data_list": [
+        "¿Dónde podría estar?"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Confundido, empiezo a buscarla por todos lados."
+    },
+    {
+      "name": "Umamusume A",
+      "text": "¡Disculpe! Eres el entrenador de Twin Turbo,\n¿verdad? Bueno..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "...",
+      "choice_data_list": [
+        "¡Turbo!"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Oh! Entrenador...",
+      "choice_data_list": [
+        "¿Estás bien?! ¿Qué pasa?",
+        "¿Estás bien?! ¿Qué pasa?"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hurrrgh... ¡Entrenador! ¡No-no pude atrapar ni una\nluciérnaga!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Hah, hah... ¡Luciérnagas, salgan! ¡No te escapas\nde Turbo! ...¡Ah!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Guau! ¡Están aquí de verdad! ¡Está súper, súper\ngenial!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Quieta! ¡Tengo que mostrarte a mi entrenador!\n¡Agh! ¡No-no te poses en mi nariz! ¡Y listo, te\natrapé!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Wagh?! Oof... Esta vez te escapaste... ¡Pero te\natraparé!"
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "Ugh... <i>Siseo.</i>",
+      "choice_data_list": [
+        "Ya veo..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Siento lástima por ella, pero al final salió para\nbien. Le hice saber que no deberíamos intentar\natrapar luciérnagas."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿¡De verdad?! ¿Hice algo malo?! Hngh...<i>Sniff...</i> Lo\nsiento..."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "<i>Sob, sob...</i> Solo... quería... hacerte sonreír...",
+      "choice_data_list": [
+        "¿Qué?"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Sonríííe!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Saco mi pañuelo y limpio las lágrimas de sus ojos\nmulticolores. Mientras lo hago, repaso sus\npalabras en mi cabeza..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "\"Solo quería hacerte sonreír.\""
+    },
+    {
+      "name": "Monólogo",
+      "text": "Por eso se metió en el agua fangosa... Estaba\ntratando de atrapar luciérnagas para mí.",
+      "choice_data_list": [
+        "...Eso me hace muy feliz."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Las palabras se escapan mientras me emociono hasta\nlas lágrimas. Twin Turbo me mira fijamente, sin\nexpresión."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "<i>Sniff.</i> ¿Ni siquiera pudiste ver las luciérnagas,\npero estás feliz?",
+      "choice_data_list": [
+        "Lo intentaste, y eso me hace feliz."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "...",
+      "choice_data_list": [
+        "¿Eran bonitas?"
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¿Eh? ¡Ah... sí! ¡Se veían como estrellas! Y,\nsabes, había muchísimas, muchísimas, volando por\ntodos lados, y..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Se anima al hablar, y esa mirada de emoción que\nconozco tan bien vuelve a su rostro."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "...Entrenador? ¿Por qué sonríes otra vez?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "La forma en que me observa con curiosidad y\ndesconfianza me hace resoplar de diversión una vez\nmás.",
+      "choice_data_list": [
+        "Porque cuando estás feliz, yo soy feliz."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me alegro cuando ella está feliz, y me divierto\ncuando ella se divierte. Por supuesto, igual\ncuando está triste."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Yo también! Cuando tú eres feliz, yo soy feliz."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Tú y yo somos iguales!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Justo cuando estaba a punto de aceptar, dos\nluciérnagas despegan de la parte trasera de su\nuniforme."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Guau! ¡E-Entrenador! ¡Mira, luciérnagas! ¡No-no\nlas atrapé, lo juro! Solo estaban en mi espalda.",
+      "choice_data_list": [
+        "¡Guau!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Son solo dos luces delicadas, pero a mis ojos\nbrillan más que las estrellas en el cielo."
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡GRACIAS, LUCIÉRNAGAS!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ahora soy yo quien la mira. Al verla saludar a las\nluciérnagas, no puedo evitar sonreír.",
+      "choice_data_list": [
+        "La próxima, vayamos a un sitio donde veamos más\nluces."
+      ]
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "¡Jeje! ¡Sí, está bien! Y entonces, ¡podremos ser\nfelices juntos otra vez!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mientras las dos luciérnagas se internan en las\nmontañas, miro una vez más la radiante sonrisa de\nTwin Turbo y se la devuelvo."
+    }
+  ]
+}
