@@ -1,0 +1,454 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Un día, durante nuestro avance a toda máquina\nhacia el Tokai Stakes, un grupo de reporteros\nentra al recinto de la Academy. Se nos pide seguir\ncon nuestra rutina, sin embargo..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Jejeje... ¿Es este el día en que por fin me\nentrevistan como corredora de verdad?"
+    },
+    {
+      "name": "Fotógrafa",
+      "text": "¡Ah! ...Oye, ¿no es esa la \"mordona\" que dio la\nnoticia hace no mucho?"
+    },
+    {
+      "name": "Reportera",
+      "text": "¡Es ella sin duda! Ese incidente fue un verdadero\nescándalo... Me pregunto si tendrá más historias\nalocadas que contar."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡GRAWR!"
+    },
+    {
+      "name": "Fotógrafa",
+      "text": "¡GAAAH!",
+      "choice_data_list": [
+        "¿Ah, Windy?!"
+      ]
+    },
+    {
+      "name": "Reportera",
+      "text": "¿Qué fue eso? Realmente es descontrolada... Mejor\napunto eso...",
+      "choice_data_list": [
+        "(Ay, no... ¡La reputación de Windy está a punto de\nrecibir otro golpe!)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Busqué \"Shinko Windy\" en un buscador, y\nefectivamente, las palabras que aparecen son\n\"mordona,\" \"cobarde,\" \"meme,\" entre otras..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Nada ha cambiado... Ni un solo artículo o\ncomentario menciona lo fuerte que es en la pista.",
+      "choice_data_list": [
+        "<i>Suspiro...</i> Va a tomar tiempo que su reputación se\nrecupere..."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Por qué suspiras?!",
+      "choice_data_list": [
+        "¡Agh! ¿L-lo viste?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Hmph! ¿Crees que nunca he buscado mi propio\nnombre en internet?",
+      "choice_data_list": [
+        "(Así que lo sabe...)"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Uf... Nadie lo entiende..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Les voy a mostrar a todos de qué estoy hecha.",
+      "choice_data_list": [
+        "Vas a..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ha trabajado duro para llegar hasta aquí, creyendo\nque correr sola resolvería todos sus problemas.\nPero no parece que le esté funcionando..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Maldición... ¡Ya basta! Me quito los guantes,\n¡ahora mismo! En la próxima carrera, ¡voy a\naplastar a todos!",
+      "choice_data_list": [
+        "¿Eh? Pero eso es..."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Vamos! Si no lo hago, ¿cómo diablos puedo...?\n¡Ugh!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Cómo más hago para que la gente olvide el\nincidente del mordisco?",
+      "choice_data_list": [
+        "..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Tiene razón... Una victoria impresionante\nacaparará más atención que un incidente. Si lo\nlogra... su reputación pasará desapercibida.",
+      "choice_data_list": [
+        "(Pero eso es más fácil decirlo que hacerlo...)"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Hmph! ¡Haré lo que sea necesario, ¿entiendes?!",
+      "choice_data_list": [
+        "¡Oye, espera!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Voy a entrenar más, aunque tenga que hacerlo\nsola! ¡Apártense!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ya se está exigiendo demasiado... Acelerar aún más\nel ritmo no traerá nada bueno.",
+      "choice_data_list": [
+        "(Tiene que haber algo que pueda hacer...)"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡GRAAAAH!"
+    },
+    {
+      "name": "Umamusume A",
+      "text": "¿Soy yo la única, o Windy está entrenando sola\ncomo una loca estos días?"
+    },
+    {
+      "name": "Umamusume B",
+      "text": "Sí, está desbocada de nuevo... Solo espero que no\nse exija demasiado."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "(Grrrrr... ¡Cállense! ¡Les oigo!)"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "(¡Espérenme! Me volveré tan fuerte... que no se\natreverán a hablar de mí así nunca más.)"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "(¡Haré que las cosas cambien, aunque sea lo último\nque haga!)"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "(¡Porque tengo ambición! Y nunca la renunciaré.)"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡GRRAAAAAR!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Corre descuidada por la pista por la\ndesesperación. Lo peor es que parece más\nconsciente de las Umamusume alrededor que de la\npista.",
+      "choice_data_list": [
+        "(Eso es... Está distraída.)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Es demasiado competitiva, y eso la distrae. Esa\ndebilidad no se soluciona de la noche a la mañana.\nPero... ese espíritu fogoso también es lo que le\nda ventaja.",
+      "choice_data_list": [
+        "(¿Quizás se pueda usar de otra manera?)"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Estoy bastante segura de que he leído sobre un\nmétodo de entrenamiento para momentos como este.\nAlgo sobre <i>campo de visión...</i>",
+      "choice_data_list": [
+        "¡Debería investigar eso!"
+      ]
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "¡Guau, Biko! ¡Es un nuevo récord! ¡Yay! ♪"
+    },
+    {
+      "name": "Wonder Acute",
+      "text": "Todos esos pasitos se están sumando... Bien hecho,\nquerida."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "¡No, todavía no he terminado! ¡Debo volverme aún\nmás fuerte!"
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "En el campamento de verano... decidí no quedar\nasí. ¡Tengo que acabar con mi racha de derrotas!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Grrrwwwaaarrr!"
+    },
+    {
+      "name": "Smart Falcon",
+      "text": "¡Guau! Windy va a por todas. ¿Es realmente\nnecesario todo eso? Espero que esté bien..."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "Estará bien."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "Sé que es mucho más fuerte de lo que el mundo\ncree. No hay necesidad de preocuparse."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "En cambio, deberíamos enfocarnos en nuestro propio\nentrenamiento. ¡Es hora de una vuelta más!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Shinko Windy ha luchado durante mucho tiempo por\nmantener la concentración y controlar su espíritu\nfogoso."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de hurgar entre papeles, por fin encuentro\nel método de entrenamiento que espero ayude a\naliviar este problema.",
+      "choice_data_list": [
+        "\"Enfocar la atención con visualización dirigida.\""
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si le funciona, podrá concentrarse en la meta."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Querías hablar? Entonces sé rápido. Tengo\nentrenamiento de fuerza que hacer."
+    },
+    {
+      "name": "Monólogo",
+      "text": "A juzgar por su mal humor, la presión parece estar\nafectándola. Quizás está empezando a sentir los\nlímites de su entrenamiento sin descanso...",
+      "choice_data_list": [
+        "Se me ocurrió un plan.",
+        "Se me ocurrió un plan."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Ooh? ¿Uno que me hará más fuerte? Te doy un minuto\npara hablar.",
+      "choice_data_list": [
+        "Te voy a dar un \"cambio.\""
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Interruptor? ¿Qué quieres decir?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Ahora mismo, Shinko Windy está demasiado\npreocupada por lo que opinen sus rivales y\nespectadores como para concentrarse."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Para solucionarlo, explico, vamos a intentar crear\nun \"interruptor mental\" que le ayude a enfocar la\nvista solo en lo que tiene por delante."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...No lo entiendo. Deja las metáforas y dímelo\ndirecto.",
+      "choice_data_list": [
+        "Para empezar... ¡prueba esto!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡¿Ugaaah?!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Corro la cortina opaca de la ventana y rápidamente\nla envuelvo en ella."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Q-qué se cree que hace?! ¡Todo está a oscuras!",
+      "choice_data_list": [
+        "¡Imagina la pista en tu mente!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿La pista?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Hrmmm...",
+      "choice_data_list": [
+        "Empieza a correr en el lugar. Imagina que estás en\nuna carrera ahora mismo."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...",
+      "choice_data_list": [
+        "Ahora viene lo importante: solo ves la pista\ndelante. Todo lo demás está oscuro.",
+        "Ahora viene lo importante: solo ves la pista\ndelante. Todo lo demás está oscuro."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Todo lo demás... está oscuro...",
+      "choice_data_list": [
+        "Sin gradas, sin gente, nada."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Nadie... Nada...",
+      "choice_data_list": [
+        "La meta brilla como un faro."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...!",
+      "choice_data_list": [
+        "¡Concéntrate y adelante!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Oh... ¡Oohhh?!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Fweegh!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Suelto la cortina y entra una ráfaga de viento\nfresco de la tarde, revelando a una Shinko Windy\ncalmada debajo."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Q-qué acaba de pasar?",
+      "choice_data_list": [
+        "¡Quiero que repitas eso cuando estés en la pista!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Eh... Entonces tengo que imaginar que todo está\noscuro... excepto la pista frente a mí."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Entrenador... Prueba. Ahora."
+    },
+    {
+      "name": "Monólogo",
+      "text": "En los terrenos de entrenamiento, varias Umamusume\ntrabajan duro. Shinko Windy se une a ellas para\nreplicar lo que practicamos."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Eh, veamos. Tengo que imaginar... ¿Verdad?\nImaginar..."
+    },
+    {
+      "name": "Umamusume A",
+      "text": "Windy está actuando raro otra vez. ¿Será alguna\nnueva broma de ella?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "<i>¡Espasmo!</i>"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "<i>Inhala...</i>",
+      "choice_data_list": [
+        "...!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "<i>¡Exhala!</i>"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sale con cara de piedra y se lanza por una ruta\nguiada por láser, sin hacer caso a las miradas y\ncomentarios a su alrededor!"
+    },
+    {
+      "name": "Umamusume A",
+      "text": "¡No puede ser... Está completamente diferente de\nesta mañana!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "<i>Haa... Haa... Haa!</i>",
+      "choice_data_list": [
+        "¡Windy!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "<i>Haa...</i>"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿E-Entrenador?",
+      "choice_data_list": [
+        "¡¿Cómo estuvo?!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...Eh... sí..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Fue increíble... como... ¡todo a mi alrededor se\nquedó en blanco!",
+      "choice_data_list": [
+        "...¡Entonces funcionó!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...¡Puedo usar esto!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "A partir de ahora, le llamaré mi interruptor de\noscuridad."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Je je je. ¡Buena jugada, mi diabólica estratega!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡La leyenda de Wicked Windy está... eh... de\nvuelta con todo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "¡Este método definitivamente tiene potencial!\nParece que le funcionó, así que si sigue usándolo,\nlos efectos positivos podrían mejorar aún más."
+    },
+    {
+      "name": "Monólogo",
+      "text": "¡Esta estrategia podría ser nuestra clave para\nganar el Tokai Stakes!"
+    }
+  ]
+}

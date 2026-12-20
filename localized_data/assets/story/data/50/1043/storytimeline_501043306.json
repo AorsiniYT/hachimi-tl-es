@@ -1,0 +1,186 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Ooohhh!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Shinko Windy ofrece una actuación impresionante\nque supera las expectativas. Sin embargo..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Hmph... ¿Qué te pareció?"
+    },
+    {
+      "name": "Espectador A",
+      "text": "Bueno, supongo que no estuvo tan mal. Un poco\naburrido cuando no muerde a nadie, ¿qué pasó con\nsu número cómico?"
+    },
+    {
+      "name": "Espectador B",
+      "text": "Uf... Qué alivio que nadie haya sido mordido... Si\nhubiera hecho eso durante la carrera, podría haber\ncausado un gran accidente."
+    },
+    {
+      "name": "Espectador C",
+      "text": "Esperaba que esa carrera fuera un espectáculo\núnico, pero solo corrió como siempre... ¡Ajajaja!",
+      "choice_data_list": [
+        "..."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...Entrenador, voy a regresar al cuarto de espera."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Tú también vienes!",
+      "choice_data_list": [
+        "R-right!",
+        "R-right!"
+      ]
+    },
+    {
+      "name": "Fan de Windy",
+      "text": "¿Eh? ...Ah, ¿ya se va Windy?"
+    },
+    {
+      "name": "Fan de Windy",
+      "text": "Pero su carrera fue increíble. Realmente quería\nllenarla de más vítores y aplausos..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al mirar de dónde vino ese último comentario, veo\na una mujer abrazando un peluche de Shinko Windy\ncontra su pecho.",
+      "choice_data_list": [
+        "(Así que Windy sí tiene algunos fans por ahí...)"
+      ]
+    },
+    {
+      "name": "Fan de Windy",
+      "text": "No creo que seas un número cómico en absoluto,\nWindy... Fuiste increíble..."
+    },
+    {
+      "name": "Umamusume A",
+      "text": "Vaya... Parece que todos ven a Windy como una\nespecie de payasa, ¿verdad?"
+    },
+    {
+      "name": "Umamusume B",
+      "text": "Es como si a nadie le importara cómo corre, solo\nles encanta verla causar estragos..."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "¡Eso no es justo... Windy es una corredora\nexcelente que se cuida a sí misma y su forma!"
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "Y ha mejorado mucho desde la última vez que la\nvi..."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "¡Está llena de ganas! Cuando dice que quiere ganar\ny mostrar sus habilidades, lo dice en serio."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "Y lo logró hoy, incluso entre un público tan\ndesagradable."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "...Mientras tanto, yo estoy a punto de rendirme."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "Esas personas le dijeron tantas cosas malas... Y\nsin embargo..."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "¿Cómo puede seguir adelante?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Uf... ¡Hoy logré contenerme de nuevo!",
+      "choice_data_list": [
+        "¡Estuviste genial!",
+        "¡Estuviste genial!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Je, lo sé. No hace falta que lo digas tan claro.",
+      "choice_data_list": [
+        "¿No te dieron ganas de saludar al público?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Nah, no era importante."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Eso puede esperar hasta que logre mi ambición.",
+      "choice_data_list": [
+        "Tu ambición..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Veo una determinación feroz en sus ojos. Parece\nque está decidida a redimirse primero."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Nadie ve mi fuerza ahora, así que si intento\ninteractuar con el público, solo se burlarán de\nmí.",
+      "choice_data_list": [
+        "Tienes razón..."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Pero! Algún día será diferente."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Solo tengo que ser paciente hasta entonces!",
+      "choice_data_list": [
+        "Sí, tienes razón.",
+        "Sí, tienes razón."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Paciencia... Si es paciente, en lugar de apresurar\nuna victoria en G1, mejor elegir una carrera que\nle permita mostrar sus habilidades."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Por ahora nos enfocamos en entrenar, y luego\nenfrentamos carreras más grandes al comenzar el\naño. En ese caso, la próxima no debería ser una\nG1.",
+      "choice_data_list": [
+        "Entonces, sobre tu próxima carrera..."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Ah? ¿Ya decidiste? Vamos, suéltalo.",
+      "choice_data_list": [
+        "¿Qué tal el Tokai Stakes?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Hrrm, las Tokai Stakes, ¿eh? Oí que hay montones\nde comida rica en Aichi. ♪"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Me parece bien. Confío en que mi diabólico\nestratega tenga algún plan entre manos."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Solo tengo que romperla!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Aunque hoy corrió muy bien, apenas ha mejorado su\nreputación."
+    },
+    {
+      "name": "Monólogo",
+      "text": "De todos modos, sigue aceptando el desafío. Por\nahora, decidimos regresar al campamento de verano."
+    }
+  ]
+}

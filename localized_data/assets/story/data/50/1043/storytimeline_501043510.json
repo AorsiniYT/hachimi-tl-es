@@ -1,0 +1,253 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Un día, mientras cruzo la plaza con prisa para\nllegar a tiempo a mi próxima reunión..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Rawr! ¡La siniestra Windy aparece desde debajo de\nla tierra!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Cómo te pareció?! ¡Seguro que te asustó!\n¿Temblando de miedo, verdad?",
+      "choice_data_list": [
+        "Disculpa, pero tengo que ir a una reunión.",
+        "Disculpa, pero tengo que ir a una reunión."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Eh? ¿Qué?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡O-oy! ¿Qué demonios fue esa reacción tan\naburrida?!"
+    },
+    {
+      "name": "???",
+      "text": "¡Hola, Windy! ¿Qué pasa?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Hm?! ¡Ah, eres tú!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Más tarde, por fin regreso a mi oficina después de\nterminar la reunión y varios recados más.",
+      "choice_data_list": [
+        "Creo que tomaré un breve descanso..."
+      ]
+    },
+    {
+      "name": "Windy y Taiki",
+      "text": "¡Ayúdenos! Nunca va a creer lo que pasó,\nEntrenador!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Estamos en un aprieto!"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "¡Me estrellé contra Taiki y luego cambiamos de\ncuerpos! Growl!",
+      "choice_data_list": [
+        "¿Qué dices?!"
+      ]
+    },
+    {
+      "name": "Shinko Windy?",
+      "text": "No te estamos tomando el pelo—quiero decir, ¡no es\nuna broma! ¡Tienes que creer en nosotros! Growl!"
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "Tiene razón, no estamos tramando nada\ndiabólico—¡uah! Uhh, ¡estoy tan desconcertada!",
+      "choice_data_list": [
+        "¡Necesitamos llevarte al hospital, rápido!"
+      ]
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "¡¿Qué?! ¡No! ¡No podemos!"
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "¡Quiero decir! Cielos, no hace falta nada de eso!"
+    },
+    {
+      "name": "Shinko Windy?",
+      "text": "¡Grrr! ¡Eso es! Ya encontramos una manera de\nvolver a la normalidad. Pero necesitamos tu ayuda\npara lograrlo."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No sé qué está pasando, pero no puedo dejarlas\nasí, así que decido seguir sus instrucciones."
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "¡Solo necesitamos repetir las condiciones que\nllevaron a nuestro pequeño intercambio!"
+    },
+    {
+      "name": "Shinko Windy?",
+      "text": "¡Esto pasó porque estábamos corriendo por el\npasillo y chocamos entre nosotras, así que solo\ntenemos que hacerlo de nuevo exactamente de la\nmisma manera!"
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "¡Suena genial, compañero! Trainer, vamos a\nnecesitar que pases entre nosotras, igual que\nantes.",
+      "choice_data_list": [
+        "¿No es peligroso?!"
+      ]
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "¡Jejeje! ¡Carga el carro, Trainer! Nos\nencargaremos de no chocar contigo."
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "¡Vaya, qué sorpresa! Esto no va a funcionar\nrápido, ¿verdad?"
+    },
+    {
+      "name": "Shinko Windy?",
+      "text": "¡Oh! ¡Ya sé! Deberíamos probar comiendo la comida\nfavorita de la otra. ¡Eso seguro funcionará!"
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "<i>Droool!</i> ¡Buena idea! Ahora mismo vendría bien un\nbuen trozo de carne seca."
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "Los susurros me dicen que hay un dulce delicioso\naquí en la oficina del director que puede arreglar\ncualquier cosa. ¡Date prisa y—",
+      "choice_data_list": [
+        "¡No creo que sea una buena idea!"
+      ]
+    },
+    {
+      "name": "Tazuna Hayakawa",
+      "text": "¡Oye! ¿Quién anda ahí? ¡No puedes entrar así como\nasí a esta oficina!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Las dos siguen llevándome de un lado a otro,\ndejándome con un montón de disculpas que hacer por\nel camino, pero..."
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "Grrr... Nada de lo que hemos intentado parece\nfuncionar. Esto es un verdadero rompecabezas, ¿no\ncrees, Entrenador?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Algo no me cuadra en la forma en que ha estado\nhablando todo este tiempo. Creo que sé lo que está\npasando, así que solo queda una cosa por intentar.",
+      "choice_data_list": [
+        "¡Ay, esto es horrible! ¿Qué hago?"
+      ]
+    },
+    {
+      "name": "Taiki Shuttle?",
+      "text": "¡Ajá. Mmm... ¡Je! ¡Jejejeje!"
+    },
+    {
+      "name": "Windy y Taiki",
+      "text": "MWAAHAHAHA!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Nuestra broma fue un gran éxito! ¡El Entrenador\ncayó como un tonto!",
+      "choice_data_list": [
+        "(¡Lo sabía!)"
+      ]
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "¡Claro que sí! Pero intenta no alterarte\ndemasiado. Había una razón de peso por lo que\nhicimos."
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "Así que eso es lo que pasaba. No me extraña que te\nsientas tan decaída."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Pues claro! No fue nada divertido."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Ver la cara de boquiabierto del Entrenador es\nsiempre lo más divertido! Sin eso, ¿de qué sirve\nhacer bromas?!"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "Supongo que sé a qué te refieres. Debe haber sido\nuna gran decepción no obtener ninguna reacción."
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "¿Qué tal si trabajamos juntas, entonces? Podemos\nidear algo imposible de ignorar.",
+      "choice_data_list": [
+        "(Así que eso fue lo que pasó...)",
+        "(Así que eso fue lo que pasó...)"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Esta vez te sacamos una reacción decente, así que\nlo dejamos aquí. ¡Pero espero que hayas aprendido\nla lección!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Si no tomas en serio mis bromas, la próxima vez me\naseguraré de preparar algo aún más pesado."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Cuidado de ahora en adelante!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me habría gustado que Shinko Windy expresara sus\nsentimientos con más sinceridad, pero supongo que\nasí es ella. Me propongo jugar mejor junto a ella\nen el futuro.",
+      "choice_data_list": [
+        "¡Cuando quieras!",
+        "¡Tráelo cuando quieras!",
+        "Trabajaré en la velocidad de mis reacciones.",
+        "Trabajaré en la velocidad de mis reacciones."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me habría gustado que Shinko Windy expresara sus\nsentimientos con más sinceridad, pero supongo que\nasí es ella. Me propongo jugar mejor junto a ella\nen el futuro.",
+      "choice_data_list": [
+        "¡Tráelo cuando quieras!",
+        "¡Tráelo cuando quieras!",
+        "Trabajaré en la velocidad de mis reacciones.",
+        "Trabajaré en la velocidad de mis reacciones."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Lo pediste! Ahora empezaré a preparar bromas las\nveinticuatro horas para ti.",
+      "choice_data_list": [
+        "Tengo la resistencia para aguantarlo."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Grrrgh, pero no tienes más aguante que yo!"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "¡Ajaja! ¡Seguro que se llevan de maravilla!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Ah, sí? Mi próxima broma te alcanzará tan rápido\nque ni siquiera te darás cuenta de lo que pasó."
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "¡Vaya! ¿Eso no significa que no obtendrás ninguna\nreacción?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Eh?! ¡Eso no sirve!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Está bien, Entrenador. No te preocupes por ser\nrápido, solo asegúrate de caer en la trampa como\ndebes, ¿entiendes?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Parece que tendré que armarme de valor para\nenfrentar aún más bromas de Shinko Windy en el\nfuturo."
+    }
+  ]
+}

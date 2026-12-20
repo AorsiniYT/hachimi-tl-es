@@ -1,0 +1,32 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Shinko Windy no se ha presentado al entrenamiento.\nPreocupado, empiezo a buscarla cuando..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Oh, eres tú! ¡Qué buen momento! ¡Tadaaah! ¡Mira\nesto!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Qué te parece? ¿No están brillantes y relucientes\nlos Shishimai? ¡Pasé horas puliéndolos!",
+      "choice_data_list": [
+        "¿Y qué hay de tu entrenamiento?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Eh? Entrenamiento..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Ahhh! ¡Por completo me olvidé de eso!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Le advierto a Shinko Windy que no se absorba tanto\nen las cosas como para perderse su entrenamiento."
+    }
+  ]
+}

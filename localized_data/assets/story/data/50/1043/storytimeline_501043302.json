@@ -1,0 +1,419 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Una tarde, mientras regresábamos a la academia,\nShinko Windy y yo pasamos por el distrito\ncomercial..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Mgh? ¡Qué multitud tan grande! ¿Qué está pasando?"
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Acérquense y prueben suerte con nuestra rifa de\nAño Nuevo! ¡El gran premio de este año es unas\nvacaciones en aguas termales para dos!",
+      "color_text_info_list": [
+        "vacaciones en aguas termales"
+      ]
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "Los ganadores del primer premio reciben una\nhamburguesa de zanahoria deluxe, el segundo un\nfardo de zanahorias y el tercero una sola\nzanahoria."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡No dejes pasar esta oportunidad! ¡Consigue un\nboleto ahora y gira para tener la oportunidad de\nganar!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Oyes eso, súbdito?! ¡Es una rifa!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Oye, señor de la rifa! ¡Quiero probar suerte!"
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Jajaja! ¡Esa es la actitud! ¿Tienes un boleto?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Qué? ¿Primero necesito un boleto? ¡Grrrr!",
+      "choice_data_list": [
+        "Parece que podemos conseguir uno si compramos\nalgo."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿De verdad? ¿Por qué no lo dijiste antes?!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Vamos! ¡Vamos de compras!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Jejeje! ¡Voy a ganar algo bueno!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Con el boleto recién adquirido en la mano, Shinko\nWindy se dirige directamente a la máquina de la\nrifa y hace girar la palanca!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Una pequeña bola de plástico cae de la abertura\ndel tambor..."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Santo cielo! ¡Tenemos un ganador del gran premio!\n¡Venga a recoger el cupón para sus vacaciones en\naguas termales! ¡Felicitaciones!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Ooooh, sí!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Sí! ¡Sí! ¡Sí! ¡Lo logré! ¡Gané el mejor premio\ndisponible!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Eso significa que podemos ir a un manantial\ntermal, ¿verdad?!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Genial! Baños enormes, comida deliciosa y futones\ncómodos serán todos nuestros. ♪",
+      "choice_data_list": [
+        "¿\"Nuestro\"?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Sí, para ti y para mí..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡V-ven, solo mira! Dice \"pair\" justo aquí. ¡No\npuedo ir sola!",
+      "choice_data_list": [
+        "¿No hay alguien más a quien quieras invitar?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Qué te pasa?! ¡Necesito un portero personal que\ncargue mis maletas!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "La malvada Windy no anda regalando vacaciones\ngratis. ¡Solo necesito un lacayo que haga lo que\nyo diga!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Así que más te vale prepararte. Tendrás que hacer\nmis maletas, ser mi guía y luego guardar todo\ncuando regresemos. ¿Entendiste?!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Con eso, Shinko Windy me mete el boleto de aguas\ntermales en la mano."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Si lo pierdes, te muerdo!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Iremos cuando se me libere un espacio en mi\nagenda! ¿Quedó claro?!",
+      "choice_data_list": [
+        "¿De verdad quieres que vaya?",
+        "¿De verdad quieres que vaya?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Ngh..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Me preguntas porque no quieres que vaya?",
+      "choice_data_list": [
+        "¡No, no es eso! ¡Me encantaría ir!"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "...!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Jejeeeh! ♪ ¡Entonces nos vamos!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y así, me quedo con el boleto para las vacaciones\nen las aguas termales. Sería una buena recompensa\npara ella tras alcanzar su meta tan ambiciosa."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Parece que tenemos otro ganador del primer\npremio! ¡Felicitaciones! ¡Recibes una hamburguesa\nde zanahoria de lujo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Ooooh! Ese trozo de carne se ve delicioso.\n<i>Drool...</i>"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Solo de verlo me entró hambre! Corramos de vuelta\na la Academy para poder comérmelo."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Visitamos otra tienda para comprar ensalada, bolas\nde arroz y postre, luego regresamos a mi oficina\npara comer juntos."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Vaya, esto huele increíble! ¿Dónde está el\ncuchillo? Date prisa y córtalo por la mitad ya."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Ven a Windy!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "<i>CHOMP! Munch, munch...</i> Mmmm! Es-esto es..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Tal como me gusta! ¡Dura y masticable!",
+      "choice_data_list": [
+        "¿Cómo dices?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Sabes! Está bien gruesa y carnosa, así que tu\nmandíbula tiene que trabajar. Y el sabor es puro y\nsencillo."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Las zanahorias tampoco estaban pasadas, dejándolas\ncon el dulzor justo y aún firmes. ¡Es perfecto!\nJeje! ♪"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Me recuerda a cómo las hace mamá. ¡Aunque las de\nella están mucho más ricas!",
+      "choice_data_list": [
+        "¡Me alegra que te guste!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Anoto mentalmente las preferencias culinarias de\nShinko Windy mientras las dos disfrutamos una cena\nrelajada juntas."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Tenemos un ganador del segundo premio! ¡Es tu día\nde suerte! ¡Te vas a casa con un haz de\nzanahorias!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Vaya, mira todas esas! Es un segundo premio\nbastante generoso, si me preguntas.",
+      "choice_data_list": [
+        "Es como si fuera a voluntad.",
+        "Es como si fuera a voluntad."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Sí, puedo comer a gusto..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Espera, no! Hay demasiadas para comerlas todas.\n¡Sería un desperdicio!",
+      "choice_data_list": [
+        "Huh?"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Jejejeje! ¡Oh, las travesuras que puedo hacer con\nestas!",
+      "choice_data_list": [
+        "¿Q-qué vas a hacer?!",
+        "¿Q-qué vas a hacer?!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "<i>Toc, toc.</i>"
+    },
+    {
+      "name": "Mejiro Dober",
+      "text": "Ya voy... ¿No hay nadie aquí? Eso es extraño...\n¿Eh? ¿Qué es esto?"
+    },
+    {
+      "name": "Taiki Shuttle",
+      "text": "¡¿Qué?! ¡Vaya! ¡Una zanahoria! ¿Quién es el ángel\nque me dejó una sorpresa tan dulce?!"
+    },
+    {
+      "name": "Hishi Amazon",
+      "text": "¡Ugh! ¡Windy! ¡Sé que eres tú! ¡La que deja\nzanahorias y se da a la fuga!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Hmph! No tengo ni idea de lo que hablas. ¡Soy\ninocente!"
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "¡Jajaja! Yo también encontré una en mi casillero.\nFue un momento verdaderamente... ¡increíble, de\nzanahoria!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Eh? ¡Uoooh! ¿Presidenta, de verdad te diste\ncuenta?!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "No dijiste nada, así que pensé que no la habías\nvisto porque la puse muy, muy dentro del—"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Bleeeegh! ¡Solo te estoy tomando el pelo!"
+    },
+    {
+      "name": "Symboli Rudolf",
+      "text": "Jeje, normalmente este comportamiento travieso\nmerecería un regaño breve."
+    },
+    {
+      "name": "Grass Wonder",
+      "text": "Jejeje, pero esta vez alegras el día de todos.\nGracias por compartir, Windy."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡No es verdad! ¿Por qué me agradeces? Te dije que\nno sé de qué hablas."
+    },
+    {
+      "name": "Mejiro Dober",
+      "text": "Uff... es tan terca. ¿Compartir con los demás es\nrealmente tan vergonzoso?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Qué les parece?! Les jugué una buena a todos,\n¿no?!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Jejeje. ¡Todos hablan del misterioso Fantasma\nZanahoria del Dormitorio Miho!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Shinko Windy está radiante. Al ver que su broma\nhizo feliz a todos, respiro aliviado."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Miren aquí! ¡Has ganado el tercer premio! ¡Aquí\nestá tu zanahoria!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¿Una zanahoria...? ¿Solo una zanahoria?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Mmmm."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "La tomaré... pero solo para compensar las compras\nque tuvimos que hacer."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Esto... compensa las cosas... creo..."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Ugh... ¡Graaagh!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Shinko Windy clava los dientes en la cabeza de la\nzanahoria y muerde con ferocidad."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Uf!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Hmph! ¡Te lo mereces, zanahoria!",
+      "choice_data_list": [
+        "Seguro tenías hambre..."
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Soy un animal salvaje! Lo que viste fueron mis\ninstintos salvajes tomando el control."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Además, esa zanahoria pagó por decepcionarme. Tuvo\nel destino de convertirse en mi presa."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Asiente para sí misma, satisfecha. Espero que\nmantenga el apetito y crezca sana y fuerte."
+    },
+    {
+      "name": "Empleado de rifa",
+      "text": "¡Ohhh, mala suerte! ¡Parece que sacaste un boleto\nvacío! ¡Toma este paquete de pañuelos como premio\nde consolación!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Obtuviste: <itemname>",
+      "color_text_info_list": [
+        "<itemname>"
+      ]
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "No me digas... ¿Pañuelos?"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Grrrr! ¡Esto es una porquería!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "¡Quería algo que celebrar de verdad!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Hrrrrngh! ¡Es hora de largarme de este sitio tan\ntriste!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Shinko Windy se dirige a la academia arrastrando\nlos pies."
+    }
+  ]
+}
