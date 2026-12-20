@@ -1,0 +1,189 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Tengo un día libre por primera vez en mucho\ntiempo, y estoy decidido a usarlo para mejorar."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Porque la mejor forma de ayudar a Daiichi Ruby es\nestudiar y usar su tiempo de manera más efectiva."
+    },
+    {
+      "name": "Monólogo",
+      "text": "...Pero en la librería me topo con nada menos que\nla propia Daiichi Ruby. Sus ojos escanean la pila\nde diversos textos de referencia que tengo en\nbrazos, luego..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Veo que estás dedicando tu tiempo a superarte."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Uf. Medio esperaba que me juzgara por la cantidad\nde libros que compraba, pero parece que ella\npodría estar haciendo lo mismo.",
+      "choice_data_list": [
+        "¿Estás aquí buscando algo en particular?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "He venido a buscar una referencia para la\nexposición de arte que se exhibe actualmente en el\nmuseo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Según la página web del museo, parecen estar\nagotados en la tienda de regalos. Así que aquí\nestoy."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Me muestra un libro grande y grueso con fotos y\ndescripciones extensas de varias piezas de arte."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Siempre me aseguro de conseguir una guía cuando\nvisito museos."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Es la forma más eficiente de aprender realmente\nsobre las piezas y experimentarlas con la\nperspectiva de un experto en mente."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Parece que también tienes un libro de historia del\narte en tu pila. Si te interesa el tema, he\nencontrado textos como este bastante útiles.",
+      "choice_data_list": [
+        "¡Yo lo atiendo!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...No quise sugerir que compres este específico.\nParece que ya has seleccionado una cantidad\nbastante grande de libros."
+    },
+    {
+      "name": "Monólogo",
+      "text": "No le falta razón... Más bien agarré todo lo que\nllamó mi atención. Mi cartera va a llorar, pero\nesto es una inversión en mí mismo.",
+      "choice_data_list": [
+        "Lo entiendo, pero quiero convertirme en un\nentrenador que esté a la altura de tus ambiciones.",
+        "Lo entiendo, pero quiero convertirme en un\nentrenador que esté a la altura de tus ambiciones."
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Entonces no te detendré."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...Entrenador, ¿tienes algún plan después de esto?\nSi tu horario lo permite, me gustaría llevarte a\nalgún lado."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Después de conseguir mi propio ejemplar del libro\nde arte, la sigo hasta su auto, y nos llevan al\nmuseo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Ya tenía planeado un viaje a esta exposición de\narte, ¿ves? Solo se puede estudiar tanto sin\nobservar la obra real."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hay mucho que aprender al ver el arte en persona.\nPor favor—sígueme."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby me guía por la exposición.\nEvidentemente, ya ha hecho una investigación\nextensa sobre las piezas de arte, porque no se\npierde ni un detalle al explicar las cosas."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Las obras actualmente en exhibición fueron todas\nrealizadas por el mismo artista, quien creció en\nla región de Tohoku."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Las piezas capturan escenas misteriosas con un\npincelado contrastantemente realista, y son\nampliamente elogiadas por su profundidad."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Si miras la pieza de allá—"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Mi mente da vueltas con la información\nal salir del museo. Gracias a las\nexplicaciones de Daiichi Ruby, siento\nque aprendí mucho más que por mi cuenta."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Estoy sorprendentemente cansado, después de pasar\ntanto tiempo analizando cada pieza una por una...\npero también me siento increíblemente recompensado\npor la experiencia.",
+      "choice_data_list": [
+        "¡Aprendí muchísimo!"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Eso es bueno de oír.",
+      "choice_data_list": [
+        "Siento que ver el arte que te gusta también me\nenseñó mucho sobre ti.",
+        "Siento que ver el arte que te gusta también me\nenseñó mucho sobre ti."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Siempre tiene mil cosas programadas, así que me\nalegra saber que <i>está</i> sacando tiempo para el ocio\ncomo este."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Honestamente, solo saber eso ha hecho mucho para\nhacerme sentir más seguro de—"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Oh, no diría que soy particularmente seguidora del\nartista."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "El invitado de honor en una reunión próxima es de\nla misma área de la que era el artista, así que\nsolo vine como referencia."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Se sabe que el invitado está bastante versado en\nlas artes, así que pensé que la exposición podría\nservir para una conversación agradable."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Todo ese tiempo que pasó tomando notas\ndetalladas... Todo el esfuerzo que puso en\nestudiar... Pensé que era por diversión, pero...",
+      "choice_data_list": [
+        "¿Hiciste toda esa investigación solo por una\nreunión?"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Siento que sería grosero presentarme desinformada\ny desprevenida."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Además, lo que he aprendido también se puede\naplicar a futuros proyectos. Me gusta aprovechar\nestas oportunidades de aprendizaje."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Eligo mis actividades según si aprovechan bien mi\ntiempo, no por interés personal. Simplemente\nconsideré productivo este viaje al museo, y nada\nmás."
+    },
+    {
+      "name": "Monólogo",
+      "text": "En silencio, ella se endereza en su postura\nhabitual de recato, y una vez más me muestra cuán\nfirme—cuán elevada es su voluntad."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Pero siento que... que..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "De vuelta en la exposición, hubo una obra que no\nexplicó de inmediato. Solo se detuvo frente al\nlienzo de un cielo estrellado y lo miró hacia\narriba."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "...El corazón del escorpión."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Dudo que lo admita si se lo pregunto, pero tengo\nla fuerte sensación de que realmente estaba\ninteresada en esa obra."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Al llegar a casa, busco la obra en el libro. Se\nllama «Antares», una estrella conocida como el\ncorazón del escorpión: la constelación Escorpio."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Entre todas las tenues estrellas blancas\nesparcidas por el lienzo, hay un puntito rojo\nsolitario que atrae la mirada del espectador...\nTal como Daiichi Ruby misma."
+    }
+  ]
+}

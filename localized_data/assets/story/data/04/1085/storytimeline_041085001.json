@@ -1,0 +1,228 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Daiichi Ruby",
+      "text": "Nunca se debe abandonar la esperanza... Es obvio.\nTal opción no existe, no existirá... no debe\nexistir."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Rendirse es bajar el telón prematuramente... pero\nuna historia debe concluir con esplendor\nvictorioso, con aplausos que resuenen por siempre.\nPor lo tanto..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Mantente siempre gloriosa, siempre suprema... y\nbrilla con más intensidad que nadie. Ese es el\nlema de nuestra casa."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Hoy la pista de entrenamiento está repleta de\nespectadores. Hay fanáticos vitoreando, grupos\ncharlando emocionados, personas boquiabiertas..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y todas tienen la mirada fija en una sola Uma\nMusume."
+    },
+    {
+      "name": "New Trainer A",
+      "text": "¡Oye, vamos, ven acá! ¡Ya están empezando!",
+      "choice_data_list": [
+        "¡Sí, voy!"
+      ]
+    },
+    {
+      "name": "New Trainer A",
+      "text": "La que mencionaron los entrenadores veteranos está\nallá. Mira, esa es ella.",
+      "choice_data_list": [
+        "Oh... Está bastante atrás..."
+      ]
+    },
+    {
+      "name": "New Trainer A",
+      "text": "Lo sé. Y con ese embotellamiento al frente, dudo\nque pueda abrirse paso al frente. Por no\nmencionar..."
+    },
+    {
+      "name": "Veteran Trainer A",
+      "text": "Los demás corredores ya debutaron... ¿eso estás\npensando, verdad? Pero créeme—estás a punto de ver\nlo que la hace brillar."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(El camino está bloqueado... pero lo esperaba.)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "(No me detendrán—¿cómo podrían? Mi camino... está\ntan claro como siempre.)"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Hah!"
+    },
+    {
+      "name": "New Trainer A",
+      "text": "¡Qué?! ¿De verdad?!",
+      "choice_data_list": [
+        "¿Va por fuera hasta el final?!"
+      ]
+    },
+    {
+      "name": "Veteran Trainer A",
+      "text": "Sí, y tiene las piernas para lograrlo. Ahora, eso\nahí... Eso es la heredera de la magnificencia."
+    },
+    {
+      "name": "Veteran Trainer A",
+      "text": "¡Daiichi Ruby!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Haaaah!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby es literalmente la heredera de una\nfamilia de la magnificencia. Han contribuido mucho\na la política, las finanzas... y las carreras de\nUma Musume."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Probablemente no haya una sola persona en Japón\nque no haya oído hablar de ellos. Y sin embargo,\naquí está ella..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Woooooo!"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Daiichi Ruby está <i>aquí,</i> y aunque no ha debutado,\nvenció a varios corredores que ya debutaron."
+    },
+    {
+      "name": "New Trainer A",
+      "text": "Fue increíble... La heredera de la magnificencia,\nDaiichi Ruby, ¿eh? Parece que ya está casi lista\npara competir.",
+      "choice_data_list": [
+        "Sí...",
+        "Sí..."
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Está rodeada de personas que esperan reclutarla...\nNi siquiera puedo imaginar el nivel de entrenador\nque busca."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sé que no tengo ninguna oportunidad... Pero\ndespués de ver cómo corrió, yo... no puedo\nevitarlo."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Buen día, entrenadores. Agradezco esta oportunidad\nde hablarles directamente."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Primero, mi mayordomo repartirá los materiales."
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "Enseguida, joven ama. Por favor, acepte una copia\ndel programa de selección.",
+      "choice_data_list": [
+        "¿Programa de selección...?"
+      ]
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "Su folleto contiene un resumen del proceso de\nselección mediante el cual la ama Ruby elegirá a\nsu entrenador."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Dentro encontrarán explicaciones de las etapas\nindividuales. El único requisito de ingreso es que\nactualmente estén empleados como entrenadores."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Las diversas etapas abarcarán treinta días.\nCalificaré su desempeño en cada etapa y luego\nusaré el resultado acumulado para mi selección\nfinal."
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "En caso de empate, realizaremos una selección\nadicional. Ahora, ¿hay alguna pregunta inmediata?\nPueden hablar con libertad."
+    },
+    {
+      "name": "New Trainer A",
+      "text": "Eh, sí, solo estoy viendo el resumen, y... hay\nbaile de salón, modales en la mesa... ¿Espera que\naprendamos todo esto en solo un mes?!"
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "Apreciamos que el protocolo puede no ser familiar\npara todos los participantes. Sin embargo, confío\nen que entienden a quién han solicitado entrenar."
+    },
+    {
+      "name": "Trainers",
+      "text": "..."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Parece que no hay más preguntas, así que daré por\nconcluida esta reunión. Gracias por compartir su\nvalioso tiempo con nosotros."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Según el programa, realizaremos la primera etapa\nde selección hoy. Si están interesados, reúnanse\ncon nosotros en el dojo indicado, con ropa\ndeportiva."
+    },
+    {
+      "name": "New Trainer A",
+      "text": "Eso fue <i>tenso.</i> Sabía que no sería fácil, pero uff.\nLos veteranos se van a cambiar, pero... ¿cuál es\ntu plan?"
+    },
+    {
+      "name": "Monólogo",
+      "text": "Según el resumen, las pruebas de selección no\ntienen tanto que ver con el entrenamiento... se\nenfocan en la alta sociedad... así que estamos en\nigualdad de condiciones."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Los entrenadores veteranos no tienen más\nexperiencia con esto que yo, así que estamos en\nigualdad de condiciones."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Y si de alguna manera realmente lo logro... podría\ntener una oportunidad real de entrenar a una\ncorredora tan increíblemente talentosa.",
+      "choice_data_list": [
+        "¡Cuenta conmigo!"
+      ]
+    },
+    {
+      "name": "Monólogo",
+      "text": "Solo de imaginarme siendo nombrada<i>entrenadora de\nDaiichi Ruby</i>... me adelanto demasiado, pero sería\nun sueño hecho realidad."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Yaaa... y no tarda en llegar un duro golpe de\nrealidad."
+    },
+    {
+      "name": "Maestro del dojo",
+      "text": "Correcto. Ahora repite ese movimiento. No se trata\nde fuerza, sino de continuidad... ¡No bajes la\nguardia! ¡Concéntrate!"
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Haaah!"
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "La señorita Ruby practica defensa personal. ¿Notan\nlo fluidas que son sus acciones? Lo estudia con\nesmero desde muy pequeña."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Según el programa, nuestra primera prueba de\nselección... es aprender y demostrar correctamente\nmovimientos de defensa personal.",
+      "choice_data_list": [
+        "Guau... ¿Vamos a hacer <i>eso?</i>",
+        "Guau... ¿Vamos a hacer <i>eso?</i>"
+      ]
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Supongo que están todos, ¿no? Ya es hora, así que\ncomencemos la prueba."
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "Como desee, señorita Ruby. ...Sin embargo, si me\npermite decirlo: noto una preocupante falta de\nconfianza en algunos de los rostros aquí."
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "Les advierto que el puesto ofrecido no es para\nindecisos. Para proyectar refinamiento, primero\nhay que encarnar el refinamiento."
+    },
+    {
+      "name": "Ruby's Butler",
+      "text": "Para esta primera prueba, les pedimos que\ndemuestren serenidad y determinación acordes con\nla heredera de la magnificencia."
+    },
+    {
+      "name": "Daiichi Ruby",
+      "text": "Creo que ya es suficiente preámbulo, así que\nempezaremos en breve. Calificaré su desempeño\npersonalmente y buscaré esfuerzos que transmitan\nsus motivaciones únicas."
+    }
+  ]
+}
