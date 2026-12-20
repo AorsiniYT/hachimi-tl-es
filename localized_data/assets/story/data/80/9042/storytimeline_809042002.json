@@ -1,0 +1,94 @@
+{
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monólogo",
+      "text": "Apenas entro al espacio VR, paso junto a una\nestudiante con lágrimas en los ojos.",
+      "choice_data_list": [
+        "Oye, ¿qué pasa?",
+        "Oye, ¿qué pasa?"
+      ]
+    },
+    {
+      "name": "Estudiante A",
+      "text": "¡Yo... soy demasiado débil! No tengo lo necesario\npara entrenar con Byerley Turk..."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Sale corriendo antes de que pueda hacer más\npreguntas. Voy con Byerley Turk para averiguar qué\nestá pasando."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Ah, ¿te refieres a la debilucha que huyó mientras\nla entrenaba?"
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "El entrenamiento debe haber resultado más duro de\nlo que pensaba.",
+      "choice_data_list": [
+        "¿Y vas a dejarla ir así nomás?"
+      ]
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Sí."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "...Eligió retirarse. Si mi entrenamiento no le\nconviene, no tengo razón para forzarla.",
+      "choice_data_list": [
+        "¡No puedes rendirte!",
+        "Eres dura."
+      ]
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Hmph. ¿Intentas motivar a una IA? Se te nota la\ningenuidad."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Ni hace falta decir que no me he rendido. Una\ncorredora siempre debe mantenerse fuerte y\nenfrentar sus debilidades."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Si una de mis estudiantes me abandonara, perdería\ntoda mi confianza como instructor."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Cuando se lo digo a Byerley Turk..."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "¡Mentalidad de novato!"
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "¿Dejarías que algo tan insignificante te afecte?\nEsa debilidad no le corresponde a quien debe guiar\na estudiantes prometedoras."
+    },
+    {
+      "name": "Monólogo",
+      "text": "Más bien, solo refuerza mi opinión de que debería\nir tras la estudiante. Al percibir mis dudas,\nByerley Turk esboza una sonrisa."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "No te adelantes. No todos están hechos para\nllevarse bien."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Recuerda que no soy la única IA de apoyo. Puedes\nencontrarle una mentora más adecuada.",
+      "choice_data_list": [
+        "Es cierto... ¡Bien, me encargo!"
+      ]
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Bueno, eso me deja sin nada que hacer. Si hay\nestudiantes que buscan fuerza, las recibo con los\nbrazos abiertos.",
+      "choice_data_list": [
+        "¿Ya estás motivada?"
+      ]
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Por supuesto. Solo deseo fortalecer a la mayor\ncantidad de corredoras posible, y lo antes\nposible."
+    }
+  ]
+}
